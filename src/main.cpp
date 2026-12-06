@@ -3,6 +3,8 @@
 #include<string>
 #include<cctype>
 #include <windows.h>
+#include <vector>
+#include <iomanip>
 using namespace std;
 
 struct StringCount{
@@ -197,6 +199,10 @@ class AVLTree
     {
         printInOrder(root);
     }
+    void collectInOrder(vector<StringCount>& out)const
+    {
+        collectInOrder(root,out);
+    }
     private:
     BiNode *InsertAVL(BiNode*bt,const string& x);
     int SearchAVL(const BiNode*bt,const string& k)const;
@@ -204,6 +210,7 @@ class AVLTree
     int heightAVL(const BiNode*bt)const;
     int sizeAVL(const BiNode*bt)const;
     void printInOrder(const BiNode* bt)const;
+    void collectInOrder(const BiNode* bt,vector<StringCount>& out)const;
     BiNode* adjustAVL(BiNode* bt);
     int getHeight(const BiNode* p)const;
     int getBF(BiNode* bt);
@@ -325,6 +332,66 @@ void AVLTree::Release(BiNode* bt)
     }
 }
 
+void AVLTree::collectInOrder(const BiNode* bt,vector<StringCount>& out)const
+{
+     if(bt==nullptr)
+    {
+        return;
+    }
+    collectInOrder(bt->lchild,out);
+    out.push_back(bt->data);
+    collectInOrder(bt->rchild,out);
+}
+bool before(const StringCount& a, const StringCount& b)
+{
+    return a.num>b.num;
+}
+void merge(vector<StringCount>& v, int l, int mid, int r)
+{
+    vector<StringCount> tmp;
+    int i=l;
+    int j=mid+1;
+    while(i<=mid&&j<=r)
+    {
+        if(before(v[j],v[i]))
+        {
+            tmp.push_back(v[j]);
+            j++;
+        }
+        else{
+            tmp.push_back(v[i]);
+            i++;
+        }
+    }
+
+    while(i<=mid)
+    {
+        tmp.push_back(v[i]);
+        i++;
+    }
+
+    while(j<=r)
+    {
+        tmp.push_back(v[j]);
+        j++;
+    }
+
+    for(size_t k=0;k<tmp.size();k++)
+    {
+        v[l+k]=tmp[k];
+    }
+}
+void mergeSort(vector<StringCount>& v, int l, int r)
+{
+        if(l>=r)
+        {
+            return;
+        }
+        int mid=(l+r)/2;
+        mergeSort(v,l,mid);
+        mergeSort(v,mid+1,r);
+        merge(v,l,mid,r);
+}
 void AVLTree::printInOrder(const BiNode* bt)const
 {
     if(bt==nullptr)
@@ -395,7 +462,7 @@ int main()
     SetConsoleOutputCP(CP_UTF8); //防止中文输出乱码
     BiSortTree tree;
     AVLTree tree2;
-    ifstream in("data/sorted.txt");
+    ifstream in("data/test1.txt");
     if(!in.is_open()){
         cerr<<"打不开文件"<<endl;
         return 1;
@@ -426,8 +493,42 @@ int main()
         w.clear();
     }
 
-    tree.printInOrder();
-    tree2.printInOrder();
+    vector<StringCount> words;
+    tree2.collectInOrder(words);
+    vector<StringCount>sorted=words;
+    mergeSort(sorted,0,(int)sorted.size()-1);
+
+    
+    int total=0;
+    cout<<"===== 全部词频（字母序）====="<<endl;
+    for(size_t k=0;k<words.size();k++)
+    {
+        cout<<left<<setw(15)<<words[k].str<<words[k].num<<endl;
+        total+=words[k].num;
+    }
+    cout<<"总词数："<<total<<"  不同单词数："<<tree2.sizeAVL()<<endl<<endl;
+
+    
+    int n=0;
+    cout<<"请输入 N:";
+    cin>>n;
+    if(n<=0)
+    {
+        cout<<"N 必须是正整数"<<endl;
+    }
+    else
+    {
+        if(n>(int)sorted.size())
+        {
+            n=(int)sorted.size();  
+        }
+        cout<<"===== 高频词 Top "<<n<<" ====="<<endl;
+        for(int k=0;k<n;k++)
+        {
+            cout<<right<<setw(3)<<k+1<<". "<<left<<setw(15)<<sorted[k].str<<sorted[k].num<<endl;
+        }
+    }
+    cout<<endl;
     cout<<"不同BST单词数:"<<tree.sizeBST()<<endl;
     cout<<"不同AVL单词数:"<<tree2.sizeAVL()<<endl;
     cout<<"AVL树高:"<<tree2.heightAVL()<<endl;
@@ -436,7 +537,7 @@ int main()
     string a;
     cout<<"请输入要查找的对象："<<endl;
     cin>>a;
-    cout<<tree2.SearchAVL(a)<<endl;
-    cout<<tree.SearchBST(a)<<endl;
+    cout<<"AVL查找: "<<tree2.SearchAVL(a)<<endl;
+    cout<<"BST查找: "<<tree.SearchBST(a)<<endl;
     return 0;
 }
