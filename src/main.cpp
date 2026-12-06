@@ -5,6 +5,7 @@
 #include <windows.h>
 #include <vector>
 #include <iomanip>
+#include<cmath>
 using namespace std;
 
 struct StringCount{
@@ -452,7 +453,47 @@ int AVLTree::sizeAVL(const BiNode*bt)const
     }
 }
 
-
+double cosineMerge(const vector<StringCount>& A,const vector<StringCount>& B)
+{
+    size_t i=0,j=0;
+    double sumA=0,sumB=0;
+    double dot=0;
+    if(A.size()==0||B.size()==0)
+    {
+        cout<<"有文件为空"<<endl;
+        return 0;
+    }
+    while(i<A.size()&&j<B.size())
+    {
+        if(A[i].str==B[j].str)
+        {
+            double tmp=(double)A[i].num*B[j].num;
+            dot+=tmp;
+            i++;
+            j++;
+        }
+        else if(A[i].str<B[j].str)
+        {
+            i++;
+        }
+        else
+            j++;    
+    }
+    i=0;
+    j=0;
+    while(i<A.size())
+    {
+        sumA+=(double)A[i].num*A[i].num;
+        i++;
+    }
+    while(j<B.size())
+    {
+        sumB+=(double)B[j].num*B[j].num;
+        j++;
+    }
+    double sim=dot/(sqrt(sumA)*sqrt(sumB));
+    return sim;
+}
 
 
 
@@ -462,7 +503,11 @@ int main()
     SetConsoleOutputCP(CP_UTF8); //防止中文输出乱码
     BiSortTree tree;
     AVLTree tree2;
-    ifstream in("data/test1.txt");
+
+    AVLTree A;
+    AVLTree B;
+    // 第一个文件：展示 BST 和 AVL 的区别（词频、Top N 也用它）
+    ifstream in("data/sorted.txt");
     if(!in.is_open()){
         cerr<<"打不开文件"<<endl;
         return 1;
@@ -492,6 +537,63 @@ int main()
         tree2.InsertAVL(w);
         w.clear();
     }
+
+    // 第二个文件：同样的分词方法，单词只插进 A
+    ifstream inA("data/test1.txt");
+    if(!inA.is_open()){
+        cerr<<"打不开文件"<<endl;
+        return 1;
+    }
+    while(inA.get(c))
+    {
+        if(isalpha((unsigned char)c))
+        {
+            char low=tolower((unsigned char)c);
+            w+=low;
+        }
+        else if(!w.empty())
+        {
+            A.InsertAVL(w);
+            w.clear();
+        }
+    }
+    if(!w.empty())
+    {
+        A.InsertAVL(w);
+        w.clear();
+    }
+
+    // 第三个文件：同样的分词方法，单词只插进 B
+    ifstream in2("data/test2.txt");
+    if(!in2.is_open()){
+        cerr<<"打不开文件"<<endl;
+        return 1;
+    }
+    while(in2.get(c))
+    {
+        if(isalpha((unsigned char)c))
+        {
+            char low=tolower((unsigned char)c);
+            w+=low;
+        }
+        else if(!w.empty())
+        {
+            B.InsertAVL(w);
+            w.clear();
+        }
+    }
+    if(!w.empty())
+    {
+        B.InsertAVL(w);
+        w.clear();
+    }
+
+
+    vector<StringCount> wordA;
+    A.collectInOrder(wordA);
+    vector<StringCount> wordB;
+    B.collectInOrder(wordB);
+    cout<<"A和B的相似度是: "<<fixed << setprecision(4)<<cosineMerge(wordA,wordB)<<endl;
 
     vector<StringCount> words;
     tree2.collectInOrder(words);
