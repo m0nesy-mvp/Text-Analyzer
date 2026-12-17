@@ -1,0 +1,400 @@
+earn_18.txt	earn	Dean Foods <Df> Sees Strong 4Th Qtr Earnings
+earn_130.txt	earn	Coleco Industries <Clc> Sees Profit In 1987
+earn_1283.txt	earn	Continental General Insurance <Cgic> 4Th Qtr Net
+earn_1466.txt	earn	Williams <Wmb> Has 4Th Qtr Charge
+earn_1541.txt	earn	Unitrode Corp <Utr> 4Th Qtr Jan 31 Loss
+earn_1620.txt	earn	Webcor Electronics <Wer> In Technical Default
+earn_1706.txt	earn	Steego Corp <Stg> 3Rd Qtr Jan 31 Loss
+earn_3480.txt	earn	Ultramar Plc <Umar.L> 1986 Year
+earn_3634.txt	earn	Vhc Ltd <Vhcl> 4Th Qtr Oper Net
+earn_4120.txt	earn	Kidston Says Higher Net Reflects Gold Sale Rise
+earn_4692.txt	earn	Alusuisse Sees Possible Break-Even In 1987
+earn_6113.txt	earn	Oshman'S <Oshm> Cites Weak Regional Economies
+earn_6335.txt	earn	Cathay Pacific Airways Ltd <Caph.Hk> Year 1986
+earn_6461.txt	earn	Rhodes <Rhds> Sees Sharply Lower 4Th Qtr Net
+earn_6816.txt	earn	Laenderbank Expects Modest Profit Rise In '87
+earn_7061.txt	earn	Carter Hawley Hale Stores Inc <Chh> 4Th Qtr Loss
+earn_7212.txt	earn	Rexnord Inc <Rex> 1St Qtr Jan 31 Loss
+earn_7762.txt	earn	Balance Computer Corp 3Rd Qtr Jan 31 Loss
+earn_7874.txt	earn	Advanced Institutional <Aims> Cuts Workforce
+earn_8039.txt	earn	Sulpetro Loss Due To Writedowns, Asset Disposals
+earn_8258.txt	earn	American Motors <Amo> Statement Qualified
+earn_8457.txt	earn	Manhattan National Corp <Mlc> 4Th Qtr Loss
+earn_8579.txt	earn	Bay Financial Corp <Bay> 3Rd Qtr Feb 28
+earn_8668.txt	earn	Prudential Corp Plc <Prul.L> 1986 Year
+earn_8992.txt	earn	New Process Co <Noz> Sets Qtly Payout
+earn_9373.txt	earn	Hovnanian Enterprises <Hov> Earnings To Rise
+earn_9413.txt	earn	Int'L Broadcasting <Ibca> Sets Reverse Split
+earn_10041.txt	earn	Volvo 1986 Result Off Slightly From 1985
+earn_10272.txt	earn	Bp Australia Reports 16.15 Mln Dlr Year Loss
+earn_10445.txt	earn	Westinghouse <Wx> Sees Higher Earnings Growth
+earn_10544.txt	earn	Llc <Llc>, Amalgamated Report Six Months Net
+earn_10648.txt	earn	Bfg Partial Operating Profits Fall Sharply In 1986
+earn_10790.txt	earn	Oracle Systems <Orcl> Files For Offering
+earn_11211.txt	earn	Nippon Columbia To Make Bonus Stock Issues
+earn_11221.txt	earn	<Cgee Alsthom> Year To End-December 1986
+earn_11510.txt	earn	Elcor <Elk> Ups Qtly Div, Sets Stock Split
+earn_11713.txt	earn	Orion Capital Corp <Oc> 4Th Qtr Loss
+earn_12077.txt	earn	Walker Telecommunications Corp <Wtel> 4Th Qtr
+earn_12240.txt	earn	Hi-Port Industries Inc <Hipt> 4Th Qtr Net
+earn_12341.txt	earn	Belden And Blake Energy Co <Bbe> 4Th Qtr
+acq_724.txt	acq	Wavehill International To Make Acquisition
+acq_725.txt	acq	Security Pacific <Spc> Completes Merger
+acq_2128.txt	acq	U.S. Okays Usair <U> Pacific Southwest Purchase
+acq_2491.txt	acq	Pesch Unit Seeks Balance Of Republic Health
+acq_2505.txt	acq	Conagra <Cag> To Acquire Monfort <Mmft>
+acq_3009.txt	acq	Standard Pacific <Spf> Acquires South Bay S/L
+acq_3356.txt	acq	Viacom <Via>, Nat'L Amusements Seek Fast Merger
+acq_5094.txt	acq	Cablevision To Buy Valley Cable For 100 Mln Dlr
+acq_5411.txt	acq	Avaq International To Seek Commitment On Deal
+acq_6059.txt	acq	Allwaste <Alws> To Buy Related Company
+acq_6157.txt	acq	Taft <Tfb> Stock Rises On Proposal
+acq_6886.txt	acq	Greyhound Corp <G> Completes Bus Line Sale
+acq_6961.txt	acq	Sanwa Bank Acquires Small Stake In Portuguese Bank
+acq_7490.txt	acq	Group Has 6.4 Pct Of Atlantic Research <Atrc>
+acq_7627.txt	acq	Fleet <Flt> Could Face Connecticut Divestiture
+acq_8204.txt	acq	General Partners In Gencorp <Gy> Proxy Fight
+acq_8406.txt	acq	Allegheny <Ai> Sued Over Proposed Buyout
+acq_8628.txt	acq	Nippon Life, Shearson Tie-Up Seen Setting Trend
+acq_8778.txt	acq	Cyclops <Cyl> Says Dixons Agreements Binding
+acq_8916.txt	acq	<Paul'S Place Inc> Control Changes
+acq_9064.txt	acq	Maryland National <Mdnt> Sees New Name
+acq_9557.txt	acq	Helm <H> Sells Additional Shares In Bamberger
+acq_9582.txt	acq	U.S. Securities Group Backs Insider Restraints
+acq_9607.txt	acq	Lear-Siegler Holding To Divest Aerospace Unit
+acq_10311.txt	acq	Japan Acts To Cool U.S. Anger On Telecoms Dispute
+acq_10361.txt	acq	Brierley Bids 4.35 Dollars/Share For Progressive
+acq_10435.txt	acq	Hudson'S Bay To Sell Wholesale Unit
+acq_11237.txt	acq	Csr Bids 2.20 Dlrs A Share For Pioneer Sugar Mills
+acq_11274.txt	acq	Alpha Industries <Aha> Sells Division
+acq_11661.txt	acq	Gaf <Gaf> Plans No Changes If Offer Accepted
+acq_11888.txt	acq	Sosnoff Ends Pratt <Prat>/Southmark <Sm> Deal
+acq_12049.txt	acq	Macandrews/Forbes Begins Revlon <Rev> Offer
+acq_12195.txt	acq	Talking Point/Purolator Courier <Pcc>
+acq_12321.txt	acq	Gould <Gld> Completes Sale Of Division
+acq_12331.txt	acq	French Firm Has Five Pct Of Calif. Water <Cwtr>
+acq_12390.txt	acq	Galveston To Aquire Mine Property Interests
+acq_12532.txt	acq	Eli Lilly <Lly> To Sell Elizabeth Arden Unit
+acq_13023.txt	acq	Fcs Laboratories <Fcsi> Terminates Deal Talks
+acq_14263.txt	acq	Acme Precision <Acl> Sets Holder Vote On Buyout
+acq_14506.txt	acq	Berry Petroleum, Norris Oil <Noil> To Merge
+crude_194.txt	crude	Marathon Petroleum Reduces Crude Postings
+crude_248.txt	crude	Saudi Arabia Reiterates Commitment To Opec Pact
+crude_353.txt	crude	Kuwait Minister Says No Emergency Opec Talks Set
+crude_1343.txt	crude	Api Says Distillate, Gas Stocks Off In Week
+crude_1711.txt	crude	Texas Oil Regulator Calls For State Tax Breaks
+crude_1909.txt	crude	Opec Sticking Firm On Official Prices - Subroto
+crude_2046.txt	crude	Diamond Shamrock <Dia> Raises Crude Oil Postings
+crude_2973.txt	crude	Ecuador To Export No Oil For Four Months, Official
+crude_3303.txt	crude	Canadian Oil Companies Raise Crude Prices
+crude_3452.txt	crude	Iranian Oil Minister In Uae Talks
+crude_3556.txt	crude	Ecuador Crude Oil Exports Stopped For Five Months
+crude_3980.txt	crude	Eia Says Distillate, Gas Stocks Off In Week
+crude_4039.txt	crude	Ecuador To Ask Opec To Raise Export Quota
+crude_4713.txt	crude	Subroto Sees Oil Market Continuing Bullish
+crude_5123.txt	crude	Saudis Drop Condition For Oil Sale To Brazil
+crude_5125.txt	crude	Saudi Arabia Decides To Accept Brazil Credit
+crude_5273.txt	crude	Saudi Oil Minister Sees No Need To Alter Pact
+crude_6060.txt	crude	Exxon <Xon> May Close One French Refinery
+crude_6111.txt	crude	Plains <Plns> Posts Reserves Increases
+crude_6119.txt	crude	U.S. Warns Of Dependence On Foreign Oil
+crude_6177.txt	crude	Opec Wants 18 Dlr Oil Price - Oapec Official
+crude_6301.txt	crude	Api Says Distillate, Gas Stocks Off In Week
+crude_6746.txt	crude	Doe Secretary Proposes Oil Tax Incentives
+crude_6791.txt	crude	No Immediate Plans To Close Refinery - Esso Saf
+crude_7067.txt	crude	Canadian Roxy In New Alberta Oil Discovery
+crude_8167.txt	crude	Iraq Reports Raids Iran'S Nowruz Oil Field
+crude_8209.txt	crude	Study Says Oil Price Fall Spurs Bankruptcies
+crude_8598.txt	crude	Australian Minister Sees Targeted Oil Tax Strategy
+crude_8765.txt	crude	U.S. Energy Secretary Optimistic On Incentives
+crude_8835.txt	crude	Oil Tax Break Ridiculed By U.S. House Taxwriter
+crude_9253.txt	crude	Oil Analyst Sees Papua New Guinea As Good Prospect
+crude_9279.txt	crude	Norway Offers 11Th Licence Round Offshore Blocks
+crude_9293.txt	crude	Thatcher Defends Uk Oil Policy In Saudi Interview
+crude_9527.txt	crude	Ecuador Negotiates With Nigeria For Lending Oil
+crude_9674.txt	crude	Latin Oil Producers To Meet In Caracas
+crude_10947.txt	crude	Crude Oil Netbacks Up In U.S., Mediterranean
+crude_11118.txt	crude	Exxon (Xon) Sees Synfuels Role By Year 2000
+crude_12775.txt	crude	Closure Of Bp Sweden Refinery Forecast
+crude_13096.txt	crude	Brazil To Buy 30,000 Bpd Of Kuwaiti Oil
+crude_13142.txt	crude	Petrobras Sees Raising Export Of Fuel In 1987
+trade_925.txt	trade	China Calls For Better Trade Deal With U.S.
+trade_1356.txt	trade	U.S. Senate Panel Could Consider Trade Measure
+trade_1839.txt	trade	Yeutter Plans Trade Trip To China This Summer
+trade_1863.txt	trade	Yeutter Concerned About U.S. Export Picture
+trade_3553.txt	trade	Soviet Economist Sees Few Gains In U.S. Trade
+trade_4115.txt	trade	Canada January Trade Surplus 533 Mln Dlrs
+trade_4513.txt	trade	No Clear Evidence Trade Gap Reversed - Volcker
+trade_5274.txt	trade	Turkish Trade Deficit Widens In 1986
+trade_5288.txt	trade	Baldrige Warns Of World Trade War Danger
+trade_5684.txt	trade	Brazil Trade Surplus Rises In February
+trade_5908.txt	trade	Japan Alerts Gatt To South Korea Import Plan
+trade_6976.txt	trade	China, Taiwan Trade Via Hong Kong Fell In 1986
+trade_7135.txt	trade	Economic Spotlight - U.S. Deficit With Nics
+trade_8102.txt	trade	Gatt Success Will Take Pressure, N.Z. Minister
+trade_8141.txt	trade	Japan Says It Trying To Expand Domestic Demand
+trade_8151.txt	trade	Australian Minister Says Agriculture Gatt Priority
+trade_8212.txt	trade	Finland February Trade Surplus At 641 Mln Markka
+trade_8244.txt	trade	Japan Says It Trying To Expand Domestic Demand
+trade_8554.txt	trade	Amstutz Says Farm Trade Accord Possible In 1988
+trade_8602.txt	trade	Nakasone Intervenes In Microchip Dispute With U.S.
+trade_8624.txt	trade	German February Import Prices Fall
+trade_8635.txt	trade	Canada Outlines Gatt Agricultural Reform Plan
+trade_8662.txt	trade	Yeutter Sees Gatt Consensus On Farm Trade Reform
+trade_8676.txt	trade	Yeutter Says U.S.-Japan Trade Difficulties Remain
+trade_8692.txt	trade	Taiwan Proposes Further Tariff Cuts
+trade_8725.txt	trade	Gatt Round May Stop Growing Trade Problems: U.S.
+trade_9194.txt	trade	China To Tighten Import Control, Cut Export Costs
+trade_9712.txt	trade	Trade Surplus Cut Would Benefit Japan - Sumita
+trade_10530.txt	trade	Reagan Ready To Impose Trade Curbs Against Japan
+trade_10608.txt	trade	Japan'S Chip Makers Angered By U.S. Sanction Plans
+trade_10625.txt	trade	Islamic Banks Establish 50 Mln Dlr Trade Portfolio
+trade_10825.txt	trade	Yugoslav Trade Falls Sharply Statistics Show
+trade_10905.txt	trade	Economic Spotlight - U.S. Congress Raps Japan
+trade_11225.txt	trade	Japan To Cut Microchip Output, Boost Imports
+trade_11315.txt	trade	Ec Approves Mediterranean Financial Packages
+trade_11545.txt	trade	White House Discounts Threat Of Trade War
+trade_12473.txt	trade	Japan/U.S. Will Be At Odds While Trade Lopsided
+trade_13045.txt	trade	Uk Minister Looks To Ease Tension With Japan
+trade_13946.txt	trade	Volcker Urges Quick Aid To Debtor Nations
+trade_14012.txt	trade	Volcker Pushes Spending Cuts Over Trade Bill
+money-fx_247.txt	money-fx	Gulf Bond, Stock Markets Lag Behind, Gib Says
+money-fx_256.txt	money-fx	Zambia To Retain Currency Auction, Says Kaunda
+money-fx_915.txt	money-fx	Saudi Riyal Deposit Rates Ease
+money-fx_3001.txt	money-fx	U.K. Money Market Shortage Forecast At 250 Mln Stg
+money-fx_3533.txt	money-fx	Bank Of England Does Not Intervene In Money Market
+money-fx_3554.txt	money-fx	Swiss Sight Deposits Fall 2.88 Billion Francs
+money-fx_4139.txt	money-fx	Treasury Secretary Baker Declines Comment On G-6
+money-fx_4712.txt	money-fx	Miyazawa Says Exchange Rates Will Stay Stable
+money-fx_4809.txt	money-fx	Economic Spotlight - Ems Marks Eighth Birthday
+money-fx_5176.txt	money-fx	Leading Industrial Nations To Meet In April
+money-fx_5190.txt	money-fx	Zambia, Imf Talks Hit Problems Over Food Subsidies
+money-fx_5201.txt	money-fx	German Banking Authorities Weigh Swap Regulations
+money-fx_6083.txt	money-fx	Zambian Exchange Auction To Resume At End Of March
+money-fx_6137.txt	money-fx	Gulf Arab Ministers Discuss Economic Cooperation
+money-fx_6576.txt	money-fx	Gulf Arab States Move Towards Economic Integration
+money-fx_7394.txt	money-fx	Italian Panel Urges Exchange Liberalization
+money-fx_8064.txt	money-fx	No Zimbabwe Dollar Devaluation - Central Bank
+money-fx_8074.txt	money-fx	Nigeria Changes Auction Rules To Defend The Naira
+money-fx_8563.txt	money-fx	Chicago Futures Leader Says Markets Can Adapt
+money-fx_8658.txt	money-fx	Sumita Says Bank Will Intervene If Necessary
+money-fx_8670.txt	money-fx	Major Nations Must Act On Currencies - Miyazawa
+money-fx_8796.txt	money-fx	Sudan Rejects Imf Demand For Devaluation
+money-fx_9764.txt	money-fx	Monetary Authorities Said To Lose Credibility
+money-fx_10356.txt	money-fx	U.K. Money Market Given 265 Mln Stg Assistance
+money-fx_10606.txt	money-fx	Taiwan To Study Suspending Forex Controls
+money-fx_10618.txt	money-fx	Official Wants Arab Fund To Help Lebanese Pound
+money-fx_10749.txt	money-fx	Japan Conducts Currency Survey Of Big Investors
+money-fx_10773.txt	money-fx	Philadelphia Exchange To Extend Hours For Asia
+money-fx_10913.txt	money-fx	Fed Will Buy Bills For Customer After Auction
+money-fx_11228.txt	money-fx	Uk Money Market Given Further 570 Mln Stg Help
+money-fx_11234.txt	money-fx	Call Money Pressure From Large German Banks
+money-fx_11430.txt	money-fx	Treasury'S Baker Says U.S. Backs Stability
+money-fx_11798.txt	money-fx	U.K. Money Market Given 689 Mln Stg Early Help
+money-fx_12413.txt	money-fx	U.K. Money Market Deficit Forecast At 800 Mln Stg
+money-fx_12791.txt	money-fx	Stoltenberg Says Paris Accord Policy To Continue
+money-fx_13261.txt	money-fx	U.S. Credit Market Outlook - Cautious Trading
+money-fx_13270.txt	money-fx	Miyazawa Sees Big Nations Reaffirming Paris Pact
+money-fx_13404.txt	money-fx	Bundesbank Sets New Repurchase Tender
+money-fx_13958.txt	money-fx	Italy Says G-7 Gives Chance To Verify Tokyo Accord
+money-fx_14757.txt	money-fx	Japan Seeks To Strengthen Paris Currency Accord
+interest_233.txt	interest	Italian Treasury Cuts Interest On Certificates
+interest_322.txt	interest	Japan To Promote Interest Rate Liberalisation
+interest_1078.txt	interest	Fed Expected To Add Temporary Reserves
+interest_2064.txt	interest	Bankers Welcome Spanish Reserve Requirement Hike
+interest_2228.txt	interest	Bank Of England Resists Pressure For Rate Cut
+interest_2725.txt	interest	Bank Of England Pressure Holds Base Rates
+interest_2979.txt	interest	German Government Needs Seen Raising Bond Yields
+interest_3007.txt	interest	National Westminster Bank Cuts Base Rate
+interest_3043.txt	interest	National Westminster Bank Cuts Base Rate
+interest_3111.txt	interest	U.K. Issues One Billion Stg Bond Tranche
+interest_3133.txt	interest	Lloyds Bank Matches Base Rate Cut To 10.5 Pct
+interest_3219.txt	interest	Citibank Follows U.K. Base Rate Cut To 10.5 Pct
+interest_3371.txt	interest	U.S. Bill Auction Rates Average 5.63, 5.59 Pct
+interest_3449.txt	interest	Sumita Says Little Room For Bank To Ease Policy
+interest_3539.txt	interest	Jamaica Agrees Draft Bank Debt Rescheduling
+interest_6091.txt	interest	Analysts See Early One Point Cut In U.K. Base Rate
+interest_6352.txt	interest	Thai Banks Weigh New Interest Rate Cut
+interest_6453.txt	interest	West German Banks Slowly Cutting Key Savings Rates
+interest_6483.txt	interest	Bank Of England Lends One Billion Stg At 10 Pct
+interest_6764.txt	interest	House Subcommittee Votes Credit Card Rate Cap
+interest_8103.txt	interest	Japan Long-Term Prime Seen Cut To Record Low Soon
+interest_8137.txt	interest	German Bond Yields Seen Falling In Near Term
+interest_8401.txt	interest	Standard Federal <Sfb> Offers Zero-Point Loan
+interest_8991.txt	interest	Citicorp <Cci> Rules Out Credit Card Price War
+interest_9675.txt	interest	Australian Reserve Bank Cuts Rediscount Rate
+interest_9841.txt	interest	Bank Of Spain Provides Year Record Assistance Funds
+interest_9943.txt	interest	Fed Expected To Add Reserves
+interest_10156.txt	interest	N.Y. Bank Discount Borrowings Nil In Week
+interest_10545.txt	interest	Gros Denies Court Action Against Brazil
+interest_11314.txt	interest	U.S. Treasury'S Baker Sees Expansion Continuing
+interest_11817.txt	interest	H.K. Banks To Raise Prime Rates Soon, Dealers Say
+interest_11831.txt	interest	Indian Rate Cuts To Spark Industry, Agriculture
+interest_12027.txt	interest	Treasury'S Baker Hopes Prime Rate Rise Temporary
+interest_12197.txt	interest	Canadian Imperial Bank Lowering Visa Rates
+interest_12398.txt	interest	Westpac In N.Z. Raises Indicator Lending Rate
+interest_12469.txt	interest	Westpac In N.Z. Raises Indicator Lending Rate
+interest_12732.txt	interest	Anz Bank In N.Z. Raises Indicator Lending Rate
+interest_12774.txt	interest	Belgium Cuts Treasury Certificate Rates
+interest_14270.txt	interest	Volcker Says Fed Policy Not Linked To Rate Rise
+interest_14293.txt	interest	U.S. Says No Pact On Relief For Poorest States
+ship_281.txt	ship	China Signs World Bank Loan For Tianjin Port
+ship_969.txt	ship	Neither Side Optimistic On Rotterdam Port Issues
+ship_2012.txt	ship	Blizzard Closes Bosphorus
+ship_2819.txt	ship	Channel Ferry Reported Sinking Off Belgium
+ship_2853.txt	ship	Two Hundred People Rescued From Sinking Ferry
+ship_2958.txt	ship	Ferry Disaster May Rank Among Worst Tragedies
+ship_2968.txt	ship	Experts Had Expressed Fears Over Ro-Ro Safety
+ship_2971.txt	ship	Brazil Seamen Continue Strike After Court Decision
+ship_3028.txt	ship	Brazil Seamen Continue Strike Despite Court
+ship_3110.txt	ship	Gale Force Winds Buffet Great Lakes
+ship_3217.txt	ship	Ferry Disaster Claims Could Top 30 Mln Stg
+ship_3347.txt	ship	Union, Shippers Agree To Cut N.Y. Port Costs
+ship_3349.txt	ship	Csx <Csx> Unit Sets Improved Shipping Service
+ship_3572.txt	ship	Dutch Port Union To Meet Parliamentarians Today
+ship_3973.txt	ship	Senator Lugar Calls For Cargo Preference Repeal
+ship_4061.txt	ship	Striking Brazil Seamen Threaten Mass Resignation
+ship_4617.txt	ship	Two Brazilian Shipping Firms Settle With Strikers
+ship_4740.txt	ship	Two Brazilian Shipping Firms Settle With Strikers
+ship_5191.txt	ship	Japan Line Selling Tankers And Bulkers
+ship_5330.txt	ship	Brazilian Bank Workers Decide On National Strike
+ship_5818.txt	ship	Japan Foreign Shipbuilding Orders Rise In February
+ship_6436.txt	ship	Ships Held Up At Calcutta
+ship_6714.txt	ship	Shell Canada <Shc> To Sell Tankers To Socanav
+ship_7119.txt	ship	Accord Said In Sight In Brazil Seamen'S Strike
+ship_7534.txt	ship	Chinese Port Underused Despite Congestion Nearby
+ship_7642.txt	ship	High Winds Keep Vessels Trapped In Baltic Ice
+ship_7961.txt	ship	Freight, Insurance Proposed For Ccc Sales - Usda
+ship_8109.txt	ship	Iran Says It Intends No Threat To Gulf Shipping
+ship_8214.txt	ship	N.Z. Ports Reopen, But Further Disruption Likely
+ship_8688.txt	ship	Iran Said To Test Fire Silkworm Missile In Hormuz
+ship_9479.txt	ship	Brazilian Labour Unrest Spreads, Many Banks Shut
+ship_10388.txt	ship	Stormy Weather To Disrupt North Sea Shipping
+ship_10394.txt	ship	Abidjan Port Activity Rises
+ship_10559.txt	ship	Biffex Looking To Join New Futures Exchange
+ship_10748.txt	ship	B And C Reorganises Commercial Operations
+ship_11587.txt	ship	U.S. Cargo Preference Squabble Continues
+ship_12179.txt	ship	Agency Reports 41 Ships Waiting At Panama Canal
+ship_12823.txt	ship	Australia Tug Crews Bar Foreign Container Ships
+ship_12924.txt	ship	Agency Reports 30 Ships Waiting At Panama Canal
+ship_13247.txt	ship	U.S. Navy Said Increasing Presence Near Gulf
+sugar_46.txt	sugar	U.S. Sugar Imports Down In Week - Usda
+sugar_293.txt	sugar	Indian Sugar Output Rises In First Four Months
+sugar_1519.txt	sugar	Dom Republic Sells Czarnikow 35,000 Tons Sugar
+sugar_1598.txt	sugar	India Buys Up To 10 Cargoes Sugar - Traders
+sugar_1785.txt	sugar	Peru Sugar Harvest Seen Lower -- Usda
+sugar_1975.txt	sugar	Turkey To Import 100,000 Tonnes Of Crystal Sugar
+sugar_2206.txt	sugar	India Bought At Least Eight Cargoes Sugar--Trade
+sugar_2246.txt	sugar	Turkey Seeking 100,000 Tonnes Sugar - Trade
+sugar_2964.txt	sugar	Bangladesh Sugar Production Almost Doubles
+sugar_3492.txt	sugar	Ec Commission Declines Comment On Sugar Offer
+sugar_3511.txt	sugar	Trade Says Ec Sugar Tender Hard To Forecast
+sugar_3589.txt	sugar	Agency To Review Johnson And Johnson Sweetener
+sugar_3701.txt	sugar	German Sugar Offers Put At About 100,000 Tonnes
+sugar_3792.txt	sugar	Licht Sees Stagnant European Beet Area
+sugar_4117.txt	sugar	Hungarian 1987 Sugar Beet Area Little Changed
+sugar_4898.txt	sugar	Cuba Sugar Crop Seen At Least Same As Last Year
+sugar_6486.txt	sugar	U.K. Intervention Board Details Ec Sugar Sales
+sugar_6657.txt	sugar	Sugar Prices Too Low To Boost Latin Output
+sugar_6935.txt	sugar	Czarnikow Expects Lower European Sugar Output
+sugar_7308.txt	sugar	Ec May Offer Intervention Sugar To Local Market
+sugar_7512.txt	sugar	International Sugar Pact To Be Renegotiated
+sugar_7569.txt	sugar	Japan Slightly Reduces Sugar Consumption Estimate
+sugar_8654.txt	sugar	German Feb Sugar Stocks Up In Year, Down In Month
+sugar_8683.txt	sugar	Soviet Sugar Imports Higher In Oct/Nov
+sugar_9069.txt	sugar	U.S. Sugar Quota May Be Eased, Congressman Says
+sugar_9124.txt	sugar	Japan'S 1986/87 Sugar Cane Output Seen Falling
+sugar_9163.txt	sugar	Sri Lankan Government To Stop Importing Sugar
+sugar_9207.txt	sugar	Uncertainty Surrounds Ec Sugar Tender Result-Trade
+sugar_9305.txt	sugar	U.K. Intervention Board Details Ec Sugar Sales
+sugar_9746.txt	sugar	Ec Sugar Tender Seen As Further Concession
+sugar_10299.txt	sugar	Philippines To Lobby U.S. For Higher Sugar Quota
+sugar_10306.txt	sugar	Philippine Sugar Crop Set At 1.6 Mln Tonnes
+sugar_10687.txt	sugar	Australian Sugar Areas Said Receiving Some Rain
+sugar_11173.txt	sugar	Thailand Expects Smaller Sugarcane Output
+sugar_11387.txt	sugar	Beghin-Say Says Sugar Offer To Ec Still Stands
+sugar_11826.txt	sugar	Sugar Traders Forecast Likely Ec Sugar Rebate
+sugar_11893.txt	sugar	U.K. Intervention Board Details Ec Sugar Sales
+sugar_12772.txt	sugar	London Sugar Trades At Session Highs By Midmorning
+sugar_12778.txt	sugar	Recent Sugar Fall Sparks Soviet, Chinese Buying
+sugar_12790.txt	sugar	Beghin-Say Not Planning To Withdraw Sugar
+coffee_42.txt	coffee	Ico Producers To Present New Coffee Proposal
+coffee_75.txt	coffee	Ico Exporters To Modify New Proposal
+coffee_249.txt	coffee	Coffee Quota Talks Continue, No Accord Seen Likely
+coffee_290.txt	coffee	Ico Talks On Coffee Quotas To Resume At Noon
+coffee_562.txt	coffee	Ico Quota Talks Continue, Outcome Hard To Gauge
+coffee_754.txt	coffee	Senior Delegates Pessimistic On Ico Talks
+coffee_842.txt	coffee	Ico Council Ends In Failure To Agree Quotas
+coffee_1085.txt	coffee	Coffee Talks Collapse Eases Need For U.S. Bill
+coffee_1207.txt	coffee	Ico Pact Unlikely By Autumn - Italian Adviser
+coffee_1246.txt	coffee	Peru Coffee Crop Unaffected By Rains
+coffee_1312.txt	coffee	Coffee May Fall More Before New Quota Talks
+coffee_1842.txt	coffee	Rio Coffee Trade Prefers No Pact To Quota Cut
+coffee_1880.txt	coffee	Coffee Price Drop Not Affecting Colombia'S Debt
+coffee_1889.txt	coffee	Ivory Coast Says Coffee Price Fall Short-Lived
+coffee_1960.txt	coffee	Creditor Banks May Buy Into Singapore Coffee Firm
+coffee_2115.txt	coffee	Brazil Has No Set Coffee Export Targets - Ibc
+coffee_2553.txt	coffee	Costa Rica Optimistic About Reforming Ico
+coffee_4071.txt	coffee	Indonesia Pressing For Compromise Over Coffee
+coffee_4267.txt	coffee	No Near Term Brazil Coffee Moves Expected
+coffee_4603.txt	coffee	Colombia'S Coffee Marketing To Be More Flexible
+coffee_4785.txt	coffee	Uganda Re-Routes Coffee Exports Through Kisumu
+coffee_5002.txt	coffee	Colombia Opens April/May Coffee Registrations
+coffee_5471.txt	coffee	Colombia Coffee Exporters Believe In Pragmatism
+coffee_6912.txt	coffee	Ibc President To Attend Managua Coffee Meeting
+coffee_7124.txt	coffee	Colombia Will Not Attend Managua Coffee Meeting
+coffee_7888.txt	coffee	Ibc President Leaves For Producer Meeting - Ibc
+coffee_8193.txt	coffee	Good Demand For Colombians On Bremen Market
+coffee_10100.txt	coffee	Cardenas Sees No Major Decisions At Ico Meeting
+coffee_10682.txt	coffee	Paton Reports U.S. Green Coffee Roastings Higher
+coffee_10752.txt	coffee	Top Qualities Sought On Hamburg Coffee Market
+coffee_10902.txt	coffee	Ico Board Seen Unlikely To Set New Coffee Talks
+coffee_10959.txt	coffee	Ibc Expected To Maintain Coffee Export Formula
+coffee_11372.txt	coffee	Guatemala To Host Other Milds Coffee Meeting
+coffee_11866.txt	coffee	Ico Coffee Producers To Discuss Market Situation
+coffee_12340.txt	coffee	Coffee Futures At Six-Year Low, Under 1 Dlr/Lb
+coffee_12355.txt	coffee	Coffee Futures Under Dlr A Pound At Six-Year Low
+coffee_12490.txt	coffee	Other Milds Coffee Producers To Meet May 4
+coffee_13170.txt	coffee	Ibc Could Close May Export Registrations Tonight
+coffee_13201.txt	coffee	Ibc Closes Export Registrations - Exporters
+coffee_14418.txt	coffee	U.S. Certified Coffee Stocks Down In Latest Week
+gold_697.txt	gold	Currencies Could Influence Bullion Again-Montagu
+gold_1082.txt	gold	More Gold Detected At Doyon Mine
+gold_1897.txt	gold	Reagan'S Remarks Help Gold To Recover In Hong Kong
+gold_1918.txt	gold	Bhp To Float Gold Unit With One-For-Three Issue
+gold_2411.txt	gold	Giant Bay <Gbylf> Details Gordon Lake Deposit
+gold_3327.txt	gold	Carolin Mines <Crlnf> Has New Assay Results
+gold_3625.txt	gold	Sigma Mines Details Gold Ore Reserves
+gold_3997.txt	gold	Franco Nevada Says Stock Rise Due To Drilling
+gold_4407.txt	gold	"Britannia" Coin To Sell At Premium
+gold_4648.txt	gold	Japan Cabinet Approves Bill On Gold Coin Issues
+gold_4708.txt	gold	Japan Cabinet Approves Bill On Gold Coin Issues
+gold_4816.txt	gold	Haiti Announces Find Of Ore-Rich Gold Field
+gold_5209.txt	gold	Japan'S Dowa Mining To Produce Gold From April
+gold_5255.txt	gold	German Bank Sees Higher Gold Price For 1987
+gold_5323.txt	gold	German Bank Sees Higher Gold Price For 1987
+gold_5526.txt	gold	Levon Resources <Lvnvf> Gold Assays Improved
+gold_5541.txt	gold	Bp <Bp> Unit Sees Mine Proceeding
+gold_5564.txt	gold	Levon Resources Reports Improved Gold Assays
+gold_5932.txt	gold	<Viceroy Resource Corp> Details Gold Assays
+gold_5958.txt	gold	Viceroy Resource Corp Details Gold Assays
+gold_6658.txt	gold	Morgan Bank Plans Warrants For Gold At 425 Dlrs
+gold_7023.txt	gold	Some 7,000 South African Miners Return To Work
+gold_7166.txt	gold	Murgold Resources <Mgdvf> Details Assays
+gold_7629.txt	gold	Geodome <Goedf> To Start Mine Construction
+gold_7823.txt	gold	Geodome Resources <Goedf> To Proceed With Mine
+gold_7985.txt	gold	Lac Minerals <Lac> To Close Lake Shore Mine
+gold_8331.txt	gold	Bp <Bp> Unit To Build Gold Extraction Plant
+gold_8757.txt	gold	S. Africa Gold Mining Industry Had Record Year
+gold_8948.txt	gold	<D'Or Val Mines Ltd> Finds High-Grade Order
+gold_9799.txt	gold	German Analysts See Gold Rising In 2Nd Half 1987
+gold_9866.txt	gold	U.S. Gold Eagle Sales Projected At 3.1 Mln Ounces
+gold_10214.txt	gold	Canamax, Pacific Trans-Ocean Approve Production
+gold_10216.txt	gold	Gold Production To Start At Ketza River
+gold_10662.txt	gold	Peru Says New Gold Deposits Worth 1.3 Billion Dlrs
+gold_10811.txt	gold	Peru Announces Large New Gold Find
+gold_10868.txt	gold	<Cornucopia Resources Ltd> In Drilling Program
+gold_11638.txt	gold	Echo Bay <Eco> Has Nevada Gold Discovery
+gold_12442.txt	gold	Industrial Action Ends At South African Mine
+gold_12987.txt	gold	Asamera <Asm> To Form New Mining Unit
+gold_13757.txt	gold	Syngold Defines Reserves On Deka Property

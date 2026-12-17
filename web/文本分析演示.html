@@ -207,6 +207,29 @@ code{background:#eef2fb;border-radius:6px;padding:1px 6px;font-size:.92em}
 .view .ctl{margin:14px 0 16px}
 details summary{color:#46526e}
 @media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.side{position:sticky;top:0;z-index:9;height:auto;padding:8px 10px;border-right:0;border-bottom:1px solid #edf0f7}.brand,.menu .grp{display:none}.menu{flex-direction:row;overflow-x:auto}.menu a{flex:none}.hero{padding:24px 20px}}
+/* ---- 文章推荐页（MMR） ---- */
+#v-reco .in{max-width:1240px}
+.rc-lam{display:grid;gap:6px;margin:6px 0 4px;max-width:560px}
+.rc-lam input[type=range]{width:100%;min-height:32px;padding:0;border:0;accent-color:#5b7cfa;background:transparent}
+.rc-ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.rc-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0 4px}
+.rc-metrics .card{padding:14px 18px}
+.rc-metrics b{display:block;font-size:14px;color:var(--mute);font-weight:600;margin-bottom:6px}
+.rc-pair{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:15px;align-items:baseline}
+.rc-pair strong{font:600 22px/1.2 var(--fh);color:var(--ink)}
+.rc-pair span{color:var(--mute);font-size:13px}
+.rc-list{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.rc-list li{border:1px solid #edf0f7;border-radius:12px;padding:10px 12px;background:#fff}
+.rc-list li.out{opacity:.62}
+.rc-t{display:flex;gap:8px;align-items:baseline}
+.rc-t em{font-style:normal;font-weight:700;color:#5b7cfa;min-width:1.6em}
+.rc-t b{font-weight:600;font-size:15px;line-height:1.35}
+.rc-chip{display:inline-block;font-size:12px;border-radius:999px;padding:1px 8px;background:#f1f3f8;color:#56627e;margin-right:4px;white-space:nowrap}
+.rc-chip.same{background:#e7f7f1;color:#0b7a5c}
+.rc-new{display:inline-block;font-size:12px;border-radius:999px;padding:0 7px;background:#fff1e6;color:#b5520f;font-weight:600}
+.rc-nums{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:4px;font-variant-numeric:tabular-nums}
+.rc-nums i{font-style:normal;color:var(--ink);font-weight:600}
+.rc-kw{font-size:13px;color:#56627e;margin-top:2px}
 </style>
 
 </head>
@@ -223,6 +246,8 @@ details summary{color:#46526e}
 <a href="#sort" data-v="sort"><i style="background:#b083f0"></i>归并排序 Top N</a>
 <a href="#sim" data-v="sim"><i style="background:#ff9f6b"></i>TF-IDF 相似度</a>
 <a href="#topk" data-v="topk"><i style="background:#e6b422"></i>Top K 最小堆</a>
+<span class="grp">推荐</span>
+<a href="#reco" data-v="reco"><i style="background:#ee7fac"></i>文章推荐 MMR</a>
 <span class="grp">其他</span>
 <a href="#about" data-v="about"><i style="background:#c3cad8"></i>说明</a>
 </nav>
@@ -241,6 +266,7 @@ details summary{color:#46526e}
 <a href="#sort" class="tile"><span class="dot" style="background:#b083f0"></span><b>归并排序 Top N</b><em>稳定排序让同频词保持字母序</em></a>
 <a href="#sim" class="tile"><span class="dot" style="background:#ff9f6b"></span><b>TF-IDF 相似度</b><em>常见词怎样被降权</em></a>
 <a href="#topk" class="tile"><span class="dot" style="background:#e6b422"></span><b>Top K 最小堆</b><em>堆顶是目前最差的入选者</em></a>
+<a href="#reco" class="tile"><span class="dot" style="background:#ee7fac"></span><b>文章推荐 MMR</b><em>相关性和多样性的权衡，λ 滑块实时对比</em></a>
 </div>
 </div></section>
 <section class="view" id="v-run"><div class="in">
@@ -338,12 +364,36 @@ details summary{color:#46526e}
 </div>
 </div></section>
 
+<section class="view" id="v-reco"><div class="in">
+<h2>文章推荐：普通 Top-K 与 MMR 多样性重排</h2>
+<p>选一篇“正在阅读”的文章，左边是只按相关性排的 TF-IDF 余弦 Top-K，右边是先用最小堆取 Top-L 候选、再用 MMR 贪心重排的结果。拖动 λ 看推荐列表怎样变化。</p>
+<div class="flow"><b>当前文章</b>→<b>TF-IDF 向量</b>→<b>双指针余弦</b>→<b>最小堆 Top-L</b>→<b>MMR 贪心重排</b>→<b>Top-K</b></div>
+<p class="note" id="rcSrc"></p>
+<div class="card">
+<div class="ctl"><label for="rcQ"><b>当前阅读文章</b></label><select id="rcQ" style="flex:1 1 360px;max-width:100%"></select></div>
+<div class="rc-lam">
+<label for="rcL"><b>λ = <span id="rcLv">0.7</span></b></label>
+<input type="range" id="rcL" min="0" max="1" step="0.1" value="0.7" aria-describedby="rcLh">
+<div class="rc-ends" id="rcLh"><span>0：优先降低冗余</span><span>1：仅考虑相关性</span></div>
+</div>
+<p class="note">MMR 得分 = λ × 相关性 − (1 − λ) × 最大冗余度。相关性 = 与当前文章的余弦相似度；最大冗余度 = 与已经选入的文章的最大余弦相似度。</p>
+</div>
+<div class="rc-metrics" id="rcM"></div>
+<div class="grid2 rc-cols">
+<div class="card"><h3 style="margin-top:0">Baseline：TF-IDF + 余弦 Top-<span class="rcK"></span></h3><p class="note">只按相关性排序。“冗余度”是它与列表中排在前面的文章的最大相似度，只用来对比。</p><ol class="rc-list" id="rcB"></ol></div>
+<div class="card"><h3 style="margin-top:0">MMR：Top-<span id="rcLL"></span> 候选 + 贪心重排</h3><p class="note">按 MMR 选中的先后顺序排列（不再二次排序）。<span class="rc-new">新</span> 表示不在左边列表里的文章。</p><ol class="rc-list" id="rcR"></ol></div>
+</div>
+<p class="note">“同主题”指与当前文章的 Reuters 主题标签相同，标签是数据集原有的人工标注，这里只作参考，不等于读者真正觉得有用。关键词是两篇文章共同出现且 TF-IDF 权重乘积最大的词；本项目没有去停用词，所以偶尔会出现 the 这类词。运行时间是 C++ 程序导出数据时在生成数据的那台机器上测得（每种设置 5 次取中位数），与网页打开的速度无关。</p>
+</div></section>
+
 <section class="view" id="v-about"><div class="in">
 <h2>说明</h2>
-<p>本页面是答辩用的演示程序：把课设 C++ 程序（src/main.cpp）中的分词、BST、AVL、链地址哈希表、归并排序、TF-IDF、余弦相似度和最小堆 Top K，按同样的逻辑用 JavaScript 重写，用于逐步展示过程。正式系统仍是 C++ 程序（analyzer.exe）。</p>
+<p>“文章推荐 MMR”页不在网页里计算：它显示的是 C++ 程序 <code>analyzer.exe experiment</code> 导出的 <code>web/data/recommend_data.js</code>，文章库是 Reuters-21578 新闻语料的 400 篇子集（10 个主题各 40 篇，见 README）。</p>
+<p>本页面是答辩用的演示程序：把课设 C++ 程序（src/ 下各模块）中的分词、BST、AVL、链地址哈希表、归并排序、TF-IDF、余弦相似度和最小堆 Top K，按同样的逻辑用 JavaScript 重写，用于逐步展示过程。正式系统仍是 C++ 程序（analyzer.exe）。</p>
 <p>内置文档库 12 篇与 data/corpus 相同，算出的相似度与 C++ 程序输出一致（例如 dog–dog2 的 TF-IDF 余弦 0.7669）。哈希桶号按 Windows MinGW 的 32 位 unsigned long 计算。页面不联网，直接用浏览器打开即可。</p>
 </div></section></main></div>
 <div id="tip" role="status"></div>
+<script src="data/recommend_data.js" charset="utf-8"></script>
 <script>{
 // ---- 与 src/main.cpp 同逻辑的 JS 演示实现 ----
 const tokenize=t=>(t.match(/[A-Za-z]+/g)||[]).map(w=>w.toLowerCase());
@@ -677,12 +727,51 @@ function start(d){d=d||{};if(d.q){T.q=d.q;T.i=d.i||0;$('tIn').value=d.in||''}els
 start({});
 
 
-const VIEWS=['home','run','token','tree','hash','sort','sim','topk','about'];
+const VIEWS=['home','run','token','tree','hash','sort','sim','topk','reco','about'];
 function show(){let v=location.hash.slice(1);if(!VIEWS.includes(v))v='home';
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
  document.querySelectorAll('.menu a').forEach(a=>a.classList.toggle('act',a.dataset.v===v));
  window.scrollTo(0,0);requestAnimationFrame(()=>{if(v==='tree')tree();if(v==='topk')topk();if(v==='hash')hash()})}
 addEventListener('hashchange',show);show();
+}</script>
+<script>{
+// ---- 文章推荐页：只负责显示 data/recommend_data.js 里 C++ 程序算好的结果，不做任何推荐计算 ----
+const D=window.RECO_DATA, $r=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+if(!D){
+ $r('rcSrc').innerHTML='<b>没有找到推荐数据。</b>请先在仓库根目录运行 <code>analyzer.exe experiment</code>，它会生成 web/data/recommend_data.js，再刷新本页。';
+ document.querySelectorAll('#v-reco .card,#v-reco .grid2').forEach(e=>e.style.display='none');
+}else{
+ const A=D.articles; // [文件名, 标题, 标签, 总词数]
+ $r('rcSrc').innerHTML='数据来源：'+esc(D.source)+'。页面读取 web/data/recommend_data.js（C++ 程序 src/recommendation.cpp 的真实输出），K = '+D.K+'，L = '+D.L+'。';
+ document.querySelectorAll('.rcK').forEach(e=>e.textContent=D.K);$r('rcLL').textContent=D.L;
+ // 文章下拉框：按主题分组
+ const groups={};Object.keys(D.queries).forEach(q=>{const l=A[q][2];(groups[l]=groups[l]||[]).push(q)});
+ $r('rcQ').innerHTML=Object.keys(groups).map(l=>'<optgroup label="'+esc(l)+'">'+groups[l].map(q=>'<option value="'+q+'">'+esc(A[q][1])+'</option>').join('')+'</optgroup>').join('');
+ const f4=x=>x.toFixed(4), ms=us=>(us/1000).toFixed(2)+' ms';
+ function item(it,rank,q,kw,isMMR,other){
+  const [id,rel,mmr,red,pen]=it, same=A[id][2]===A[q][2], fresh=isMMR&&!other.has(id);
+  return '<li'+(!isMMR&&!other.has(id)?' class="out" title="这篇没有进入右边的 MMR 列表"':'')+'><div class="rc-t"><em>'+rank+'</em><b>'+esc(A[id][1])+'</b></div>'+
+  '<div><span class="rc-chip'+(same?' same':'')+'">'+esc(A[id][2])+(same?' · 同主题':'')+'</span>'+(fresh?'<span class="rc-new">新</span>':'')+'</div>'+
+  '<div class="rc-nums"><span>相关性 <i>'+f4(rel)+'</i></span>'+(isMMR?'<span>MMR 得分 <i>'+f4(mmr)+'</i></span>':'')+
+  '<span>'+(isMMR?'最大冗余度':'冗余度')+' <i>'+f4(red)+'</i></span>'+(isMMR?'<span>冗余惩罚 <i>'+f4(pen)+'</i></span>':'')+'</div>'+
+  '<div class="rc-kw">共同关键词：'+(kw[id]?esc(kw[id]):'（无）')+'</div></li>'}
+ function metric(name,b,m,fmt,hint){return '<div class="card"><b>'+name+'</b><div class="rc-pair"><strong>'+fmt(b)+'</strong><span>Baseline</span><strong>'+fmt(m)+'</strong><span>MMR'+(hint||'')+'</span></div></div>'}
+ function render(){
+  const q=$r('rcQ').value, lam=+$r('rcL').value, li=D.lambdas.findIndex(x=>Math.abs(x-lam)<1e-9);
+  $r('rcLv').textContent=lam.toFixed(1);
+  const Q=D.queries[q], B=Q.base, M=Q.mmr[li];
+  const bset=new Set(B.items.map(x=>x[0])), mset=new Set(M.items.map(x=>x[0]));
+  $r('rcB').innerHTML=B.items.map((it,i)=>item(it,i+1,q,Q.kw,false,mset)).join('')||'<li>没有可推荐的文章</li>';
+  $r('rcR').innerHTML=M.items.map((it,i)=>item(it,i+1,q,Q.kw,true,bset)).join('')||'<li>没有可推荐的文章</li>';
+  const overlap=M.items.filter(x=>bset.has(x[0])).length;
+  $r('rcM').innerHTML=metric('Average Relevance（平均相关性）',B.avgRel,M.avgRel,f4)+metric('ILD（列表内多样性）',B.ild,M.ild,f4)+
+   metric('推荐运行时间',B.latencyUs,M.latencyUs,ms,'（含 Top-'+D.L+'）')+
+   '<div class="card"><b>两边重合</b><div class="rc-pair"><strong>'+overlap+' / '+M.items.length+'</strong><span>篇相同</span><strong>'+M.simCalls+'</strong><span>次 MMR 相似度计算</span></div></div>';
+ }
+ $r('rcQ').addEventListener('change',render);$r('rcL').addEventListener('input',render);
+ $r('rcL').value=D.defaultLambda;render();
+}
 }</script>
 </body>
 </html>

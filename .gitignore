@@ -1,3 +1,6 @@
 ﻿*.exe
 data/bench_*.txt
 stub/
+data/library.txt
+data/library.txt.bak
+data/library.txt.tmp
