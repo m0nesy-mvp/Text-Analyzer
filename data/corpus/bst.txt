@@ -1,0 +1,2 @@
+A binary search tree keeps smaller keys in the left subtree and larger keys in the right subtree.
+Search and insert walk down from the root. If the keys arrive in sorted order the tree becomes a list.

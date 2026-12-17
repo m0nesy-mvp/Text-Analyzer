@@ -1,0 +1,2 @@
+An AVL tree is a balanced binary search tree. After each insert the tree checks the balance factor
+of every node on the path and uses rotations to keep the height logarithmic. Search in the tree is fast.

@@ -1,0 +1,3063 @@
+F data/corpus/avl.txt 38 29 29 29 29 29 29 28 27 23
+W a 1 1 1 1 1 1
+W absentprobe 0 0 0 0 0 0
+W after 1 1 1 1 1 1
+W an 1 1 1 1 1 1
+W and 1 1 1 1 1 1
+W avl 1 1 1 1 1 1
+W balance 1 1 1 1 1 1
+W balanced 1 1 1 1 1 1
+W binary 1 1 1 1 1 1
+W checks 1 1 1 1 1 1
+W each 1 1 1 1 1 1
+W every 1 1 1 1 1 1
+W factor 1 1 1 1 1 1
+W fast 1 1 1 1 1 1
+W height 1 1 1 1 1 1
+W in 1 1 1 1 1 1
+W insert 1 1 1 1 1 1
+W is 2 2 2 2 2 2
+W keep 1 1 1 1 1 1
+W logarithmic 1 1 1 1 1 1
+W node 1 1 1 1 1 1
+W of 1 1 1 1 1 1
+W on 1 1 1 1 1 1
+W path 1 1 1 1 1 1
+W rotations 1 1 1 1 1 1
+W search 2 2 2 2 2 2
+W the 5 5 5 5 5 5
+W to 1 1 1 1 1 1
+W tree 4 4 4 4 4 4
+W uses 1 1 1 1 1 1
+F data/corpus/bst.txt 38 25 25 25 25 25 25 24 23 18
+W a 2 2 2 2 2 2
+W absentprobe 0 0 0 0 0 0
+W and 2 2 2 2 2 2
+W arrive 1 1 1 1 1 1
+W becomes 1 1 1 1 1 1
+W binary 1 1 1 1 1 1
+W down 1 1 1 1 1 1
+W from 1 1 1 1 1 1
+W if 1 1 1 1 1 1
+W in 3 3 3 3 3 3
+W insert 1 1 1 1 1 1
+W keeps 1 1 1 1 1 1
+W keys 3 3 3 3 3 3
+W larger 1 1 1 1 1 1
+W left 1 1 1 1 1 1
+W list 1 1 1 1 1 1
+W order 1 1 1 1 1 1
+W right 1 1 1 1 1 1
+W root 1 1 1 1 1 1
+W search 2 2 2 2 2 2
+W smaller 1 1 1 1 1 1
+W sorted 1 1 1 1 1 1
+W subtree 2 2 2 2 2 2
+W the 5 5 5 5 5 5
+W tree 2 2 2 2 2 2
+W walk 1 1 1 1 1 1
+F data/corpus/cat1.txt 31 24 24 24 24 24 24 23 22 17
+W a 2 2 2 2 2 2
+W absentprobe 0 0 0 0 0 0
+W all 1 1 1 1 1 1
+W and 2 2 2 2 2 2
+W at 1 1 1 1 1 1
+W ball 1 1 1 1 1 1
+W cat 3 3 3 3 3 3
+W day 1 1 1 1 1 1
+W fish 1 1 1 1 1 1
+W likes 1 1 1 1 1 1
+W mat 1 1 1 1 1 1
+W milk 1 1 1 1 1 1
+W near 1 1 1 1 1 1
+W night 1 1 1 1 1 1
+W of 1 1 1 1 1 1
+W on 1 1 1 1 1 1
+W plays 1 1 1 1 1 1
+W sat 1 1 1 1 1 1
+W sleeps 1 1 1 1 1 1
+W small 1 1 1 1 1 1
+W the 4 4 4 4 4 4
+W warm 1 1 1 1 1 1
+W window 1 1 1 1 1 1
+W with 1 1 1 1 1 1
+W yarn 1 1 1 1 1 1
+F data/corpus/cat1_copy.txt 31 24 24 24 24 24 24 23 22 17
+W a 2 2 2 2 2 2
+W absentprobe 0 0 0 0 0 0
+W all 1 1 1 1 1 1
+W and 2 2 2 2 2 2
+W at 1 1 1 1 1 1
+W ball 1 1 1 1 1 1
+W cat 3 3 3 3 3 3
+W day 1 1 1 1 1 1
+W fish 1 1 1 1 1 1
+W likes 1 1 1 1 1 1
+W mat 1 1 1 1 1 1
+W milk 1 1 1 1 1 1
+W near 1 1 1 1 1 1
+W night 1 1 1 1 1 1
+W of 1 1 1 1 1 1
+W on 1 1 1 1 1 1
+W plays 1 1 1 1 1 1
+W sat 1 1 1 1 1 1
+W sleeps 1 1 1 1 1 1
+W small 1 1 1 1 1 1
+W the 4 4 4 4 4 4
+W warm 1 1 1 1 1 1
+W window 1 1 1 1 1 1
+W with 1 1 1 1 1 1
+W yarn 1 1 1 1 1 1
+F data/corpus/cat2.txt 24 21 21 21 21 21 21 20 19 14
+W a 1 1 1 1 1 1
+W absentprobe 0 0 0 0 0 0
+W and 2 2 2 2 2 2
+W ball 1 1 1 1 1 1
+W cat 2 2 2 2 2 2
+W chases 1 1 1 1 1 1
+W dinner 1 1 1 1 1 1
+W drinks 1 1 1 1 1 1
+W eats 1 1 1 1 1 1
+W every 1 1 1 1 1 1
+W fish 1 1 1 1 1 1
+W for 1 1 1 1 1 1
+W lazy 1 1 1 1 1 1
+W mat 1 1 1 1 1 1
+W milk 1 1 1 1 1 1
+W morning 1 1 1 1 1 1
+W my 1 1 1 1 1 1
+W of 1 1 1 1 1 1
+W on 1 1 1 1 1 1
+W sleeps 1 1 1 1 1 1
+W the 2 2 2 2 2 2
+W yarn 1 1 1 1 1 1
+F data/corpus/common.txt 18 8 8 8 8 8 8 7 6 4
+W a 3 3 3 3 3 3
+W absentprobe 0 0 0 0 0 0
+W and 3 3 3 3 3 3
+W in 2 2 2 2 2 2
+W is 1 1 1 1 1 1
+W it 1 1 1 1 1 1
+W of 2 2 2 2 2 2
+W the 5 5 5 5 5 5
+W to 1 1 1 1 1 1
+F data/corpus/cooking.txt 29 23 23 23 23 23 23 22 21 17
+W absentprobe 0 0 0 0 0 0
+W add 1 1 1 1 1 1
+W and 3 3 3 3 3 3
+W basil 1 1 1 1 1 1
+W boil 1 1 1 1 1 1
+W five 1 1 1 1 1 1
+W for 1 1 1 1 1 1
+W fresh 1 1 1 1 1 1
+W fry 1 1 1 1 1 1
+W garlic 1 1 1 1 1 1
+W hot 1 1 1 1 1 1
+W in 1 1 1 1 1 1
+W minutes 1 1 1 1 1 1
+W mix 1 1 1 1 1 1
+W noodles 2 2 2 2 2 2
+W oil 1 1 1 1 1 1
+W onion 1 1 1 1 1 1
+W salt 1 1 1 1 1 1
+W sauce 1 1 1 1 1 1
+W serve 1 1 1 1 1 1
+W the 3 3 3 3 3 3
+W then 1 1 1 1 1 1
+W tomato 1 1 1 1 1 1
+W with 2 2 2 2 2 2
+F data/corpus/dog.txt 29 19 19 19 19 19 19 18 17 12
+W a 2 2 2 2 2 2
+W absentprobe 0 0 0 0 0 0
+W and 2 2 2 2 2 2
+W at 1 1 1 1 1 1
+W ball 1 1 1 1 1 1
+W barks 1 1 1 1 1 1
+W birds 1 1 1 1 1 1
+W dog 3 3 3 3 3 3
+W eats 1 1 1 1 1 1
+W garden 1 1 1 1 1 1
+W guards 1 1 1 1 1 1
+W house 1 1 1 1 1 1
+W in 2 2 2 2 2 2
+W loyal 1 1 1 1 1 1
+W meat 1 1 1 1 1 1
+W park 1 1 1 1 1 1
+W plays 1 1 1 1 1 1
+W runs 1 1 1 1 1 1
+W the 6 6 6 6 6 6
+W with 1 1 1 1 1 1
+F data/corpus/dog2.txt 31 22 22 22 22 22 22 21 20 15
+W a 1 1 1 1 1 1
+W absentprobe 0 0 0 0 0 0
+W after 1 1 1 1 1 1
+W and 2 2 2 2 2 2
+W at 1 1 1 1 1 1
+W ball 1 1 1 1 1 1
+W barks 1 1 1 1 1 1
+W dog 3 3 3 3 3 3
+W eats 1 1 1 1 1 1
+W evening 1 1 1 1 1 1
+W every 1 1 1 1 1 1
+W happy 1 1 1 1 1 1
+W house 1 1 1 1 1 1
+W in 2 2 2 2 2 2
+W is 1 1 1 1 1 1
+W mailman 1 1 1 1 1 1
+W meat 1 1 1 1 1 1
+W my 1 1 1 1 1 1
+W park 1 1 1 1 1 1
+W puppy 1 1 1 1 1 1
+W runs 1 1 1 1 1 1
+W sleeps 1 1 1 1 1 1
+W the 6 6 6 6 6 6
+F data/corpus/empty.txt 0 0 0 0 0 0 0 0 0 0
+W absentprobe 0 0 0 0 0 0
+F data/corpus/hash.txt 42 27 27 27 27 27 27 26 25 20
+W a 5 5 5 5 5 5
+W absentprobe 0 0 0 0 0 0
+W bucket 2 2 2 2 2 2
+W buckets 1 1 1 1 1 1
+W by 1 1 1 1 1 1
+W chain 1 1 1 1 1 1
+W divided 1 1 1 1 1 1
+W each 1 1 1 1 1 1
+W evenly 1 1 1 1 1 1
+W factor 1 1 1 1 1 1
+W form 1 1 1 1 1 1
+W function 2 2 2 2 2 2
+W good 1 1 1 1 1 1
+W hash 3 3 3 3 3 3
+W in 1 1 1 1 1 1
+W is 1 1 1 1 1 1
+W key 1 1 1 1 1 1
+W keys 3 3 3 3 3 3
+W load 1 1 1 1 1 1
+W maps 1 1 1 1 1 1
+W number 2 2 2 2 2 2
+W of 2 2 2 2 2 2
+W same 1 1 1 1 1 1
+W spreads 1 1 1 1 1 1
+W table 1 1 1 1 1 1
+W the 4 4 4 4 4 4
+W to 1 1 1 1 1 1
+W with 1 1 1 1 1 1
+F data/corpus/unique.txt 6 6 6 6 6 6 6 5 4 2
+W absentprobe 0 0 0 0 0 0
+W glacier 1 1 1 1 1 1
+W quantum 1 1 1 1 1 1
+W saxophone 1 1 1 1 1 1
+W tundra 1 1 1 1 1 1
+W violin 1 1 1 1 1 1
+W zebra 1 1 1 1 1 1
+F data/sorted.txt 8 8 8 8 8 8 8 7 6 1
+W a 1 1 1 1 1 1
+W absentprobe 0 0 0 0 0 0
+W b 1 1 1 1 1 1
+W c 1 1 1 1 1 1
+W d 1 1 1 1 1 1
+W e 1 1 1 1 1 1
+W f 1 1 1 1 1 1
+W g 1 1 1 1 1 1
+W h 1 1 1 1 1 1
+F data/test1.txt 10 7 7 7 7 7 7 6 5 3
+W absentprobe 0 0 0 0 0 0
+W cat 2 2 2 2 2 2
+W happy 1 1 1 1 1 1
+W is 1 1 1 1 1 1
+W mat 1 1 1 1 1 1
+W on 1 1 1 1 1 1
+W sat 1 1 1 1 1 1
+W the 3 3 3 3 3 3
+F data/test2.txt 10 7 7 7 7 7 7 6 5 2
+W absentprobe 0 0 0 0 0 0
+W dog 2 2 2 2 2 2
+W is 1 1 1 1 1 1
+W log 1 1 1 1 1 1
+W on 1 1 1 1 1 1
+W sad 1 1 1 1 1 1
+W sat 1 1 1 1 1 1
+W the 3 3 3 3 3 3
+F audit/blank.txt 0 0 0 0 0 0 0 0 0 0
+W absentprobe 0 0 0 0 0 0
+F audit/punct.txt 0 0 0 0 0 0 0 0 0 0
+W absentprobe 0 0 0 0 0 0
+F audit/single.txt 1 1 1 1 1 1 1 0 0 0
+W absentprobe 0 0 0 0 0 0
+W solo 1 1 1 1 1 1
+F audit/mixed.txt 5 2 2 2 2 2 2 1 1 0
+W absentprobe 0 0 0 0 0 0
+W cat 3 3 3 3 3 3
+W dog 2 2 2 2 2 2
+F audit/tail.txt 2 2 2 2 2 2 2 1 1 0
+W absentprobe 0 0 0 0 0 0
+W first 1 1 1 1 1 1
+W last 1 1 1 1 1 1
+F audit/stress.txt 2100 1200 1200 1200 1200 1200 1200 1199 1198 1193
+W abbbayyedn 3 3 3 3 3 3
+W ablzacvdwf 1 1 1 1 1 1
+W abrzdvqkke 1 1 1 1 1 1
+W absentprobe 0 0 0 0 0 0
+W abultspovl 2 2 2 2 2 2
+W acpiujnmxj 3 3 3 3 3 3
+W actqkfidct 1 1 1 1 1 1
+W acxkykjegh 1 1 1 1 1 1
+W adjdiuinsh 1 1 1 1 1 1
+W adovizdnus 2 2 2 2 2 2
+W aexjpyzxbs 2 2 2 2 2 2
+W afhwzmddap 2 2 2 2 2 2
+W afmigwlgsh 1 1 1 1 1 1
+W afueorxrpz 2 2 2 2 2 2
+W afwvjucoku 3 3 3 3 3 3
+W agnzgojvei 1 1 1 1 1 1
+W ahphaigprm 2 2 2 2 2 2
+W ahprpwjoqx 1 1 1 1 1 1
+W aiytzgbcou 1 1 1 1 1 1
+W ajiyyqextm 3 3 3 3 3 3
+W ametxwgnof 1 1 1 1 1 1
+W anemwchkek 1 1 1 1 1 1
+W aohvcinqbu 1 1 1 1 1 1
+W aojoznmvjw 2 2 2 2 2 2
+W aolbyntivi 1 1 1 1 1 1
+W aopwevizar 2 2 2 2 2 2
+W aowhtsbckz 1 1 1 1 1 1
+W aprtlddmve 2 2 2 2 2 2
+W aqpjikgjkp 1 1 1 1 1 1
+W aqtblkshba 1 1 1 1 1 1
+W asgxapmakt 1 1 1 1 1 1
+W ashiyvjexj 1 1 1 1 1 1
+W aspbqpklqy 3 3 3 3 3 3
+W asxmdexlvo 1 1 1 1 1 1
+W atdxbitqfn 1 1 1 1 1 1
+W atjiaocixp 1 1 1 1 1 1
+W attwreytdb 1 1 1 1 1 1
+W aujhxydjns 1 1 1 1 1 1
+W auqyvikypv 1 1 1 1 1 1
+W ausqtonivs 1 1 1 1 1 1
+W aviksmgjqa 2 2 2 2 2 2
+W awccyfdlir 1 1 1 1 1 1
+W awporppbgn 3 3 3 3 3 3
+W axllhnaxgq 1 1 1 1 1 1
+W axnldwgcda 3 3 3 3 3 3
+W azlwfgikzl 1 1 1 1 1 1
+W aztmpvzacz 1 1 1 1 1 1
+W aztxzmirtd 1 1 1 1 1 1
+W azuqyybsls 1 1 1 1 1 1
+W bauvgqcdpa 1 1 1 1 1 1
+W bawfpkqhis 1 1 1 1 1 1
+W bazygobwej 1 1 1 1 1 1
+W bbnlssunav 1 1 1 1 1 1
+W bbrvgzjahc 2 2 2 2 2 2
+W bbysgtjebu 3 3 3 3 3 3
+W bccgjylmlq 3 3 3 3 3 3
+W bcothuwqsn 3 3 3 3 3 3
+W bdqaiexkqa 1 1 1 1 1 1
+W bdsvtzlvqf 2 2 2 2 2 2
+W bdzkcabfpj 1 1 1 1 1 1
+W belbtomgdv 2 2 2 2 2 2
+W bepvrrouos 2 2 2 2 2 2
+W bfedqfgmhi 1 1 1 1 1 1
+W bfrcaqwxoe 1 1 1 1 1 1
+W bfxwyqhfws 1 1 1 1 1 1
+W bgcictxnjm 1 1 1 1 1 1
+W bghmgzwvkf 2 2 2 2 2 2
+W bhomemyfse 1 1 1 1 1 1
+W bhyvtagohc 2 2 2 2 2 2
+W biarzefbbk 2 2 2 2 2 2
+W bjpxtdflzu 1 1 1 1 1 1
+W bkkjjebnrg 2 2 2 2 2 2
+W bkybgmodki 2 2 2 2 2 2
+W bllgxyecgi 2 2 2 2 2 2
+W bltsvxwzej 1 1 1 1 1 1
+W bmywzfuxuw 1 1 1 1 1 1
+W bnliasqpnc 1 1 1 1 1 1
+W bpsaeixvjx 3 3 3 3 3 3
+W bpvaiobryg 2 2 2 2 2 2
+W bqsgrertac 1 1 1 1 1 1
+W brqkoqusgq 3 3 3 3 3 3
+W brqsagazdk 2 2 2 2 2 2
+W brtecidzke 3 3 3 3 3 3
+W bshumggkhf 1 1 1 1 1 1
+W bszejjiycj 1 1 1 1 1 1
+W btslzxxhbt 1 1 1 1 1 1
+W bugwgjvqdy 3 3 3 3 3 3
+W bvmwnhhvfi 3 3 3 3 3 3
+W bwmkwlcmau 1 1 1 1 1 1
+W bxilwdtydd 3 3 3 3 3 3
+W bxyavolamz 3 3 3 3 3 3
+W byerawrvek 1 1 1 1 1 1
+W byotakvogn 1 1 1 1 1 1
+W bzbwrznysf 1 1 1 1 1 1
+W canvosaalw 3 3 3 3 3 3
+W ccivfyasde 2 2 2 2 2 2
+W ccmlzkaoum 3 3 3 3 3 3
+W ccopsnbgnj 2 2 2 2 2 2
+W cdpxhseewq 2 2 2 2 2 2
+W cegpflljzi 3 3 3 3 3 3
+W cemtoozbkf 1 1 1 1 1 1
+W cgwjfxymbp 3 3 3 3 3 3
+W chbnvrpbkd 1 1 1 1 1 1
+W chgyatdfll 1 1 1 1 1 1
+W chhhzgyilw 1 1 1 1 1 1
+W cipvyblpol 2 2 2 2 2 2
+W ciqkmawdeo 2 2 2 2 2 2
+W citrilpkrs 3 3 3 3 3 3
+W cjaqkexfio 3 3 3 3 3 3
+W cjffnetliw 1 1 1 1 1 1
+W ckawociylq 1 1 1 1 1 1
+W ckeyxavydc 3 3 3 3 3 3
+W ckyjbgiogy 2 2 2 2 2 2
+W clfwxobkev 3 3 3 3 3 3
+W clmgsteqkf 1 1 1 1 1 1
+W cmdtbahyrq 1 1 1 1 1 1
+W cmfpqftuvy 3 3 3 3 3 3
+W cmvduzioxd 2 2 2 2 2 2
+W cnrjwqhxfo 2 2 2 2 2 2
+W cnscoswxjl 2 2 2 2 2 2
+W cpgxbkilra 3 3 3 3 3 3
+W cpxieotdyq 2 2 2 2 2 2
+W cqobssjpcs 3 3 3 3 3 3
+W csctzwpbfs 2 2 2 2 2 2
+W csefyroytc 1 1 1 1 1 1
+W csflacqhko 3 3 3 3 3 3
+W csiaujqadv 3 3 3 3 3 3
+W ctitzvbcow 1 1 1 1 1 1
+W ctmfhpxqzw 2 2 2 2 2 2
+W cukymmingg 3 3 3 3 3 3
+W cvgndhcjdn 3 3 3 3 3 3
+W cviyjxbvex 3 3 3 3 3 3
+W cvmundxpha 3 3 3 3 3 3
+W cwrgrimbkv 2 2 2 2 2 2
+W cwsfupbaho 1 1 1 1 1 1
+W cwtndibdkk 1 1 1 1 1 1
+W cxtdmuiddi 1 1 1 1 1 1
+W czbuuniziv 1 1 1 1 1 1
+W dadschykwt 1 1 1 1 1 1
+W daonxkqvfc 1 1 1 1 1 1
+W dawvcsedbg 1 1 1 1 1 1
+W dayybujepk 1 1 1 1 1 1
+W dbgppozyvh 1 1 1 1 1 1
+W dbivyykxtc 3 3 3 3 3 3
+W dcpmzsnnch 1 1 1 1 1 1
+W dcpnrnijla 1 1 1 1 1 1
+W ddzcgvbvyo 1 1 1 1 1 1
+W deecqxklka 1 1 1 1 1 1
+W dekahdwuxo 1 1 1 1 1 1
+W delmrvfskb 1 1 1 1 1 1
+W dgmycxuean 1 1 1 1 1 1
+W dgworlrqgw 1 1 1 1 1 1
+W dgysoemafx 1 1 1 1 1 1
+W dhkqxyogkh 3 3 3 3 3 3
+W dhoiwylsoo 1 1 1 1 1 1
+W djfoofcnzw 1 1 1 1 1 1
+W djhmvuqiwa 2 2 2 2 2 2
+W dkhlaqecdc 2 2 2 2 2 2
+W dkhysotcpi 1 1 1 1 1 1
+W dkjzojwrfz 1 1 1 1 1 1
+W dlevvcjrbg 1 1 1 1 1 1
+W dmmlwzcyub 2 2 2 2 2 2
+W dmuybrvxgo 2 2 2 2 2 2
+W dmxxdrfxqx 1 1 1 1 1 1
+W dokmnhjdne 3 3 3 3 3 3
+W dpdxuglabh 1 1 1 1 1 1
+W drseaheath 3 3 3 3 3 3
+W drywxwvhtz 1 1 1 1 1 1
+W dtmbizbwhf 1 1 1 1 1 1
+W dtqmpzaexa 2 2 2 2 2 2
+W dtsftdqkws 1 1 1 1 1 1
+W dudreaeeew 2 2 2 2 2 2
+W dvomewacnk 1 1 1 1 1 1
+W dwzjwfbbho 1 1 1 1 1 1
+W dxaciuznek 1 1 1 1 1 1
+W dycotsgbqh 1 1 1 1 1 1
+W dyjgxcjnqz 1 1 1 1 1 1
+W dyvmuabttm 3 3 3 3 3 3
+W dzidosektr 1 1 1 1 1 1
+W dzwajbpzwf 1 1 1 1 1 1
+W eaoigzlwza 2 2 2 2 2 2
+W ebdjrgdmgg 2 2 2 2 2 2
+W ebqworqtfu 1 1 1 1 1 1
+W ecaatynpks 1 1 1 1 1 1
+W eedcqxhkdb 3 3 3 3 3 3
+W eflrvbhivt 1 1 1 1 1 1
+W ehdqmwgczt 2 2 2 2 2 2
+W ehktwnqdan 2 2 2 2 2 2
+W ehwauupiqn 1 1 1 1 1 1
+W eimprxdjjt 1 1 1 1 1 1
+W eipagvscuc 1 1 1 1 1 1
+W ekeesyghfk 2 2 2 2 2 2
+W ekilgwptay 3 3 3 3 3 3
+W elhqcdpvmz 2 2 2 2 2 2
+W emmmkhdnbt 2 2 2 2 2 2
+W emzsrfwlwz 1 1 1 1 1 1
+W enalhbkwvi 1 1 1 1 1 1
+W ennegdlpyq 2 2 2 2 2 2
+W eoucsujbjz 1 1 1 1 1 1
+W eovzfkdoty 3 3 3 3 3 3
+W epfuriourj 2 2 2 2 2 2
+W epygfeikqr 1 1 1 1 1 1
+W eqpehnoats 1 1 1 1 1 1
+W eqxjkdxqor 3 3 3 3 3 3
+W erudalyepd 1 1 1 1 1 1
+W esjcvcqkkq 3 3 3 3 3 3
+W esncufouah 1 1 1 1 1 1
+W ettxqyrhax 1 1 1 1 1 1
+W etvjlzgaui 2 2 2 2 2 2
+W etvwazijfo 1 1 1 1 1 1
+W eunaebvytk 3 3 3 3 3 3
+W euysivjmmi 3 3 3 3 3 3
+W evchbiwqgd 1 1 1 1 1 1
+W evothyghbm 3 3 3 3 3 3
+W ewrfvhpnsi 3 3 3 3 3 3
+W ewxuwgqbix 1 1 1 1 1 1
+W exkztqmbwe 3 3 3 3 3 3
+W fcenxackyg 2 2 2 2 2 2
+W fcuxmauxio 2 2 2 2 2 2
+W fcyltxbrme 3 3 3 3 3 3
+W fdjcwijxdz 3 3 3 3 3 3
+W fepyindrmp 3 3 3 3 3 3
+W fffgtmstaz 3 3 3 3 3 3
+W ffwejyphaw 2 2 2 2 2 2
+W ffysyczyln 1 1 1 1 1 1
+W fgihneaopp 1 1 1 1 1 1
+W fhtjnhvyuy 1 1 1 1 1 1
+W fhtldgrfug 2 2 2 2 2 2
+W fjgkyscfjx 1 1 1 1 1 1
+W fkdlhmauyx 3 3 3 3 3 3
+W fkseoxcbkm 1 1 1 1 1 1
+W fkugudsunz 1 1 1 1 1 1
+W flkqpwcatp 3 3 3 3 3 3
+W fltuxtfnyz 1 1 1 1 1 1
+W fmmyboxypx 1 1 1 1 1 1
+W fmonyiwxyg 2 2 2 2 2 2
+W fnlrmrdwku 3 3 3 3 3 3
+W fnponrrgem 1 1 1 1 1 1
+W fovykgkahr 1 1 1 1 1 1
+W fpakcrvavk 3 3 3 3 3 3
+W fpdeqgeuyw 1 1 1 1 1 1
+W fqlcmktpja 3 3 3 3 3 3
+W fqnemcqikv 1 1 1 1 1 1
+W fqukctffxk 2 2 2 2 2 2
+W fsohmxsalu 1 1 1 1 1 1
+W ftsydbqiwl 3 3 3 3 3 3
+W ftvcfpdhpk 1 1 1 1 1 1
+W ftvlkuyylq 3 3 3 3 3 3
+W furebihlbf 1 1 1 1 1 1
+W fuwzagzxub 1 1 1 1 1 1
+W fvjscymbhn 1 1 1 1 1 1
+W fwapqvrtbm 1 1 1 1 1 1
+W fwpofsufmy 1 1 1 1 1 1
+W fwqrjbxajb 1 1 1 1 1 1
+W fwwoltpxxv 3 3 3 3 3 3
+W fxlwzluxxp 2 2 2 2 2 2
+W fxmysmdldq 3 3 3 3 3 3
+W fxzwdrtdcv 2 2 2 2 2 2
+W fyabwspmyn 3 3 3 3 3 3
+W fyreuutrwu 1 1 1 1 1 1
+W galnkekfma 1 1 1 1 1 1
+W gasuosxlgy 1 1 1 1 1 1
+W gaungkpgga 1 1 1 1 1 1
+W gcacwxolzy 1 1 1 1 1 1
+W gcqyiapwmm 1 1 1 1 1 1
+W gdubwkuevp 2 2 2 2 2 2
+W gejxhuuvgf 3 3 3 3 3 3
+W gelziwcuup 3 3 3 3 3 3
+W gepyivdfim 3 3 3 3 3 3
+W gfmtzirlje 1 1 1 1 1 1
+W gfwqcsfmsb 1 1 1 1 1 1
+W gfznsdhwiu 2 2 2 2 2 2
+W ggbecqbpgn 1 1 1 1 1 1
+W ggguwglpio 1 1 1 1 1 1
+W ggqtdnmbxx 1 1 1 1 1 1
+W ghtnumrbkg 1 1 1 1 1 1
+W gjbaejldwo 2 2 2 2 2 2
+W gjrbuxyttf 1 1 1 1 1 1
+W gkewoswohs 1 1 1 1 1 1
+W gknqjbghbv 1 1 1 1 1 1
+W gkpmpiqlfq 1 1 1 1 1 1
+W glbylxioxz 1 1 1 1 1 1
+W glmykuhrip 1 1 1 1 1 1
+W gltxaswkyt 2 2 2 2 2 2
+W gmiipxcyaf 2 2 2 2 2 2
+W gmmabcmoav 1 1 1 1 1 1
+W gmnleqzyiv 1 1 1 1 1 1
+W gmqovulfhh 3 3 3 3 3 3
+W gmtofemnjb 2 2 2 2 2 2
+W gmujkcpvgz 1 1 1 1 1 1
+W gnhorjdach 1 1 1 1 1 1
+W gnmyxiqfhn 1 1 1 1 1 1
+W gnnredgvnt 2 2 2 2 2 2
+W gokgmvjvam 1 1 1 1 1 1
+W gqyqnzxooa 1 1 1 1 1 1
+W gsdcclklov 3 3 3 3 3 3
+W gtdivvcgdx 1 1 1 1 1 1
+W gtoksfeada 2 2 2 2 2 2
+W gtxpwhlxfw 1 1 1 1 1 1
+W gvcdygpgfy 2 2 2 2 2 2
+W gwnxptarsr 3 3 3 3 3 3
+W gxwcophonu 2 2 2 2 2 2
+W gybtlmrcif 1 1 1 1 1 1
+W gydjzpfege 3 3 3 3 3 3
+W gyfkmqelee 2 2 2 2 2 2
+W gyswjwdfda 3 3 3 3 3 3
+W gyvlbysoly 1 1 1 1 1 1
+W gyzfiopdun 3 3 3 3 3 3
+W gzlgwqsmsk 1 1 1 1 1 1
+W halezlntbo 2 2 2 2 2 2
+W haszuqrlqt 1 1 1 1 1 1
+W hauteisogo 3 3 3 3 3 3
+W hbjqmxlikx 3 3 3 3 3 3
+W hbngeutyom 1 1 1 1 1 1
+W hbnikozcfa 1 1 1 1 1 1
+W hccoovrqwd 2 2 2 2 2 2
+W hcmsuipnxt 3 3 3 3 3 3
+W hdqabxpbls 2 2 2 2 2 2
+W hevlibofeg 1 1 1 1 1 1
+W hfaphwhqmr 1 1 1 1 1 1
+W hfhrhfncno 1 1 1 1 1 1
+W hfutisjlsi 2 2 2 2 2 2
+W hganmjuxwd 1 1 1 1 1 1
+W hgebuphuxz 3 3 3 3 3 3
+W hglvqllhzc 1 1 1 1 1 1
+W hgnauwnmxk 1 1 1 1 1 1
+W hgzfoevrnz 1 1 1 1 1 1
+W hhtxccrhqj 3 3 3 3 3 3
+W hhvznywqft 2 2 2 2 2 2
+W hhxsebbspx 3 3 3 3 3 3
+W hiblipbbvi 1 1 1 1 1 1
+W hjbeqctfnp 1 1 1 1 1 1
+W hjclrhuqys 2 2 2 2 2 2
+W hjdyfbuugi 3 3 3 3 3 3
+W hjnnnjcfzu 2 2 2 2 2 2
+W hjxlrekmvu 1 1 1 1 1 1
+W hkagfuyxbf 1 1 1 1 1 1
+W hkhuementx 1 1 1 1 1 1
+W hkjirigunf 1 1 1 1 1 1
+W hletwabupp 1 1 1 1 1 1
+W hlqrglzmiz 1 1 1 1 1 1
+W hmihemujgv 1 1 1 1 1 1
+W hmxpxnvpbu 2 2 2 2 2 2
+W holnhexvqc 2 2 2 2 2 2
+W hopqotobmh 3 3 3 3 3 3
+W houssznvbt 2 2 2 2 2 2
+W hpanzzyqdl 1 1 1 1 1 1
+W hpqanejljb 1 1 1 1 1 1
+W hpvntmwppy 2 2 2 2 2 2
+W hqpmhcslqx 1 1 1 1 1 1
+W hqvcnbkupt 1 1 1 1 1 1
+W hrhtwtdexy 2 2 2 2 2 2
+W hrjuvmvkpi 2 2 2 2 2 2
+W hruicprjpk 1 1 1 1 1 1
+W hskbfxyiwk 1 1 1 1 1 1
+W htahzpnxyp 1 1 1 1 1 1
+W htrozykwzr 1 1 1 1 1 1
+W huvkqqitfh 3 3 3 3 3 3
+W hvbgjmtiiu 3 3 3 3 3 3
+W hvsgwavvwx 2 2 2 2 2 2
+W hwfhiiuivt 1 1 1 1 1 1
+W hwfqpxltwn 3 3 3 3 3 3
+W hycdpuuzic 1 1 1 1 1 1
+W hzrsckehpb 2 2 2 2 2 2
+W iavsdiqeba 3 3 3 3 3 3
+W ibqhyzbiaf 1 1 1 1 1 1
+W ichjxmhluq 1 1 1 1 1 1
+W icpadxkauz 1 1 1 1 1 1
+W idnrlxypmk 2 2 2 2 2 2
+W iejwnivajk 1 1 1 1 1 1
+W iemabgkxkq 1 1 1 1 1 1
+W iexnlcfldb 3 3 3 3 3 3
+W ifnsjredyk 3 3 3 3 3 3
+W ighqqlhruu 1 1 1 1 1 1
+W ihwvmylgzc 1 1 1 1 1 1
+W iiddikdekj 3 3 3 3 3 3
+W iikprjfqyz 3 3 3 3 3 3
+W iiygmjrygs 1 1 1 1 1 1
+W ijasaqbxmx 3 3 3 3 3 3
+W ijmxuamwfy 2 2 2 2 2 2
+W ijpfttqgbw 2 2 2 2 2 2
+W ikeukqccbc 2 2 2 2 2 2
+W ikprqokdjz 2 2 2 2 2 2
+W ilbkjsxxvn 1 1 1 1 1 1
+W imqoonpaas 2 2 2 2 2 2
+W ingjdhcdtk 3 3 3 3 3 3
+W iokhiohbjq 1 1 1 1 1 1
+W ioksrepxxb 1 1 1 1 1 1
+W iostfdgnoh 1 1 1 1 1 1
+W ipxjzyedlf 1 1 1 1 1 1
+W iqcovfccix 3 3 3 3 3 3
+W irxxiieplj 1 1 1 1 1 1
+W isisxubycx 2 2 2 2 2 2
+W itsekdhsis 2 2 2 2 2 2
+W iufpwwpoep 1 1 1 1 1 1
+W iusnwkgaer 1 1 1 1 1 1
+W iwmkmwjodl 1 1 1 1 1 1
+W iwwgehijjs 1 1 1 1 1 1
+W iyqxddungd 1 1 1 1 1 1
+W izrplgnomd 1 1 1 1 1 1
+W jbnhdgihbr 1 1 1 1 1 1
+W jdimakqxyh 1 1 1 1 1 1
+W jdtccmkrgs 3 3 3 3 3 3
+W jgjzhlpvpo 1 1 1 1 1 1
+W jimgvmyqbh 3 3 3 3 3 3
+W jjetrqlvnc 1 1 1 1 1 1
+W jjqokbghou 3 3 3 3 3 3
+W jjujxcnflx 2 2 2 2 2 2
+W jjxzdhbimk 2 2 2 2 2 2
+W jkcawduxlh 2 2 2 2 2 2
+W jkdkovkjea 3 3 3 3 3 3
+W jkubnkrcux 1 1 1 1 1 1
+W jkudlkyegt 1 1 1 1 1 1
+W jmdntqdivb 1 1 1 1 1 1
+W jmsswqangv 2 2 2 2 2 2
+W jnjcwixwoh 1 1 1 1 1 1
+W jnsqfrosxi 1 1 1 1 1 1
+W joefvlozky 2 2 2 2 2 2
+W joqjgnpncb 1 1 1 1 1 1
+W jpaslutide 1 1 1 1 1 1
+W jpzqpgofdw 2 2 2 2 2 2
+W jqfkkyyynv 3 3 3 3 3 3
+W jqpnprxdme 3 3 3 3 3 3
+W jqwqrrpztt 1 1 1 1 1 1
+W jrqzfaofui 1 1 1 1 1 1
+W jsoxnzprdv 3 3 3 3 3 3
+W jsymwiodoh 1 1 1 1 1 1
+W jtjakbzaqr 3 3 3 3 3 3
+W jtmuaiecom 2 2 2 2 2 2
+W jugwdbbumt 2 2 2 2 2 2
+W jumbqukqjw 1 1 1 1 1 1
+W juxwefoemc 1 1 1 1 1 1
+W juxydbapah 1 1 1 1 1 1
+W jvailfnfke 2 2 2 2 2 2
+W jvficryvwp 1 1 1 1 1 1
+W jvqhibqnls 1 1 1 1 1 1
+W jvwuwyrsnc 1 1 1 1 1 1
+W jwedscubmf 3 3 3 3 3 3
+W jwuaayfjpq 3 3 3 3 3 3
+W jxanazmyij 1 1 1 1 1 1
+W jxjjzwctpw 1 1 1 1 1 1
+W jxnssjdcms 1 1 1 1 1 1
+W jxwuxetwsd 3 3 3 3 3 3
+W jyoxaxxiyy 2 2 2 2 2 2
+W jzddbxcazj 1 1 1 1 1 1
+W kahgqkjexf 1 1 1 1 1 1
+W kbisyerhxz 1 1 1 1 1 1
+W kbjesrumgg 3 3 3 3 3 3
+W kbpnwdwmgl 1 1 1 1 1 1
+W kcgumfmuvk 3 3 3 3 3 3
+W kcuslaylsg 2 2 2 2 2 2
+W kdnfuxzwrf 2 2 2 2 2 2
+W keaxxrivxp 3 3 3 3 3 3
+W kegqfvtdyl 2 2 2 2 2 2
+W keholuvnno 3 3 3 3 3 3
+W kfcsrufjnm 1 1 1 1 1 1
+W kfihnvlvzl 1 1 1 1 1 1
+W kgknltcbvn 1 1 1 1 1 1
+W kgueaqygbd 1 1 1 1 1 1
+W khsswnweik 1 1 1 1 1 1
+W khtaapvgnu 1 1 1 1 1 1
+W kicjorvplr 3 3 3 3 3 3
+W kjuxgkrbfl 1 1 1 1 1 1
+W kjvbvncueb 1 1 1 1 1 1
+W kkovazzinq 1 1 1 1 1 1
+W klxjfvcwyo 1 1 1 1 1 1
+W kmcoeigtlg 2 2 2 2 2 2
+W kmefcnehuf 1 1 1 1 1 1
+W kmiurqsswh 2 2 2 2 2 2
+W kmwgvsaoyp 2 2 2 2 2 2
+W kmzwfzossi 1 1 1 1 1 1
+W knagzywgka 1 1 1 1 1 1
+W koqloormuf 2 2 2 2 2 2
+W kozzqnolwt 1 1 1 1 1 1
+W kpmlfebush 1 1 1 1 1 1
+W kpotbscvjw 3 3 3 3 3 3
+W kqgbeyaagw 1 1 1 1 1 1
+W kqspzmdujr 1 1 1 1 1 1
+W krdgdhnwiv 3 3 3 3 3 3
+W krxrzrwksi 1 1 1 1 1 1
+W kshyidcney 1 1 1 1 1 1
+W ksskaazgvh 1 1 1 1 1 1
+W ktrsgnewoh 2 2 2 2 2 2
+W ktrwytbgtl 2 2 2 2 2 2
+W ktypgiofno 3 3 3 3 3 3
+W kualvkjuzf 1 1 1 1 1 1
+W kvcqjlohql 2 2 2 2 2 2
+W kvjdnndqfm 3 3 3 3 3 3
+W kvpejquoof 2 2 2 2 2 2
+W kvsztnkfkd 1 1 1 1 1 1
+W kwaqdkyomw 1 1 1 1 1 1
+W kwdgmbwlln 3 3 3 3 3 3
+W kwtbkadhqy 1 1 1 1 1 1
+W kwzlfvcjwc 2 2 2 2 2 2
+W kxfbstgfro 1 1 1 1 1 1
+W kxqmtcxbqc 3 3 3 3 3 3
+W kxzuykmfdt 3 3 3 3 3 3
+W kyjykffhgx 3 3 3 3 3 3
+W kyswfrupog 3 3 3 3 3 3
+W laimobqxij 1 1 1 1 1 1
+W lalawiwwjv 3 3 3 3 3 3
+W lanppclzxq 3 3 3 3 3 3
+W laznmftdwx 1 1 1 1 1 1
+W lbiboytbrv 3 3 3 3 3 3
+W lbtnocshou 3 3 3 3 3 3
+W ldgfyuraqu 2 2 2 2 2 2
+W leujqpxvyx 1 1 1 1 1 1
+W lfaqpodssw 1 1 1 1 1 1
+W lfbpkxiecf 2 2 2 2 2 2
+W lfbqmeegum 1 1 1 1 1 1
+W lflmqwbbsb 1 1 1 1 1 1
+W lfrdjcfuye 1 1 1 1 1 1
+W lgdyiuijbq 1 1 1 1 1 1
+W lhnsyfejky 1 1 1 1 1 1
+W lhwkxfspmi 2 2 2 2 2 2
+W liohmixyez 3 3 3 3 3 3
+W liuvyfwadx 1 1 1 1 1 1
+W liwlevldfc 1 1 1 1 1 1
+W lixdrkmeuf 2 2 2 2 2 2
+W ljkftnrblz 1 1 1 1 1 1
+W ljqrquuvbc 1 1 1 1 1 1
+W lkuxzaxjae 3 3 3 3 3 3
+W lkwifpzspw 1 1 1 1 1 1
+W llbbnkoqlz 1 1 1 1 1 1
+W llnjulgwbh 3 3 3 3 3 3
+W lmjtnrojxj 1 1 1 1 1 1
+W lmqgvpegws 1 1 1 1 1 1
+W lnmtvwdwra 1 1 1 1 1 1
+W lnodynsfmv 3 3 3 3 3 3
+W lolpligkmc 1 1 1 1 1 1
+W lpgdzrdwvc 1 1 1 1 1 1
+W lpxzbkmgbd 2 2 2 2 2 2
+W lrnaobzsia 1 1 1 1 1 1
+W lslhhxivbn 1 1 1 1 1 1
+W ltnghrkypb 3 3 3 3 3 3
+W luexwtnwbl 2 2 2 2 2 2
+W luyavnjvdu 1 1 1 1 1 1
+W lvmyqgkuaj 3 3 3 3 3 3
+W lvwkapocbc 2 2 2 2 2 2
+W lvyhgzbghw 3 3 3 3 3 3
+W lwsgrmrnqx 3 3 3 3 3 3
+W lwxnphqocz 2 2 2 2 2 2
+W lxdfrmsglu 1 1 1 1 1 1
+W lxgiqpygrt 3 3 3 3 3 3
+W lxlcmsbkqe 3 3 3 3 3 3
+W lxppdbbuyx 1 1 1 1 1 1
+W lxtwgzvdlc 3 3 3 3 3 3
+W lxyaresoiu 1 1 1 1 1 1
+W lyrfjrxrmn 2 2 2 2 2 2
+W lzfqcyxdtx 1 1 1 1 1 1
+W lzrooallts 2 2 2 2 2 2
+W lztferbcla 1 1 1 1 1 1
+W maaxgpjhmk 2 2 2 2 2 2
+W mavdmcijos 3 3 3 3 3 3
+W mcvxtqxlmv 2 2 2 2 2 2
+W mdsbgqgslo 3 3 3 3 3 3
+W mehlupvmrq 2 2 2 2 2 2
+W mepvkrbcib 1 1 1 1 1 1
+W mfcudgfdrm 1 1 1 1 1 1
+W mfufurhvpr 2 2 2 2 2 2
+W mfzdvgedbz 1 1 1 1 1 1
+W mgmjdovkfd 1 1 1 1 1 1
+W mgukdlzfds 1 1 1 1 1 1
+W mhxotfmgbl 1 1 1 1 1 1
+W midrxszhvy 2 2 2 2 2 2
+W miolokllnl 1 1 1 1 1 1
+W mitmgozfhu 3 3 3 3 3 3
+W mivxethfar 3 3 3 3 3 3
+W mkdsnlclkc 1 1 1 1 1 1
+W mkmjntxkfa 1 1 1 1 1 1
+W mkuicbafkz 3 3 3 3 3 3
+W mlskxvmmwz 1 1 1 1 1 1
+W moppewjddl 1 1 1 1 1 1
+W mousqhjqcn 1 1 1 1 1 1
+W mpcqcugzfh 1 1 1 1 1 1
+W mpcugbomcs 1 1 1 1 1 1
+W mplhqukoka 3 3 3 3 3 3
+W mpqldmeicb 2 2 2 2 2 2
+W mptaeftmwz 3 3 3 3 3 3
+W mpyyktzvdq 1 1 1 1 1 1
+W mqltoftbwy 3 3 3 3 3 3
+W mqwnqlvgix 2 2 2 2 2 2
+W mqyyfmxiby 1 1 1 1 1 1
+W mrrzijtezc 1 1 1 1 1 1
+W mrvegbmtui 1 1 1 1 1 1
+W msavizhexw 2 2 2 2 2 2
+W mtajhvmklr 3 3 3 3 3 3
+W mtgqlsjtlc 1 1 1 1 1 1
+W mtiujzskii 1 1 1 1 1 1
+W mtkecvlnzp 1 1 1 1 1 1
+W mtlvyqipzm 3 3 3 3 3 3
+W murpsipyhf 1 1 1 1 1 1
+W mymcknmeob 2 2 2 2 2 2
+W mywopejcwu 2 2 2 2 2 2
+W mzfhgbmwjd 1 1 1 1 1 1
+W naffevkiny 2 2 2 2 2 2
+W nbafskckfa 3 3 3 3 3 3
+W nbcsfyjzdo 1 1 1 1 1 1
+W ncmnpvmcyp 1 1 1 1 1 1
+W ndgysnhjjm 1 1 1 1 1 1
+W ndipgytgak 2 2 2 2 2 2
+W ndosoqmnpf 1 1 1 1 1 1
+W neqvddykev 1 1 1 1 1 1
+W nfgsaimlxh 1 1 1 1 1 1
+W nfsgyyeqkw 3 3 3 3 3 3
+W ngvdauuncb 2 2 2 2 2 2
+W ngwfzcgdpn 2 2 2 2 2 2
+W ngwovirfum 1 1 1 1 1 1
+W nhbbrchjfw 1 1 1 1 1 1
+W nhsgecfbsb 3 3 3 3 3 3
+W nhssmbbwja 1 1 1 1 1 1
+W nieecygxah 3 3 3 3 3 3
+W nigisjhxsb 3 3 3 3 3 3
+W nihttrcajh 1 1 1 1 1 1
+W niravfmesh 1 1 1 1 1 1
+W niwvlvazvw 1 1 1 1 1 1
+W njailebctg 2 2 2 2 2 2
+W nkjjcedhcq 3 3 3 3 3 3
+W nkstwvmhot 1 1 1 1 1 1
+W nksycrcavr 3 3 3 3 3 3
+W nlceurzesh 1 1 1 1 1 1
+W nndnhyoebs 2 2 2 2 2 2
+W nnmzwglufk 3 3 3 3 3 3
+W nntjpjhpxs 2 2 2 2 2 2
+W nnuqvodcil 1 1 1 1 1 1
+W npbprgziiw 3 3 3 3 3 3
+W npsjjixpeb 2 2 2 2 2 2
+W nqjkyobjms 1 1 1 1 1 1
+W nsigqzwxxs 3 3 3 3 3 3
+W nsvuxqzqdu 2 2 2 2 2 2
+W nswvcffiiu 3 3 3 3 3 3
+W ntrsdykdwk 3 3 3 3 3 3
+W ntucmlmemz 1 1 1 1 1 1
+W nukagyezfl 1 1 1 1 1 1
+W nvloteqdaq 2 2 2 2 2 2
+W nwytefndsw 3 3 3 3 3 3
+W nxmhifqyjk 1 1 1 1 1 1
+W nxtzgncyqt 2 2 2 2 2 2
+W nxuykdzavz 1 1 1 1 1 1
+W nybbdctlcf 1 1 1 1 1 1
+W nybplaqlyi 3 3 3 3 3 3
+W oablienosz 3 3 3 3 3 3
+W oansjvoohs 2 2 2 2 2 2
+W oaovidamsx 1 1 1 1 1 1
+W oaqlpqmdec 2 2 2 2 2 2
+W oardupcgtb 2 2 2 2 2 2
+W oavbdurjoo 2 2 2 2 2 2
+W obgurdcnsr 1 1 1 1 1 1
+W objcpwmenx 2 2 2 2 2 2
+W ocafbdwrup 2 2 2 2 2 2
+W ocqesseqxr 1 1 1 1 1 1
+W oehbpjybbp 3 3 3 3 3 3
+W ogqlwlfscu 2 2 2 2 2 2
+W ogsojqobsy 1 1 1 1 1 1
+W oguxoppcdg 2 2 2 2 2 2
+W ohvbwgwdgt 1 1 1 1 1 1
+W oikpniwzyq 3 3 3 3 3 3
+W oivcawxtgl 1 1 1 1 1 1
+W ojiyzjhnhp 2 2 2 2 2 2
+W ojybnymhpr 1 1 1 1 1 1
+W okgdhsrtle 1 1 1 1 1 1
+W okjeyhklol 1 1 1 1 1 1
+W olekmuijpn 3 3 3 3 3 3
+W olrtoqmzwo 1 1 1 1 1 1
+W onbynirhhy 1 1 1 1 1 1
+W onvnjjsmze 3 3 3 3 3 3
+W opbtxmtjem 3 3 3 3 3 3
+W opqisolpwi 2 2 2 2 2 2
+W orhveeoxkx 1 1 1 1 1 1
+W otptnimlyz 1 1 1 1 1 1
+W ouprtccrih 2 2 2 2 2 2
+W ouptyggqww 2 2 2 2 2 2
+W ovamuuoost 1 1 1 1 1 1
+W ovnovfoguq 3 3 3 3 3 3
+W ovnpxphwcs 1 1 1 1 1 1
+W ovxhkalidw 1 1 1 1 1 1
+W ovyfdkbbyi 3 3 3 3 3 3
+W ovyvwwxwqc 3 3 3 3 3 3
+W oxgnvjwlsd 1 1 1 1 1 1
+W oxhtcpuyql 3 3 3 3 3 3
+W oxtmuxrjvl 1 1 1 1 1 1
+W oygxxsxzog 1 1 1 1 1 1
+W oyjygowqpm 1 1 1 1 1 1
+W oywtuccwle 1 1 1 1 1 1
+W paaofjpzgo 1 1 1 1 1 1
+W pabixaptbh 2 2 2 2 2 2
+W panencukwo 1 1 1 1 1 1
+W paxmxjrasb 1 1 1 1 1 1
+W pbfbyfajhh 1 1 1 1 1 1
+W pbobvsixbi 1 1 1 1 1 1
+W pcakoazarj 1 1 1 1 1 1
+W pcmbwtreht 1 1 1 1 1 1
+W pcpsdkdlzy 2 2 2 2 2 2
+W pczhadivgl 2 2 2 2 2 2
+W peewimkczv 3 3 3 3 3 3
+W perrgbqbej 1 1 1 1 1 1
+W pfdgzspqqy 2 2 2 2 2 2
+W pfecrmoroz 3 3 3 3 3 3
+W pfittgevrt 1 1 1 1 1 1
+W pgdwxrxwcg 3 3 3 3 3 3
+W phkbghoyeo 3 3 3 3 3 3
+W pkailzcldp 1 1 1 1 1 1
+W pkmpsyuuyg 2 2 2 2 2 2
+W plxwiuwhrk 3 3 3 3 3 3
+W pmbybawvma 2 2 2 2 2 2
+W pntawcznea 1 1 1 1 1 1
+W pnztmbrzrr 3 3 3 3 3 3
+W potqzqaiau 3 3 3 3 3 3
+W ppbmbqciae 1 1 1 1 1 1
+W ppktmowxcq 1 1 1 1 1 1
+W ppqhfyfhzs 1 1 1 1 1 1
+W ppwpngrnfy 1 1 1 1 1 1
+W pqagkycsdu 1 1 1 1 1 1
+W pqcxprhlmw 1 1 1 1 1 1
+W pqjnqooyvz 3 3 3 3 3 3
+W pqqmrqfwhb 2 2 2 2 2 2
+W pqszwtstvt 1 1 1 1 1 1
+W pqxoadncpf 2 2 2 2 2 2
+W pswvieeocf 1 1 1 1 1 1
+W ptpzoxwyen 2 2 2 2 2 2
+W ptxwqxvuoa 1 1 1 1 1 1
+W puatnsilhl 2 2 2 2 2 2
+W pubuwekfrm 1 1 1 1 1 1
+W pugrttacym 2 2 2 2 2 2
+W puzatplvod 1 1 1 1 1 1
+W pvifihfjji 1 1 1 1 1 1
+W pvqxlwnauh 1 1 1 1 1 1
+W pwfxvvtqpx 1 1 1 1 1 1
+W pwwylzovqg 2 2 2 2 2 2
+W pxyuwvcujj 3 3 3 3 3 3
+W pygspqljjh 2 2 2 2 2 2
+W pyiaykaqbi 2 2 2 2 2 2
+W pzdhcwnvvn 2 2 2 2 2 2
+W pzjpvydbhr 3 3 3 3 3 3
+W pzktguxsct 1 1 1 1 1 1
+W pzocyzjzcx 3 3 3 3 3 3
+W pzzintuwxq 1 1 1 1 1 1
+W qaljwrvccl 1 1 1 1 1 1
+W qardudvccf 2 2 2 2 2 2
+W qaxeymhfpe 1 1 1 1 1 1
+W qbbylbyqir 1 1 1 1 1 1
+W qbclchxult 3 3 3 3 3 3
+W qbcpnyfzgk 2 2 2 2 2 2
+W qbnotslwzw 1 1 1 1 1 1
+W qbodpxspym 1 1 1 1 1 1
+W qbvhvcyyju 1 1 1 1 1 1
+W qcewofvofe 3 3 3 3 3 3
+W qcrxbaacwn 1 1 1 1 1 1
+W qcxhkwsuqf 3 3 3 3 3 3
+W qdtmtbgark 3 3 3 3 3 3
+W qeqzuevgqu 2 2 2 2 2 2
+W qeufaevrin 1 1 1 1 1 1
+W qevvdhztam 3 3 3 3 3 3
+W qfcjlqhjsy 2 2 2 2 2 2
+W qfehakpqrp 1 1 1 1 1 1
+W qfhhcctmlz 1 1 1 1 1 1
+W qfttbyblff 1 1 1 1 1 1
+W qgqmfhmxht 1 1 1 1 1 1
+W qihuudpzwz 1 1 1 1 1 1
+W qjjtqtpbpl 3 3 3 3 3 3
+W qjqexwghvu 3 3 3 3 3 3
+W qjqzryyflj 2 2 2 2 2 2
+W qlbhowlynt 2 2 2 2 2 2
+W qlbjhsuxnr 1 1 1 1 1 1
+W qleywdedla 1 1 1 1 1 1
+W qmiljjhnwb 3 3 3 3 3 3
+W qmrsromxbq 1 1 1 1 1 1
+W qmtxajolbt 2 2 2 2 2 2
+W qnebplilhl 1 1 1 1 1 1
+W qngmhwywjh 2 2 2 2 2 2
+W qnsqyzjgfu 1 1 1 1 1 1
+W qocxosxesj 2 2 2 2 2 2
+W qpaugxfdvi 2 2 2 2 2 2
+W qphkakscbn 2 2 2 2 2 2
+W qposrkshhe 1 1 1 1 1 1
+W qprwbwpqri 1 1 1 1 1 1
+W qpsavpqahw 1 1 1 1 1 1
+W qqhalivmpu 1 1 1 1 1 1
+W qqvneuypfk 3 3 3 3 3 3
+W qrzzkqmemg 2 2 2 2 2 2
+W qscehdbfvp 2 2 2 2 2 2
+W qsmfklykus 2 2 2 2 2 2
+W qtbaxfsfoc 2 2 2 2 2 2
+W qtwxzsmzcp 1 1 1 1 1 1
+W qvweowbxpb 1 1 1 1 1 1
+W qvwqsnuumt 3 3 3 3 3 3
+W qwbkwyvjnh 1 1 1 1 1 1
+W qwofnxzjjm 3 3 3 3 3 3
+W qymkklgefb 2 2 2 2 2 2
+W qzumcbuyoy 1 1 1 1 1 1
+W rafwahfwtl 3 3 3 3 3 3
+W rbaantrxdp 2 2 2 2 2 2
+W rcarpkgcwl 1 1 1 1 1 1
+W rczhluizqb 3 3 3 3 3 3
+W rdgwekidks 1 1 1 1 1 1
+W rdllbrzmuo 1 1 1 1 1 1
+W rdnqalttkz 3 3 3 3 3 3
+W rehnyocboi 2 2 2 2 2 2
+W rejpatlkhm 1 1 1 1 1 1
+W reqyvnttnk 3 3 3 3 3 3
+W rfenvaqxzq 1 1 1 1 1 1
+W rfnocognnj 3 3 3 3 3 3
+W rgdwikedmn 1 1 1 1 1 1
+W rgqgajyttq 1 1 1 1 1 1
+W rheloazatm 2 2 2 2 2 2
+W rhlfqcouqs 3 3 3 3 3 3
+W rixyccnfpb 2 2 2 2 2 2
+W rjdocbhxww 2 2 2 2 2 2
+W rjtbgzpify 3 3 3 3 3 3
+W rksxudbqxk 1 1 1 1 1 1
+W rlcqhmhnxh 3 3 3 3 3 3
+W rlitxhybym 1 1 1 1 1 1
+W rmcwohnfdg 3 3 3 3 3 3
+W rmiudbnzsp 3 3 3 3 3 3
+W rmkklordkk 3 3 3 3 3 3
+W rmlxnujwrb 2 2 2 2 2 2
+W rmtfwlloiz 1 1 1 1 1 1
+W roaqyjbsst 1 1 1 1 1 1
+W roxhcgutvh 1 1 1 1 1 1
+W rppfjjcttl 2 2 2 2 2 2
+W rqhmjrhofc 1 1 1 1 1 1
+W rqqzaakoee 3 3 3 3 3 3
+W rqrlubkmip 2 2 2 2 2 2
+W rrkyigsfbl 2 2 2 2 2 2
+W rskvirunmr 3 3 3 3 3 3
+W rswryzojza 1 1 1 1 1 1
+W rtovpdtqnx 3 3 3 3 3 3
+W rttgheygup 1 1 1 1 1 1
+W rulwdrlznd 1 1 1 1 1 1
+W rvbigtwyga 3 3 3 3 3 3
+W rvejpbzolj 2 2 2 2 2 2
+W rvmdsdyujs 1 1 1 1 1 1
+W rvofzggxxz 2 2 2 2 2 2
+W rwrlkvpxra 3 3 3 3 3 3
+W rwyzhplwja 3 3 3 3 3 3
+W rxhflntfsy 3 3 3 3 3 3
+W rygibyfkaf 3 3 3 3 3 3
+W rzrlgevmcw 1 1 1 1 1 1
+W sacuwlzpng 1 1 1 1 1 1
+W sbjzlaoygn 1 1 1 1 1 1
+W sbqpqwgvjg 2 2 2 2 2 2
+W scitfnlcuj 2 2 2 2 2 2
+W sdrorrbdej 2 2 2 2 2 2
+W seayflmhsk 1 1 1 1 1 1
+W sfiwqywyef 3 3 3 3 3 3
+W sgjrlyyutn 2 2 2 2 2 2
+W sglbzckxoi 2 2 2 2 2 2
+W sgqtplaaiu 3 3 3 3 3 3
+W sgwchhebpo 3 3 3 3 3 3
+W shujdcosmc 1 1 1 1 1 1
+W sityabhvio 2 2 2 2 2 2
+W skwocdctoh 3 3 3 3 3 3
+W slxurokknz 1 1 1 1 1 1
+W snpzzkcaya 3 3 3 3 3 3
+W socmmnfplg 1 1 1 1 1 1
+W spcsftkhru 1 1 1 1 1 1
+W spokpdtjcq 2 2 2 2 2 2
+W sppqpcyrii 1 1 1 1 1 1
+W sqlopdpoia 1 1 1 1 1 1
+W srctxlummv 2 2 2 2 2 2
+W srtkdsotio 1 1 1 1 1 1
+W sruvrdlcoi 3 3 3 3 3 3
+W srwbvodzaw 1 1 1 1 1 1
+W ssgogtdcoe 1 1 1 1 1 1
+W ssrgjrnmzi 3 3 3 3 3 3
+W stkqmkgycc 2 2 2 2 2 2
+W stmlolxskt 1 1 1 1 1 1
+W suvpthqpyz 2 2 2 2 2 2
+W svoyfrvidx 3 3 3 3 3 3
+W svtqygblxg 1 1 1 1 1 1
+W svzcyttops 3 3 3 3 3 3
+W swbmhqruzi 3 3 3 3 3 3
+W swgljfkveo 1 1 1 1 1 1
+W syuhmhlnbh 2 2 2 2 2 2
+W szjsxkvvyl 1 1 1 1 1 1
+W szmxdyxspz 1 1 1 1 1 1
+W tbwpolihuu 1 1 1 1 1 1
+W tcsvtjbiwe 1 1 1 1 1 1
+W tcumpvcwxu 2 2 2 2 2 2
+W tesodhakpu 2 2 2 2 2 2
+W tetqnztwgz 1 1 1 1 1 1
+W tffqezuleu 1 1 1 1 1 1
+W tfumetdrmw 1 1 1 1 1 1
+W tgcchyxvbw 1 1 1 1 1 1
+W thglixvyek 3 3 3 3 3 3
+W tiinxvqkji 2 2 2 2 2 2
+W tjzfktmhwb 2 2 2 2 2 2
+W tjzracqeag 3 3 3 3 3 3
+W tkfbytcjuq 1 1 1 1 1 1
+W tkuvttlckw 1 1 1 1 1 1
+W tlozayirov 3 3 3 3 3 3
+W tlwmxztstf 2 2 2 2 2 2
+W tmaoywwies 1 1 1 1 1 1
+W tminreoacr 2 2 2 2 2 2
+W tpuzamambi 2 2 2 2 2 2
+W tqgngnlxjl 3 3 3 3 3 3
+W tqvgmdhbsf 1 1 1 1 1 1
+W tqwignwnbo 1 1 1 1 1 1
+W trtdfhpndz 1 1 1 1 1 1
+W ttgdqzccfi 3 3 3 3 3 3
+W ttumzkwyis 1 1 1 1 1 1
+W ttyaatvqgd 2 2 2 2 2 2
+W tudwjjoldk 3 3 3 3 3 3
+W tvqobeyume 1 1 1 1 1 1
+W twfgcpuwey 2 2 2 2 2 2
+W twyjfccpyq 1 1 1 1 1 1
+W twypkwrozd 1 1 1 1 1 1
+W txfnaumamn 1 1 1 1 1 1
+W tyhguvyrtv 2 2 2 2 2 2
+W typgjbnpcz 2 2 2 2 2 2
+W tyudujzvxz 1 1 1 1 1 1
+W tzgptvdhyp 1 1 1 1 1 1
+W ubeojjibrn 3 3 3 3 3 3
+W uccruaxwrs 3 3 3 3 3 3
+W uceevcgurn 2 2 2 2 2 2
+W ucmwcyprrv 1 1 1 1 1 1
+W udarnwwxox 2 2 2 2 2 2
+W udebrtdcyy 1 1 1 1 1 1
+W udhzelruyb 2 2 2 2 2 2
+W udiyrbhcgr 1 1 1 1 1 1
+W udjkxexoxj 1 1 1 1 1 1
+W udpzyeglft 2 2 2 2 2 2
+W udyrhhdmgy 1 1 1 1 1 1
+W udzxhclzbq 2 2 2 2 2 2
+W uezkdhcvse 3 3 3 3 3 3
+W ufmzwowgmc 3 3 3 3 3 3
+W ufpyygopzv 2 2 2 2 2 2
+W uftfmsmdic 3 3 3 3 3 3
+W uhkixrwzar 3 3 3 3 3 3
+W uhpempkznn 1 1 1 1 1 1
+W uikypocdpt 3 3 3 3 3 3
+W uirhigvlcv 1 1 1 1 1 1
+W uituekqtpb 3 3 3 3 3 3
+W uiyqsdsnvi 1 1 1 1 1 1
+W ujhpcamblb 1 1 1 1 1 1
+W ukfyeagrrf 2 2 2 2 2 2
+W ukjcyxvgoq 1 1 1 1 1 1
+W uldicoapqk 1 1 1 1 1 1
+W uluqialpcu 1 1 1 1 1 1
+W umdvwwaixf 2 2 2 2 2 2
+W umwzucktld 2 2 2 2 2 2
+W umxfgsnrss 3 3 3 3 3 3
+W unassxstoi 1 1 1 1 1 1
+W unippeqnph 1 1 1 1 1 1
+W uniqrkrrgc 2 2 2 2 2 2
+W uodbvuprqi 2 2 2 2 2 2
+W uodqaemhel 1 1 1 1 1 1
+W uompjnbkxu 1 1 1 1 1 1
+W uonrectytn 2 2 2 2 2 2
+W uoxrdhheku 3 3 3 3 3 3
+W urwdyjyypk 3 3 3 3 3 3
+W utmaphgekz 1 1 1 1 1 1
+W uttjvxhhnx 3 3 3 3 3 3
+W utziebiutk 1 1 1 1 1 1
+W uuhvalpwni 3 3 3 3 3 3
+W uuivsqcunn 1 1 1 1 1 1
+W uveyswhmaw 1 1 1 1 1 1
+W uwxktufbze 1 1 1 1 1 1
+W uxopqkhpzv 2 2 2 2 2 2
+W uyxjpfynka 1 1 1 1 1 1
+W vafrbycjow 3 3 3 3 3 3
+W vamnxfmzkr 3 3 3 3 3 3
+W vbpwlhgxwb 2 2 2 2 2 2
+W vcihulwfyq 3 3 3 3 3 3
+W vcjdoptxdv 1 1 1 1 1 1
+W vcvdjvntaw 3 3 3 3 3 3
+W vdvmfidnkc 1 1 1 1 1 1
+W vegbkfppjf 1 1 1 1 1 1
+W vexrpwwuzp 2 2 2 2 2 2
+W vfcpcdlyta 3 3 3 3 3 3
+W vffuyzdvtp 2 2 2 2 2 2
+W vfnpkooeyd 3 3 3 3 3 3
+W vfplfrhuaf 3 3 3 3 3 3
+W vfxfwdqxno 2 2 2 2 2 2
+W vgabkucqjf 1 1 1 1 1 1
+W vgggouncto 3 3 3 3 3 3
+W vgnsbrjfjf 2 2 2 2 2 2
+W vgutwaumfw 1 1 1 1 1 1
+W vhbppnajfi 1 1 1 1 1 1
+W vhkvivwaqu 1 1 1 1 1 1
+W vibtlxgolp 1 1 1 1 1 1
+W vijzdfcrha 1 1 1 1 1 1
+W vitshbdimd 3 3 3 3 3 3
+W viznzspgtp 2 2 2 2 2 2
+W vjbwmdnlog 1 1 1 1 1 1
+W vjjpcbcyob 1 1 1 1 1 1
+W vjmobvwsqz 3 3 3 3 3 3
+W vjoxooixaq 2 2 2 2 2 2
+W vjtaqawrcp 3 3 3 3 3 3
+W vjvutjfxon 3 3 3 3 3 3
+W vkoxmetgdh 1 1 1 1 1 1
+W vkvyhujpnw 3 3 3 3 3 3
+W vkxmoadsky 2 2 2 2 2 2
+W vluehkjrzz 2 2 2 2 2 2
+W vmthwuqykv 1 1 1 1 1 1
+W vmuqdhjuto 3 3 3 3 3 3
+W vmxkqbzgif 3 3 3 3 3 3
+W vndjktkhqe 2 2 2 2 2 2
+W vnnpksgtcc 1 1 1 1 1 1
+W voaiogidep 3 3 3 3 3 3
+W vocldycwox 3 3 3 3 3 3
+W vpprsdzopy 1 1 1 1 1 1
+W vpuiaobjcy 1 1 1 1 1 1
+W vpuxrumigb 2 2 2 2 2 2
+W vqhngdypet 3 3 3 3 3 3
+W vrlkvuytap 1 1 1 1 1 1
+W vrpvyotvqy 1 1 1 1 1 1
+W vseirirdyv 1 1 1 1 1 1
+W vsexkejely 3 3 3 3 3 3
+W vslnsqtcwv 1 1 1 1 1 1
+W vsqxcqrlib 1 1 1 1 1 1
+W vsvcmzghuy 1 1 1 1 1 1
+W vttwwqqzli 3 3 3 3 3 3
+W vtwwacllqc 1 1 1 1 1 1
+W vucqpykaxc 1 1 1 1 1 1
+W vuvwvnekgb 3 3 3 3 3 3
+W vvbrtckgqq 2 2 2 2 2 2
+W vvgphqyuiu 1 1 1 1 1 1
+W vwdquuwaqi 1 1 1 1 1 1
+W vwinziylqr 1 1 1 1 1 1
+W vxbasvuqxj 3 3 3 3 3 3
+W vxvkpqxegg 2 2 2 2 2 2
+W vygjpsvtev 3 3 3 3 3 3
+W vyoiaqixgm 3 3 3 3 3 3
+W vzqgwpeshf 1 1 1 1 1 1
+W wabdzsmmdz 1 1 1 1 1 1
+W wafbhkhelq 1 1 1 1 1 1
+W wbqcsbnkrb 3 3 3 3 3 3
+W wchhjuqgdl 3 3 3 3 3 3
+W wcniysfqvf 2 2 2 2 2 2
+W wdioejnuqs 1 1 1 1 1 1
+W wepsfeengk 1 1 1 1 1 1
+W weptdvvths 3 3 3 3 3 3
+W wfljfqjszn 2 2 2 2 2 2
+W wfuwbjxztg 1 1 1 1 1 1
+W wgkrnowauo 2 2 2 2 2 2
+W wgvhcqevfr 3 3 3 3 3 3
+W whhqffsjml 1 1 1 1 1 1
+W whwctxomfg 3 3 3 3 3 3
+W wjfmlbiefi 3 3 3 3 3 3
+W wjvamccqeb 3 3 3 3 3 3
+W wkimwihdqq 2 2 2 2 2 2
+W wkkysabdly 3 3 3 3 3 3
+W wktjsnnbnh 1 1 1 1 1 1
+W wlgncmedfx 2 2 2 2 2 2
+W wmffhfuxqy 2 2 2 2 2 2
+W wmfjrpbifq 2 2 2 2 2 2
+W wmhdywgpgv 2 2 2 2 2 2
+W wmkzhkrncs 2 2 2 2 2 2
+W wngbsqphxx 2 2 2 2 2 2
+W wnqlrlppxb 1 1 1 1 1 1
+W wooirwthxe 3 3 3 3 3 3
+W wpkuacdoto 1 1 1 1 1 1
+W wptjtqhmxs 3 3 3 3 3 3
+W wquvimezwb 1 1 1 1 1 1
+W wqygkbgpiy 2 2 2 2 2 2
+W wryozularu 2 2 2 2 2 2
+W wrzjfuakmr 1 1 1 1 1 1
+W wskipvyotn 1 1 1 1 1 1
+W wskxzfigmf 1 1 1 1 1 1
+W wsydvhpnto 2 2 2 2 2 2
+W wtaexyeeup 1 1 1 1 1 1
+W wtoeptophd 2 2 2 2 2 2
+W wtrsgomrwf 2 2 2 2 2 2
+W wtsaheripo 2 2 2 2 2 2
+W wvuvkyngsl 2 2 2 2 2 2
+W wvwbmwwdqc 1 1 1 1 1 1
+W wwxnvqdmyg 2 2 2 2 2 2
+W wxdygenvla 1 1 1 1 1 1
+W wxjxdvmxyo 1 1 1 1 1 1
+W wxsrpawsbh 1 1 1 1 1 1
+W wxxctbucjq 3 3 3 3 3 3
+W wxxilqylxx 2 2 2 2 2 2
+W wzbsjjkzmi 1 1 1 1 1 1
+W xbdovwbreb 2 2 2 2 2 2
+W xbubnqkxdh 3 3 3 3 3 3
+W xcbepnxobn 1 1 1 1 1 1
+W xcmivwznaz 1 1 1 1 1 1
+W xdjiuvtttw 1 1 1 1 1 1
+W xdsffglssl 3 3 3 3 3 3
+W xegnfxbibk 1 1 1 1 1 1
+W xevsnfjoif 1 1 1 1 1 1
+W xfstjsryxs 2 2 2 2 2 2
+W xfxxpgqpzm 1 1 1 1 1 1
+W xgpvvtdgwl 3 3 3 3 3 3
+W xhiqvmkpdl 3 3 3 3 3 3
+W xhlvqsjdcy 2 2 2 2 2 2
+W xincrkvqth 1 1 1 1 1 1
+W xjbkpscilj 1 1 1 1 1 1
+W xjrvbgqhlp 3 3 3 3 3 3
+W xkevwmhlqy 2 2 2 2 2 2
+W xmvwxxrqtx 1 1 1 1 1 1
+W xoafalreho 3 3 3 3 3 3
+W xoqvwayxbu 1 1 1 1 1 1
+W xphdfnikcz 1 1 1 1 1 1
+W xpmygxguta 3 3 3 3 3 3
+W xpzuslqxee 2 2 2 2 2 2
+W xrdphlytzl 2 2 2 2 2 2
+W xriwbddrfh 1 1 1 1 1 1
+W xrkxgvaucn 2 2 2 2 2 2
+W xrnxoxmrcy 2 2 2 2 2 2
+W xsengmsfsm 1 1 1 1 1 1
+W xsxzftltqa 3 3 3 3 3 3
+W xtjbdvggsi 3 3 3 3 3 3
+W xtrbkfqhxb 3 3 3 3 3 3
+W xtwvkculvn 1 1 1 1 1 1
+W xuragxmesq 1 1 1 1 1 1
+W xuwfuqmstg 1 1 1 1 1 1
+W xvodgrhklo 1 1 1 1 1 1
+W xvqeqgaoiv 1 1 1 1 1 1
+W xwfvjrhkqb 1 1 1 1 1 1
+W xwxkbtygml 1 1 1 1 1 1
+W xyahrtgtqs 3 3 3 3 3 3
+W xysutkgsst 1 1 1 1 1 1
+W xzjkpywdch 3 3 3 3 3 3
+W yakzmihikx 1 1 1 1 1 1
+W yalborwcrn 1 1 1 1 1 1
+W ybixaepnys 2 2 2 2 2 2
+W ybznjfmktr 1 1 1 1 1 1
+W ydjpbqscwm 1 1 1 1 1 1
+W yffojgqesk 2 2 2 2 2 2
+W yfjcaizfik 3 3 3 3 3 3
+W yfljhjfwth 1 1 1 1 1 1
+W yfljsuabec 2 2 2 2 2 2
+W ygthhowmpt 2 2 2 2 2 2
+W ygzjpkajfl 1 1 1 1 1 1
+W yhoxiagdud 1 1 1 1 1 1
+W yhrwpqzpvu 1 1 1 1 1 1
+W yiixmiowad 3 3 3 3 3 3
+W yjghxyirln 1 1 1 1 1 1
+W yjhzmcjzmw 1 1 1 1 1 1
+W yjmlrnygtx 1 1 1 1 1 1
+W yjqjmbaidv 1 1 1 1 1 1
+W yjzjjvrhna 2 2 2 2 2 2
+W ykcoerbhvt 1 1 1 1 1 1
+W ykdhcgioci 2 2 2 2 2 2
+W ymvaqplocy 1 1 1 1 1 1
+W ymxwjcxejf 1 1 1 1 1 1
+W ymztilxuxm 2 2 2 2 2 2
+W yowpsfibxq 3 3 3 3 3 3
+W ypkipasost 1 1 1 1 1 1
+W ypxlfyuirh 2 2 2 2 2 2
+W ypzjthygob 3 3 3 3 3 3
+W yrlgzzaglo 3 3 3 3 3 3
+W ysxvyyuvrh 3 3 3 3 3 3
+W yuavcennwm 1 1 1 1 1 1
+W yuaxypccbw 2 2 2 2 2 2
+W yugxwnndsk 1 1 1 1 1 1
+W yuofqqdgaq 2 2 2 2 2 2
+W yvehmpivqu 1 1 1 1 1 1
+W ywaxgoklvc 2 2 2 2 2 2
+W ywizgphkpg 3 3 3 3 3 3
+W ywnncklxzp 1 1 1 1 1 1
+W yxqviibznq 1 1 1 1 1 1
+W yxvyrxteln 2 2 2 2 2 2
+W yyuijchkee 2 2 2 2 2 2
+W yzecrrlirb 3 3 3 3 3 3
+W zazfxtiqcw 3 3 3 3 3 3
+W zbladpnebu 1 1 1 1 1 1
+W zdeqdtxcay 3 3 3 3 3 3
+W zdfsztcfkn 2 2 2 2 2 2
+W zdftwlpbms 1 1 1 1 1 1
+W zexwtjzifd 1 1 1 1 1 1
+W zfaiptanst 3 3 3 3 3 3
+W zfeococruy 2 2 2 2 2 2
+W zffpjhylse 1 1 1 1 1 1
+W zfgxejmmne 1 1 1 1 1 1
+W zfswxjapsb 2 2 2 2 2 2
+W zgcpkfeneq 1 1 1 1 1 1
+W zgxtrzkkgn 3 3 3 3 3 3
+W zgyfuezthn 1 1 1 1 1 1
+W zhjsiacqkh 2 2 2 2 2 2
+W zhtoulzeeh 1 1 1 1 1 1
+W zhvynnbnwq 2 2 2 2 2 2
+W zjurhrefaf 1 1 1 1 1 1
+W zkimvxnpev 1 1 1 1 1 1
+W zludiinveg 2 2 2 2 2 2
+W zlvddgptrn 1 1 1 1 1 1
+W zlzdrmrmju 3 3 3 3 3 3
+W zmhgiogvfq 3 3 3 3 3 3
+W zmndafdgws 2 2 2 2 2 2
+W znlghhjzmy 1 1 1 1 1 1
+W zohzkjcqtu 2 2 2 2 2 2
+W zozxoyckri 2 2 2 2 2 2
+W zpuoxlvogq 1 1 1 1 1 1
+W zqxinrejqj 3 3 3 3 3 3
+W zrkvpwfywe 1 1 1 1 1 1
+W zrsnketzpr 2 2 2 2 2 2
+W zszhnrrtaa 2 2 2 2 2 2
+W ztdslcxych 1 1 1 1 1 1
+W ztklmvncov 1 1 1 1 1 1
+W zubwmaihxh 2 2 2 2 2 2
+W zugxqtjrpe 1 1 1 1 1 1
+W zuutlvhpzs 1 1 1 1 1 1
+W zvcbewseyt 1 1 1 1 1 1
+W zvkbwgfjek 3 3 3 3 3 3
+W zwhvdyhfyn 1 1 1 1 1 1
+W zwpbhlzqdv 3 3 3 3 3 3
+W zxfcieveua 1 1 1 1 1 1
+W zympwqvikl 3 3 3 3 3 3
+W zyxrqjhclw 1 1 1 1 1 1
+F audit/ctrl.txt 1 1 1 1 1 1 1 0 0 0
+W absentprobe 0 0 0 0 0 0
+W before 1 1 1 1 1 1
+V data/corpus/avl.txt a 0.03322011222282871 0.03322011222282871
+V data/corpus/avl.txt after 0.064903607073511241 0.064903607073511241
+V data/corpus/avl.txt an 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt and 0.03322011222282871 0.03322011222282871
+V data/corpus/avl.txt avl 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt balance 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt balanced 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt binary 0.064903607073511241 0.064903607073511241
+V data/corpus/avl.txt checks 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt each 0.064903607073511241 0.064903607073511241
+V data/corpus/avl.txt every 0.057333026219517004 0.057333026219517004
+V data/corpus/avl.txt factor 0.064903607073511241 0.064903607073511241
+V data/corpus/avl.txt fast 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt height 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt in 0.039092310941623701 0.039092310941623701
+V data/corpus/avl.txt insert 0.064903607073511241 0.064903607073511241
+V data/corpus/avl.txt is 0.10292165500144401 0.10292165500144401
+V data/corpus/avl.txt keep 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt logarithmic 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt node 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt of 0.04260629495805851 0.04260629495805851
+V data/corpus/avl.txt on 0.051460827500722006 0.051460827500722006
+V data/corpus/avl.txt path 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt rotations 0.075573741497410293 0.075573741497410293
+V data/corpus/avl.txt search 0.12980721414702248 0.12980721414702248
+V data/corpus/avl.txt the 0.15355974798199556 0.15355974798199556
+V data/corpus/avl.txt to 0.057333026219517004 0.057333026219517004
+V data/corpus/avl.txt tree 0.25961442829404496 0.25961442829404496
+V data/corpus/avl.txt uses 0.075573741497410293 0.075573741497410293
+P data/corpus/avl.txt data/corpus/avl.txt 1 1 1
+P data/corpus/avl.txt data/corpus/bst.txt 0.59785653164654173 0.39532764406822951 0.39532764406822951
+P data/corpus/avl.txt data/corpus/cat1.txt 0.4151638716044167 0.16617781601348589 0.16617781601348589
+P data/corpus/avl.txt data/corpus/cat1_copy.txt 0.4151638716044167 0.16617781601348589 0.16617781601348589
+P data/corpus/avl.txt data/corpus/cat2.txt 0.3395810879824071 0.14416565692391892 0.14416565692391892
+P data/corpus/avl.txt data/corpus/common.txt 0.601133397309916 0.36354970505231382 0.36354970505231382
+P data/corpus/avl.txt data/corpus/cooking.txt 0.32925432177635633 0.10161007599446589 0.10161007599446589
+P data/corpus/avl.txt data/corpus/dog.txt 0.49665803569023559 0.19697581694522376 0.19697581694522376
+P data/corpus/avl.txt data/corpus/dog2.txt 0.53804620533108849 0.254215458344352 0.254215458344352
+P data/corpus/avl.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/avl.txt data/corpus/hash.txt 0.39567093861171387 0.17775767520364677 0.17775767520364677
+P data/corpus/avl.txt data/corpus/unique.txt 0 0 0
+T data/corpus/avl.txt 0 0
+T data/corpus/avl.txt 1 1 data/corpus/bst.txt 0.39532764406822951
+T data/corpus/avl.txt 2 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382
+T data/corpus/avl.txt 3 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352
+T data/corpus/avl.txt 4 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376
+T data/corpus/avl.txt 5 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677
+T data/corpus/avl.txt 6 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677 data/corpus/cat1.txt 0.16617781601348589
+T data/corpus/avl.txt 7 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677 data/corpus/cat1.txt 0.16617781601348589 data/corpus/cat1_copy.txt 0.16617781601348589
+T data/corpus/avl.txt 8 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677 data/corpus/cat1.txt 0.16617781601348589 data/corpus/cat1_copy.txt 0.16617781601348589 data/corpus/cat2.txt 0.14416565692391892
+T data/corpus/avl.txt 9 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677 data/corpus/cat1.txt 0.16617781601348589 data/corpus/cat1_copy.txt 0.16617781601348589 data/corpus/cat2.txt 0.14416565692391892 data/corpus/cooking.txt 0.10161007599446589
+T data/corpus/avl.txt 10 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677 data/corpus/cat1.txt 0.16617781601348589 data/corpus/cat1_copy.txt 0.16617781601348589 data/corpus/cat2.txt 0.14416565692391892 data/corpus/cooking.txt 0.10161007599446589 data/corpus/unique.txt 0
+T data/corpus/avl.txt 11 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677 data/corpus/cat1.txt 0.16617781601348589 data/corpus/cat1_copy.txt 0.16617781601348589 data/corpus/cat2.txt 0.14416565692391892 data/corpus/cooking.txt 0.10161007599446589 data/corpus/unique.txt 0
+T data/corpus/avl.txt 12 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677 data/corpus/cat1.txt 0.16617781601348589 data/corpus/cat1_copy.txt 0.16617781601348589 data/corpus/cat2.txt 0.14416565692391892 data/corpus/cooking.txt 0.10161007599446589 data/corpus/unique.txt 0
+T data/corpus/avl.txt 13 1 data/corpus/bst.txt 0.39532764406822951 data/corpus/common.txt 0.36354970505231382 data/corpus/dog2.txt 0.254215458344352 data/corpus/dog.txt 0.19697581694522376 data/corpus/hash.txt 0.17775767520364677 data/corpus/cat1.txt 0.16617781601348589 data/corpus/cat1_copy.txt 0.16617781601348589 data/corpus/cat2.txt 0.14416565692391892 data/corpus/cooking.txt 0.10161007599446589 data/corpus/unique.txt 0
+V data/corpus/bst.txt a 0.06644022444565742 0.06644022444565742
+V data/corpus/bst.txt and 0.06644022444565742 0.06644022444565742
+V data/corpus/bst.txt arrive 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt becomes 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt binary 0.064903607073511241 0.064903607073511241
+V data/corpus/bst.txt down 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt from 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt if 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt in 0.1172769328248711 0.1172769328248711
+V data/corpus/bst.txt insert 0.064903607073511241 0.064903607073511241
+V data/corpus/bst.txt keeps 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt keys 0.19471082122053371 0.19471082122053371
+V data/corpus/bst.txt larger 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt left 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt list 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt order 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt right 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt root 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt search 0.12980721414702248 0.12980721414702248
+V data/corpus/bst.txt smaller 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt sorted 0.075573741497410293 0.075573741497410293
+V data/corpus/bst.txt subtree 0.15114748299482059 0.15114748299482059
+V data/corpus/bst.txt the 0.15355974798199556 0.15355974798199556
+V data/corpus/bst.txt tree 0.12980721414702248 0.12980721414702248
+V data/corpus/bst.txt walk 0.075573741497410293 0.075573741497410293
+P data/corpus/bst.txt data/corpus/avl.txt 0.59785653164654173 0.39532764406822951 0.39532764406822951
+P data/corpus/bst.txt data/corpus/bst.txt 0.99999999999999978 1 1
+P data/corpus/bst.txt data/corpus/cat1.txt 0.43000658178376583 0.16367389307604832 0.16367389307604832
+P data/corpus/bst.txt data/corpus/cat1_copy.txt 0.43000658178376583 0.16367389307604832 0.16367389307604832
+P data/corpus/bst.txt data/corpus/cat2.txt 0.32659863237109038 0.11142865542198288 0.11142865542198288
+P data/corpus/bst.txt data/corpus/common.txt 0.65422416590894827 0.36281159497884274 0.36281159497884274
+P data/corpus/bst.txt data/corpus/cooking.txt 0.39999999999999997 0.13387673626082458 0.13387673626082458
+P data/corpus/bst.txt data/corpus/dog.txt 0.58381938167770275 0.2515547981015484 0.2515547981015484
+P data/corpus/bst.txt data/corpus/dog2.txt 0.55728213705598895 0.23300633836306051 0.23300633836306051
+P data/corpus/bst.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/bst.txt data/corpus/hash.txt 0.48432888421516462 0.27277914285532989 0.27277914285532989
+P data/corpus/bst.txt data/corpus/unique.txt 0 0 0
+T data/corpus/bst.txt 0 0
+T data/corpus/bst.txt 1 1 data/corpus/avl.txt 0.39532764406822951
+T data/corpus/bst.txt 2 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274
+T data/corpus/bst.txt 3 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989
+T data/corpus/bst.txt 4 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484
+T data/corpus/bst.txt 5 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051
+T data/corpus/bst.txt 6 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051 data/corpus/cat1.txt 0.16367389307604832
+T data/corpus/bst.txt 7 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051 data/corpus/cat1.txt 0.16367389307604832 data/corpus/cat1_copy.txt 0.16367389307604832
+T data/corpus/bst.txt 8 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051 data/corpus/cat1.txt 0.16367389307604832 data/corpus/cat1_copy.txt 0.16367389307604832 data/corpus/cooking.txt 0.13387673626082458
+T data/corpus/bst.txt 9 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051 data/corpus/cat1.txt 0.16367389307604832 data/corpus/cat1_copy.txt 0.16367389307604832 data/corpus/cooking.txt 0.13387673626082458 data/corpus/cat2.txt 0.11142865542198288
+T data/corpus/bst.txt 10 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051 data/corpus/cat1.txt 0.16367389307604832 data/corpus/cat1_copy.txt 0.16367389307604832 data/corpus/cooking.txt 0.13387673626082458 data/corpus/cat2.txt 0.11142865542198288 data/corpus/unique.txt 0
+T data/corpus/bst.txt 11 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051 data/corpus/cat1.txt 0.16367389307604832 data/corpus/cat1_copy.txt 0.16367389307604832 data/corpus/cooking.txt 0.13387673626082458 data/corpus/cat2.txt 0.11142865542198288 data/corpus/unique.txt 0
+T data/corpus/bst.txt 12 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051 data/corpus/cat1.txt 0.16367389307604832 data/corpus/cat1_copy.txt 0.16367389307604832 data/corpus/cooking.txt 0.13387673626082458 data/corpus/cat2.txt 0.11142865542198288 data/corpus/unique.txt 0
+T data/corpus/bst.txt 13 1 data/corpus/avl.txt 0.39532764406822951 data/corpus/common.txt 0.36281159497884274 data/corpus/hash.txt 0.27277914285532989 data/corpus/dog.txt 0.2515547981015484 data/corpus/dog2.txt 0.23300633836306051 data/corpus/cat1.txt 0.16367389307604832 data/corpus/cat1_copy.txt 0.16367389307604832 data/corpus/cooking.txt 0.13387673626082458 data/corpus/cat2.txt 0.11142865542198288 data/corpus/unique.txt 0
+V data/corpus/cat1.txt a 0.081442855772096201 0.081442855772096201
+V data/corpus/cat1.txt all 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt and 0.081442855772096201 0.081442855772096201
+V data/corpus/cat1.txt at 0.063081014355723747 0.063081014355723747
+V data/corpus/cat1.txt ball 0.057199673813983283 0.057199673813983283
+V data/corpus/cat1.txt cat 0.21083758029112706 0.21083758029112706
+V data/corpus/cat1.txt day 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt fish 0.070279193430375683 0.070279193430375683
+V data/corpus/cat1.txt likes 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt mat 0.070279193430375683 0.070279193430375683
+V data/corpus/cat1.txt milk 0.070279193430375683 0.070279193430375683
+V data/corpus/cat1.txt near 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt night 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt of 0.052227071238910433 0.052227071238910433
+V data/corpus/cat1.txt on 0.063081014355723747 0.063081014355723747
+V data/corpus/cat1.txt plays 0.070279193430375683 0.070279193430375683
+V data/corpus/cat1.txt sat 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt sleeps 0.063081014355723747 0.063081014355723747
+V data/corpus/cat1.txt small 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt the 0.15058762382750532 0.15058762382750532
+V data/corpus/cat1.txt warm 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt window 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1.txt with 0.057199673813983283 0.057199673813983283
+V data/corpus/cat1.txt yarn 0.070279193430375683 0.070279193430375683
+P data/corpus/cat1.txt data/corpus/avl.txt 0.4151638716044167 0.16617781601348589 0.16617781601348589
+P data/corpus/cat1.txt data/corpus/bst.txt 0.43000658178376583 0.16367389307604832 0.16367389307604832
+P data/corpus/cat1.txt data/corpus/cat1.txt 1 0.99999999999999989 0.99999999999999989
+P data/corpus/cat1.txt data/corpus/cat1_copy.txt 1 0.99999999999999989 0.99999999999999989
+P data/corpus/cat1.txt data/corpus/cat2.txt 0.70219780760572681 0.54236499035559305 0.54236499035559305
+P data/corpus/cat1.txt data/corpus/common.txt 0.63554177463765016 0.39108716839716329 0.39108716839716329
+P data/corpus/cat1.txt data/corpus/cooking.txt 0.40953007788930079 0.16330906972317613 0.16330906972317613
+P data/corpus/cat1.txt data/corpus/dog.txt 0.58686119227248479 0.31475638026369734 0.31475638026369734
+P data/corpus/cat1.txt data/corpus/dog2.txt 0.53795609291644431 0.26931316417532447 0.26931316417532447
+P data/corpus/cat1.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/cat1.txt data/corpus/hash.txt 0.41086215175882579 0.16692187758024318 0.16692187758024318
+P data/corpus/cat1.txt data/corpus/unique.txt 0 0 0
+T data/corpus/cat1.txt 0 0
+T data/corpus/cat1.txt 1 1 data/corpus/cat1_copy.txt 0.99999999999999989
+T data/corpus/cat1.txt 2 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305
+T data/corpus/cat1.txt 3 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329
+T data/corpus/cat1.txt 4 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734
+T data/corpus/cat1.txt 5 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447
+T data/corpus/cat1.txt 6 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318
+T data/corpus/cat1.txt 7 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589
+T data/corpus/cat1.txt 8 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832
+T data/corpus/cat1.txt 9 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613
+T data/corpus/cat1.txt 10 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613 data/corpus/unique.txt 0
+T data/corpus/cat1.txt 11 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613 data/corpus/unique.txt 0
+T data/corpus/cat1.txt 12 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613 data/corpus/unique.txt 0
+T data/corpus/cat1.txt 13 1 data/corpus/cat1_copy.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613 data/corpus/unique.txt 0
+V data/corpus/cat1_copy.txt a 0.081442855772096201 0.081442855772096201
+V data/corpus/cat1_copy.txt all 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt and 0.081442855772096201 0.081442855772096201
+V data/corpus/cat1_copy.txt at 0.063081014355723747 0.063081014355723747
+V data/corpus/cat1_copy.txt ball 0.057199673813983283 0.057199673813983283
+V data/corpus/cat1_copy.txt cat 0.21083758029112706 0.21083758029112706
+V data/corpus/cat1_copy.txt day 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt fish 0.070279193430375683 0.070279193430375683
+V data/corpus/cat1_copy.txt likes 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt mat 0.070279193430375683 0.070279193430375683
+V data/corpus/cat1_copy.txt milk 0.070279193430375683 0.070279193430375683
+V data/corpus/cat1_copy.txt near 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt night 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt of 0.052227071238910433 0.052227071238910433
+V data/corpus/cat1_copy.txt on 0.063081014355723747 0.063081014355723747
+V data/corpus/cat1_copy.txt plays 0.070279193430375683 0.070279193430375683
+V data/corpus/cat1_copy.txt sat 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt sleeps 0.063081014355723747 0.063081014355723747
+V data/corpus/cat1_copy.txt small 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt the 0.15058762382750532 0.15058762382750532
+V data/corpus/cat1_copy.txt warm 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt window 0.079559260283658936 0.079559260283658936
+V data/corpus/cat1_copy.txt with 0.057199673813983283 0.057199673813983283
+V data/corpus/cat1_copy.txt yarn 0.070279193430375683 0.070279193430375683
+P data/corpus/cat1_copy.txt data/corpus/avl.txt 0.4151638716044167 0.16617781601348589 0.16617781601348589
+P data/corpus/cat1_copy.txt data/corpus/bst.txt 0.43000658178376583 0.16367389307604832 0.16367389307604832
+P data/corpus/cat1_copy.txt data/corpus/cat1.txt 1 0.99999999999999989 0.99999999999999989
+P data/corpus/cat1_copy.txt data/corpus/cat1_copy.txt 1 0.99999999999999989 0.99999999999999989
+P data/corpus/cat1_copy.txt data/corpus/cat2.txt 0.70219780760572681 0.54236499035559305 0.54236499035559305
+P data/corpus/cat1_copy.txt data/corpus/common.txt 0.63554177463765016 0.39108716839716329 0.39108716839716329
+P data/corpus/cat1_copy.txt data/corpus/cooking.txt 0.40953007788930079 0.16330906972317613 0.16330906972317613
+P data/corpus/cat1_copy.txt data/corpus/dog.txt 0.58686119227248479 0.31475638026369734 0.31475638026369734
+P data/corpus/cat1_copy.txt data/corpus/dog2.txt 0.53795609291644431 0.26931316417532447 0.26931316417532447
+P data/corpus/cat1_copy.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/cat1_copy.txt data/corpus/hash.txt 0.41086215175882579 0.16692187758024318 0.16692187758024318
+P data/corpus/cat1_copy.txt data/corpus/unique.txt 0 0 0
+T data/corpus/cat1_copy.txt 0 0
+T data/corpus/cat1_copy.txt 1 1 data/corpus/cat1.txt 0.99999999999999989
+T data/corpus/cat1_copy.txt 2 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305
+T data/corpus/cat1_copy.txt 3 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329
+T data/corpus/cat1_copy.txt 4 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734
+T data/corpus/cat1_copy.txt 5 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447
+T data/corpus/cat1_copy.txt 6 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318
+T data/corpus/cat1_copy.txt 7 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589
+T data/corpus/cat1_copy.txt 8 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832
+T data/corpus/cat1_copy.txt 9 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613
+T data/corpus/cat1_copy.txt 10 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613 data/corpus/unique.txt 0
+T data/corpus/cat1_copy.txt 11 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613 data/corpus/unique.txt 0
+T data/corpus/cat1_copy.txt 12 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613 data/corpus/unique.txt 0
+T data/corpus/cat1_copy.txt 13 1 data/corpus/cat1.txt 0.99999999999999989 data/corpus/cat2.txt 0.54236499035559305 data/corpus/common.txt 0.39108716839716329 data/corpus/dog.txt 0.31475638026369734 data/corpus/dog2.txt 0.26931316417532447 data/corpus/hash.txt 0.16692187758024318 data/corpus/avl.txt 0.16617781601348589 data/corpus/bst.txt 0.16367389307604832 data/corpus/cooking.txt 0.16330906972317613 data/corpus/unique.txt 0
+V data/corpus/cat2.txt a 0.052598511019478794 0.052598511019478794
+V data/corpus/cat2.txt and 0.10519702203895759 0.10519702203895759
+V data/corpus/cat2.txt ball 0.073882912009728408 0.073882912009728408
+V data/corpus/cat2.txt cat 0.18155458302847052 0.18155458302847052
+V data/corpus/cat2.txt chases 0.1196584240375663 0.1196584240375663
+V data/corpus/cat2.txt dinner 0.1196584240375663 0.1196584240375663
+V data/corpus/cat2.txt drinks 0.1196584240375663 0.1196584240375663
+V data/corpus/cat2.txt eats 0.090777291514235262 0.090777291514235262
+V data/corpus/cat2.txt every 0.090777291514235262 0.090777291514235262
+V data/corpus/cat2.txt fish 0.090777291514235262 0.090777291514235262
+V data/corpus/cat2.txt for 0.10276404453305946 0.10276404453305946
+V data/corpus/cat2.txt lazy 0.1196584240375663 0.1196584240375663
+V data/corpus/cat2.txt mat 0.090777291514235262 0.090777291514235262
+V data/corpus/cat2.txt milk 0.090777291514235262 0.090777291514235262
+V data/corpus/cat2.txt morning 0.1196584240375663 0.1196584240375663
+V data/corpus/cat2.txt my 0.10276404453305946 0.10276404453305946
+V data/corpus/cat2.txt of 0.06745996701692597 0.06745996701692597
+V data/corpus/cat2.txt on 0.081479643542809843 0.081479643542809843
+V data/corpus/cat2.txt sleeps 0.081479643542809843 0.081479643542809843
+V data/corpus/cat2.txt the 0.097254507055263853 0.097254507055263853
+V data/corpus/cat2.txt yarn 0.090777291514235262 0.090777291514235262
+P data/corpus/cat2.txt data/corpus/avl.txt 0.3395810879824071 0.14416565692391892 0.14416565692391892
+P data/corpus/cat2.txt data/corpus/bst.txt 0.32659863237109038 0.11142865542198288 0.11142865542198288
+P data/corpus/cat2.txt data/corpus/cat1.txt 0.70219780760572681 0.54236499035559305 0.54236499035559305
+P data/corpus/cat2.txt data/corpus/cat1_copy.txt 0.70219780760572681 0.54236499035559305 0.54236499035559305
+P data/corpus/cat2.txt data/corpus/cat2.txt 1 1 1
+P data/corpus/cat2.txt data/corpus/common.txt 0.52174919474995085 0.29552285247354326 0.29552285247354326
+P data/corpus/cat2.txt data/corpus/cooking.txt 0.35381518506868126 0.1418808378531228 0.1418808378531228
+P data/corpus/cat2.txt data/corpus/dog.txt 0.4333513900174395 0.2071906812935275 0.2071906812935275
+P data/corpus/cat2.txt data/corpus/dog2.txt 0.47668652901918346 0.27939450655473441 0.27939450655473441
+P data/corpus/cat2.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/cat2.txt data/corpus/hash.txt 0.28246634143301602 0.10247608866473457 0.10247608866473457
+P data/corpus/cat2.txt data/corpus/unique.txt 0 0 0
+T data/corpus/cat2.txt 0 0
+T data/corpus/cat2.txt 1 1 data/corpus/cat1.txt 0.54236499035559305
+T data/corpus/cat2.txt 2 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305
+T data/corpus/cat2.txt 3 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326
+T data/corpus/cat2.txt 4 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441
+T data/corpus/cat2.txt 5 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275
+T data/corpus/cat2.txt 6 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275 data/corpus/avl.txt 0.14416565692391892
+T data/corpus/cat2.txt 7 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275 data/corpus/avl.txt 0.14416565692391892 data/corpus/cooking.txt 0.1418808378531228
+T data/corpus/cat2.txt 8 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275 data/corpus/avl.txt 0.14416565692391892 data/corpus/cooking.txt 0.1418808378531228 data/corpus/bst.txt 0.11142865542198288
+T data/corpus/cat2.txt 9 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275 data/corpus/avl.txt 0.14416565692391892 data/corpus/cooking.txt 0.1418808378531228 data/corpus/bst.txt 0.11142865542198288 data/corpus/hash.txt 0.10247608866473457
+T data/corpus/cat2.txt 10 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275 data/corpus/avl.txt 0.14416565692391892 data/corpus/cooking.txt 0.1418808378531228 data/corpus/bst.txt 0.11142865542198288 data/corpus/hash.txt 0.10247608866473457 data/corpus/unique.txt 0
+T data/corpus/cat2.txt 11 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275 data/corpus/avl.txt 0.14416565692391892 data/corpus/cooking.txt 0.1418808378531228 data/corpus/bst.txt 0.11142865542198288 data/corpus/hash.txt 0.10247608866473457 data/corpus/unique.txt 0
+T data/corpus/cat2.txt 12 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275 data/corpus/avl.txt 0.14416565692391892 data/corpus/cooking.txt 0.1418808378531228 data/corpus/bst.txt 0.11142865542198288 data/corpus/hash.txt 0.10247608866473457 data/corpus/unique.txt 0
+T data/corpus/cat2.txt 13 1 data/corpus/cat1.txt 0.54236499035559305 data/corpus/cat1_copy.txt 0.54236499035559305 data/corpus/common.txt 0.29552285247354326 data/corpus/dog2.txt 0.27939450655473441 data/corpus/dog.txt 0.2071906812935275 data/corpus/avl.txt 0.14416565692391892 data/corpus/cooking.txt 0.1418808378531228 data/corpus/bst.txt 0.11142865542198288 data/corpus/hash.txt 0.10247608866473457 data/corpus/unique.txt 0
+V data/corpus/common.txt a 0.21039404407791518 0.21039404407791518
+V data/corpus/common.txt and 0.21039404407791518 0.21039404407791518
+V data/corpus/common.txt in 0.16505642397574452 0.16505642397574452
+V data/corpus/common.txt is 0.10863952472374645 0.10863952472374645
+V data/corpus/common.txt it 0.15954456538342174 0.15954456538342174
+V data/corpus/common.txt of 0.17989324537846926 0.17989324537846926
+V data/corpus/common.txt the 0.32418169018421289 0.32418169018421289
+V data/corpus/common.txt to 0.12103638868564702 0.12103638868564702
+P data/corpus/common.txt data/corpus/avl.txt 0.601133397309916 0.36354970505231382 0.36354970505231382
+P data/corpus/common.txt data/corpus/bst.txt 0.65422416590894827 0.36281159497884274 0.36281159497884274
+P data/corpus/common.txt data/corpus/cat1.txt 0.63554177463765016 0.39108716839716329 0.39108716839716329
+P data/corpus/common.txt data/corpus/cat1_copy.txt 0.63554177463765016 0.39108716839716329 0.39108716839716329
+P data/corpus/common.txt data/corpus/cat2.txt 0.52174919474995085 0.29552285247354326 0.29552285247354326
+P data/corpus/common.txt data/corpus/common.txt 1 1.0000000000000002 1.0000000000000002
+P data/corpus/common.txt data/corpus/cooking.txt 0.52743653685682657 0.26530640998553223 0.26530640998553223
+P data/corpus/common.txt data/corpus/dog.txt 0.74290242743764745 0.4794279075035644 0.4794279075035644
+P data/corpus/common.txt data/corpus/dog2.txt 0.71060232189688022 0.45982594820616374 0.45982594820616374
+P data/corpus/common.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/common.txt data/corpus/hash.txt 0.60354221009767184 0.36047240500956834 0.36047240500956834
+P data/corpus/common.txt data/corpus/unique.txt 0 0 0
+T data/corpus/common.txt 0 0
+T data/corpus/common.txt 1 1 data/corpus/dog.txt 0.4794279075035644
+T data/corpus/common.txt 2 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374
+T data/corpus/common.txt 3 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329
+T data/corpus/common.txt 4 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329
+T data/corpus/common.txt 5 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382
+T data/corpus/common.txt 6 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382 data/corpus/bst.txt 0.36281159497884274
+T data/corpus/common.txt 7 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382 data/corpus/bst.txt 0.36281159497884274 data/corpus/hash.txt 0.36047240500956834
+T data/corpus/common.txt 8 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382 data/corpus/bst.txt 0.36281159497884274 data/corpus/hash.txt 0.36047240500956834 data/corpus/cat2.txt 0.29552285247354326
+T data/corpus/common.txt 9 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382 data/corpus/bst.txt 0.36281159497884274 data/corpus/hash.txt 0.36047240500956834 data/corpus/cat2.txt 0.29552285247354326 data/corpus/cooking.txt 0.26530640998553223
+T data/corpus/common.txt 10 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382 data/corpus/bst.txt 0.36281159497884274 data/corpus/hash.txt 0.36047240500956834 data/corpus/cat2.txt 0.29552285247354326 data/corpus/cooking.txt 0.26530640998553223 data/corpus/unique.txt 0
+T data/corpus/common.txt 11 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382 data/corpus/bst.txt 0.36281159497884274 data/corpus/hash.txt 0.36047240500956834 data/corpus/cat2.txt 0.29552285247354326 data/corpus/cooking.txt 0.26530640998553223 data/corpus/unique.txt 0
+T data/corpus/common.txt 12 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382 data/corpus/bst.txt 0.36281159497884274 data/corpus/hash.txt 0.36047240500956834 data/corpus/cat2.txt 0.29552285247354326 data/corpus/cooking.txt 0.26530640998553223 data/corpus/unique.txt 0
+T data/corpus/common.txt 13 1 data/corpus/dog.txt 0.4794279075035644 data/corpus/dog2.txt 0.45982594820616374 data/corpus/cat1.txt 0.39108716839716329 data/corpus/cat1_copy.txt 0.39108716839716329 data/corpus/avl.txt 0.36354970505231382 data/corpus/bst.txt 0.36281159497884274 data/corpus/hash.txt 0.36047240500956834 data/corpus/cat2.txt 0.29552285247354326 data/corpus/cooking.txt 0.26530640998553223 data/corpus/unique.txt 0
+V data/corpus/cooking.txt add 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt and 0.13058940666905081 0.13058940666905081
+V data/corpus/cooking.txt basil 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt boil 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt five 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt for 0.085046105820463 0.085046105820463
+V data/corpus/cooking.txt fresh 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt fry 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt garlic 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt hot 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt in 0.051224407440748299 0.051224407440748299
+V data/corpus/cooking.txt minutes 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt mix 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt noodles 0.19805532254493732 0.19805532254493732
+V data/corpus/cooking.txt oil 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt onion 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt salt 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt sauce 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt serve 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt the 0.12072973289618961 0.12072973289618961
+V data/corpus/cooking.txt then 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt tomato 0.099027661272468662 0.099027661272468662
+V data/corpus/cooking.txt with 0.12228895780920564 0.12228895780920564
+P data/corpus/cooking.txt data/corpus/avl.txt 0.32925432177635633 0.10161007599446589 0.10161007599446589
+P data/corpus/cooking.txt data/corpus/bst.txt 0.39999999999999997 0.13387673626082458 0.13387673626082458
+P data/corpus/cooking.txt data/corpus/cat1.txt 0.40953007788930079 0.16330906972317613 0.16330906972317613
+P data/corpus/cooking.txt data/corpus/cat1_copy.txt 0.40953007788930079 0.16330906972317613 0.16330906972317613
+P data/corpus/cooking.txt data/corpus/cat2.txt 0.35381518506868126 0.1418808378531228 0.1418808378531228
+P data/corpus/cooking.txt data/corpus/common.txt 0.52743653685682657 0.26530640998553223 0.26530640998553223
+P data/corpus/cooking.txt data/corpus/cooking.txt 0.99999999999999989 0.99999999999999978 0.99999999999999978
+P data/corpus/cooking.txt data/corpus/dog.txt 0.49536189960532351 0.2088380846576694 0.2088380846576694
+P data/corpus/cooking.txt data/corpus/dog2.txt 0.45997890677637182 0.17459881329276578 0.17459881329276578
+P data/corpus/cooking.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/cooking.txt data/corpus/hash.txt 0.23063280200722122 0.080326160825288165 0.080326160825288165
+P data/corpus/cooking.txt data/corpus/unique.txt 0 0 0
+T data/corpus/cooking.txt 0 0
+T data/corpus/cooking.txt 1 1 data/corpus/common.txt 0.26530640998553223
+T data/corpus/cooking.txt 2 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694
+T data/corpus/cooking.txt 3 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578
+T data/corpus/cooking.txt 4 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613
+T data/corpus/cooking.txt 5 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613
+T data/corpus/cooking.txt 6 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613 data/corpus/cat2.txt 0.1418808378531228
+T data/corpus/cooking.txt 7 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613 data/corpus/cat2.txt 0.1418808378531228 data/corpus/bst.txt 0.13387673626082458
+T data/corpus/cooking.txt 8 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613 data/corpus/cat2.txt 0.1418808378531228 data/corpus/bst.txt 0.13387673626082458 data/corpus/avl.txt 0.10161007599446589
+T data/corpus/cooking.txt 9 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613 data/corpus/cat2.txt 0.1418808378531228 data/corpus/bst.txt 0.13387673626082458 data/corpus/avl.txt 0.10161007599446589 data/corpus/hash.txt 0.080326160825288165
+T data/corpus/cooking.txt 10 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613 data/corpus/cat2.txt 0.1418808378531228 data/corpus/bst.txt 0.13387673626082458 data/corpus/avl.txt 0.10161007599446589 data/corpus/hash.txt 0.080326160825288165 data/corpus/unique.txt 0
+T data/corpus/cooking.txt 11 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613 data/corpus/cat2.txt 0.1418808378531228 data/corpus/bst.txt 0.13387673626082458 data/corpus/avl.txt 0.10161007599446589 data/corpus/hash.txt 0.080326160825288165 data/corpus/unique.txt 0
+T data/corpus/cooking.txt 12 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613 data/corpus/cat2.txt 0.1418808378531228 data/corpus/bst.txt 0.13387673626082458 data/corpus/avl.txt 0.10161007599446589 data/corpus/hash.txt 0.080326160825288165 data/corpus/unique.txt 0
+T data/corpus/cooking.txt 13 1 data/corpus/common.txt 0.26530640998553223 data/corpus/dog.txt 0.2088380846576694 data/corpus/dog2.txt 0.17459881329276578 data/corpus/cat1.txt 0.16330906972317613 data/corpus/cat1_copy.txt 0.16330906972317613 data/corpus/cat2.txt 0.1418808378531228 data/corpus/bst.txt 0.13387673626082458 data/corpus/avl.txt 0.10161007599446589 data/corpus/hash.txt 0.080326160825288165 data/corpus/unique.txt 0
+V data/corpus/dog.txt a 0.087059604446033861 0.087059604446033861
+V data/corpus/dog.txt and 0.087059604446033861 0.087059604446033861
+V data/corpus/dog.txt at 0.067431429138877105 0.067431429138877105
+V data/corpus/dog.txt ball 0.061144478904602818 0.061144478904602818
+V data/corpus/dog.txt barks 0.085046105820463 0.085046105820463
+V data/corpus/dog.txt birds 0.099027661272468662 0.099027661272468662
+V data/corpus/dog.txt dog 0.25513831746138904 0.25513831746138904
+V data/corpus/dog.txt eats 0.075126034356608501 0.075126034356608501
+V data/corpus/dog.txt garden 0.099027661272468662 0.099027661272468662
+V data/corpus/dog.txt guards 0.099027661272468662 0.099027661272468662
+V data/corpus/dog.txt house 0.085046105820463 0.085046105820463
+V data/corpus/dog.txt in 0.1024488148814966 0.1024488148814966
+V data/corpus/dog.txt loyal 0.099027661272468662 0.099027661272468662
+V data/corpus/dog.txt meat 0.085046105820463 0.085046105820463
+V data/corpus/dog.txt park 0.085046105820463 0.085046105820463
+V data/corpus/dog.txt plays 0.075126034356608501 0.075126034356608501
+V data/corpus/dog.txt runs 0.085046105820463 0.085046105820463
+V data/corpus/dog.txt the 0.24145946579237923 0.24145946579237923
+V data/corpus/dog.txt with 0.061144478904602818 0.061144478904602818
+P data/corpus/dog.txt data/corpus/avl.txt 0.49665803569023559 0.19697581694522376 0.19697581694522376
+P data/corpus/dog.txt data/corpus/bst.txt 0.58381938167770275 0.2515547981015484 0.2515547981015484
+P data/corpus/dog.txt data/corpus/cat1.txt 0.58686119227248479 0.31475638026369734 0.31475638026369734
+P data/corpus/dog.txt data/corpus/cat1_copy.txt 0.58686119227248479 0.31475638026369734 0.31475638026369734
+P data/corpus/dog.txt data/corpus/cat2.txt 0.4333513900174395 0.2071906812935275 0.2071906812935275
+P data/corpus/dog.txt data/corpus/common.txt 0.74290242743764745 0.4794279075035644 0.4794279075035644
+P data/corpus/dog.txt data/corpus/cooking.txt 0.49536189960532351 0.2088380846576694 0.2088380846576694
+P data/corpus/dog.txt data/corpus/dog.txt 1 1 1
+P data/corpus/dog.txt data/corpus/dog2.txt 0.88732394366197187 0.76693169937474148 0.76693169937474148
+P data/corpus/dog.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/dog.txt data/corpus/hash.txt 0.45290657226461117 0.18696629996854713 0.18696629996854713
+P data/corpus/dog.txt data/corpus/unique.txt 0 0 0
+T data/corpus/dog.txt 0 0
+T data/corpus/dog.txt 1 1 data/corpus/dog2.txt 0.76693169937474148
+T data/corpus/dog.txt 2 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644
+T data/corpus/dog.txt 3 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734
+T data/corpus/dog.txt 4 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734
+T data/corpus/dog.txt 5 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484
+T data/corpus/dog.txt 6 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484 data/corpus/cooking.txt 0.2088380846576694
+T data/corpus/dog.txt 7 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484 data/corpus/cooking.txt 0.2088380846576694 data/corpus/cat2.txt 0.2071906812935275
+T data/corpus/dog.txt 8 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484 data/corpus/cooking.txt 0.2088380846576694 data/corpus/cat2.txt 0.2071906812935275 data/corpus/avl.txt 0.19697581694522376
+T data/corpus/dog.txt 9 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484 data/corpus/cooking.txt 0.2088380846576694 data/corpus/cat2.txt 0.2071906812935275 data/corpus/avl.txt 0.19697581694522376 data/corpus/hash.txt 0.18696629996854713
+T data/corpus/dog.txt 10 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484 data/corpus/cooking.txt 0.2088380846576694 data/corpus/cat2.txt 0.2071906812935275 data/corpus/avl.txt 0.19697581694522376 data/corpus/hash.txt 0.18696629996854713 data/corpus/unique.txt 0
+T data/corpus/dog.txt 11 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484 data/corpus/cooking.txt 0.2088380846576694 data/corpus/cat2.txt 0.2071906812935275 data/corpus/avl.txt 0.19697581694522376 data/corpus/hash.txt 0.18696629996854713 data/corpus/unique.txt 0
+T data/corpus/dog.txt 12 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484 data/corpus/cooking.txt 0.2088380846576694 data/corpus/cat2.txt 0.2071906812935275 data/corpus/avl.txt 0.19697581694522376 data/corpus/hash.txt 0.18696629996854713 data/corpus/unique.txt 0
+T data/corpus/dog.txt 13 1 data/corpus/dog2.txt 0.76693169937474148 data/corpus/common.txt 0.4794279075035644 data/corpus/cat1.txt 0.31475638026369734 data/corpus/cat1_copy.txt 0.31475638026369734 data/corpus/bst.txt 0.2515547981015484 data/corpus/cooking.txt 0.2088380846576694 data/corpus/cat2.txt 0.2071906812935275 data/corpus/avl.txt 0.19697581694522376 data/corpus/hash.txt 0.18696629996854713 data/corpus/unique.txt 0
+V data/corpus/dog2.txt a 0.0407214278860481 0.0407214278860481
+V data/corpus/dog2.txt after 0.079559260283658936 0.079559260283658936
+V data/corpus/dog2.txt and 0.081442855772096201 0.081442855772096201
+V data/corpus/dog2.txt at 0.063081014355723747 0.063081014355723747
+V data/corpus/dog2.txt ball 0.057199673813983283 0.057199673813983283
+V data/corpus/dog2.txt barks 0.079559260283658936 0.079559260283658936
+V data/corpus/dog2.txt dog 0.23867778085097682 0.23867778085097682
+V data/corpus/dog2.txt eats 0.070279193430375683 0.070279193430375683
+V data/corpus/dog2.txt evening 0.09263877990005133 0.09263877990005133
+V data/corpus/dog2.txt every 0.070279193430375683 0.070279193430375683
+V data/corpus/dog2.txt happy 0.09263877990005133 0.09263877990005133
+V data/corpus/dog2.txt house 0.079559260283658936 0.079559260283658936
+V data/corpus/dog2.txt in 0.095839213921400046 0.095839213921400046
+V data/corpus/dog2.txt is 0.063081014355723747 0.063081014355723747
+V data/corpus/dog2.txt mailman 0.09263877990005133 0.09263877990005133
+V data/corpus/dog2.txt meat 0.079559260283658936 0.079559260283658936
+V data/corpus/dog2.txt my 0.079559260283658936 0.079559260283658936
+V data/corpus/dog2.txt park 0.079559260283658936 0.079559260283658936
+V data/corpus/dog2.txt puppy 0.09263877990005133 0.09263877990005133
+V data/corpus/dog2.txt runs 0.079559260283658936 0.079559260283658936
+V data/corpus/dog2.txt sleeps 0.063081014355723747 0.063081014355723747
+V data/corpus/dog2.txt the 0.22588143574125799 0.22588143574125799
+P data/corpus/dog2.txt data/corpus/avl.txt 0.53804620533108849 0.254215458344352 0.254215458344352
+P data/corpus/dog2.txt data/corpus/bst.txt 0.55728213705598895 0.23300633836306051 0.23300633836306051
+P data/corpus/dog2.txt data/corpus/cat1.txt 0.53795609291644431 0.26931316417532447 0.26931316417532447
+P data/corpus/dog2.txt data/corpus/cat1_copy.txt 0.53795609291644431 0.26931316417532447 0.26931316417532447
+P data/corpus/dog2.txt data/corpus/cat2.txt 0.47668652901918346 0.27939450655473441 0.27939450655473441
+P data/corpus/dog2.txt data/corpus/common.txt 0.71060232189688022 0.45982594820616374 0.45982594820616374
+P data/corpus/dog2.txt data/corpus/cooking.txt 0.45997890677637182 0.17459881329276578 0.17459881329276578
+P data/corpus/dog2.txt data/corpus/dog.txt 0.88732394366197187 0.76693169937474148 0.76693169937474148
+P data/corpus/dog2.txt data/corpus/dog2.txt 1 1 1
+P data/corpus/dog2.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/dog2.txt data/corpus/hash.txt 0.39170298141804211 0.15826026356370274 0.15826026356370274
+P data/corpus/dog2.txt data/corpus/unique.txt 0 0 0
+T data/corpus/dog2.txt 0 0
+T data/corpus/dog2.txt 1 1 data/corpus/dog.txt 0.76693169937474148
+T data/corpus/dog2.txt 2 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374
+T data/corpus/dog2.txt 3 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441
+T data/corpus/dog2.txt 4 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447
+T data/corpus/dog2.txt 5 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447
+T data/corpus/dog2.txt 6 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447 data/corpus/avl.txt 0.254215458344352
+T data/corpus/dog2.txt 7 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447 data/corpus/avl.txt 0.254215458344352 data/corpus/bst.txt 0.23300633836306051
+T data/corpus/dog2.txt 8 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447 data/corpus/avl.txt 0.254215458344352 data/corpus/bst.txt 0.23300633836306051 data/corpus/cooking.txt 0.17459881329276578
+T data/corpus/dog2.txt 9 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447 data/corpus/avl.txt 0.254215458344352 data/corpus/bst.txt 0.23300633836306051 data/corpus/cooking.txt 0.17459881329276578 data/corpus/hash.txt 0.15826026356370274
+T data/corpus/dog2.txt 10 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447 data/corpus/avl.txt 0.254215458344352 data/corpus/bst.txt 0.23300633836306051 data/corpus/cooking.txt 0.17459881329276578 data/corpus/hash.txt 0.15826026356370274 data/corpus/unique.txt 0
+T data/corpus/dog2.txt 11 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447 data/corpus/avl.txt 0.254215458344352 data/corpus/bst.txt 0.23300633836306051 data/corpus/cooking.txt 0.17459881329276578 data/corpus/hash.txt 0.15826026356370274 data/corpus/unique.txt 0
+T data/corpus/dog2.txt 12 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447 data/corpus/avl.txt 0.254215458344352 data/corpus/bst.txt 0.23300633836306051 data/corpus/cooking.txt 0.17459881329276578 data/corpus/hash.txt 0.15826026356370274 data/corpus/unique.txt 0
+T data/corpus/dog2.txt 13 1 data/corpus/dog.txt 0.76693169937474148 data/corpus/common.txt 0.45982594820616374 data/corpus/cat2.txt 0.27939450655473441 data/corpus/cat1.txt 0.26931316417532447 data/corpus/cat1_copy.txt 0.26931316417532447 data/corpus/avl.txt 0.254215458344352 data/corpus/bst.txt 0.23300633836306051 data/corpus/cooking.txt 0.17459881329276578 data/corpus/hash.txt 0.15826026356370274 data/corpus/unique.txt 0
+P data/corpus/empty.txt data/corpus/avl.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/bst.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/cat1.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/cat1_copy.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/cat2.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/common.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/cooking.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/dog.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/dog2.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/hash.txt 有文件为空
+0 0 0
+P data/corpus/empty.txt data/corpus/unique.txt 有文件为空
+0 0 0
+T data/corpus/empty.txt 0 0
+T data/corpus/empty.txt 1 0
+T data/corpus/empty.txt 2 0
+T data/corpus/empty.txt 3 0
+T data/corpus/empty.txt 4 0
+T data/corpus/empty.txt 5 0
+T data/corpus/empty.txt 6 0
+T data/corpus/empty.txt 7 0
+T data/corpus/empty.txt 8 0
+T data/corpus/empty.txt 9 0
+T data/corpus/empty.txt 10 0
+T data/corpus/empty.txt 11 0
+T data/corpus/empty.txt 12 0
+T data/corpus/empty.txt 13 0
+V data/corpus/hash.txt a 0.15028146005565368 0.15028146005565368
+V data/corpus/hash.txt bucket 0.13675248461436149 0.13675248461436149
+V data/corpus/hash.txt buckets 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt by 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt chain 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt divided 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt each 0.05872231116174826 0.05872231116174826
+V data/corpus/hash.txt evenly 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt factor 0.05872231116174826 0.05872231116174826
+V data/corpus/hash.txt form 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt function 0.13675248461436149 0.13675248461436149
+V data/corpus/hash.txt good 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt hash 0.20512872692154221 0.20512872692154221
+V data/corpus/hash.txt in 0.035369233709088115 0.035369233709088115
+V data/corpus/hash.txt is 0.046559796310177051 0.046559796310177051
+V data/corpus/hash.txt key 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt keys 0.17616693348524479 0.17616693348524479
+V data/corpus/hash.txt load 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt maps 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt number 0.13675248461436149 0.13675248461436149
+V data/corpus/hash.txt of 0.077097105162201113 0.077097105162201113
+V data/corpus/hash.txt same 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt spreads 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt table 0.068376242307180743 0.068376242307180743
+V data/corpus/hash.txt the 0.11114800806315869 0.11114800806315869
+V data/corpus/hash.txt to 0.051872738008134432 0.051872738008134432
+V data/corpus/hash.txt with 0.042218806862701942 0.042218806862701942
+P data/corpus/hash.txt data/corpus/avl.txt 0.39567093861171387 0.17775767520364677 0.17775767520364677
+P data/corpus/hash.txt data/corpus/bst.txt 0.48432888421516462 0.27277914285532989 0.27277914285532989
+P data/corpus/hash.txt data/corpus/cat1.txt 0.41086215175882579 0.16692187758024318 0.16692187758024318
+P data/corpus/hash.txt data/corpus/cat1_copy.txt 0.41086215175882579 0.16692187758024318 0.16692187758024318
+P data/corpus/hash.txt data/corpus/cat2.txt 0.28246634143301602 0.10247608866473457 0.10247608866473457
+P data/corpus/hash.txt data/corpus/common.txt 0.60354221009767184 0.36047240500956834 0.36047240500956834
+P data/corpus/hash.txt data/corpus/cooking.txt 0.23063280200722122 0.080326160825288165 0.080326160825288165
+P data/corpus/hash.txt data/corpus/dog.txt 0.45290657226461117 0.18696629996854713 0.18696629996854713
+P data/corpus/hash.txt data/corpus/dog2.txt 0.39170298141804211 0.15826026356370274 0.15826026356370274
+P data/corpus/hash.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/hash.txt data/corpus/hash.txt 0.99999999999999989 1.0000000000000002 1.0000000000000002
+P data/corpus/hash.txt data/corpus/unique.txt 0 0 0
+T data/corpus/hash.txt 0 0
+T data/corpus/hash.txt 1 1 data/corpus/common.txt 0.36047240500956834
+T data/corpus/hash.txt 2 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989
+T data/corpus/hash.txt 3 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713
+T data/corpus/hash.txt 4 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677
+T data/corpus/hash.txt 5 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318
+T data/corpus/hash.txt 6 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318 data/corpus/cat1_copy.txt 0.16692187758024318
+T data/corpus/hash.txt 7 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318 data/corpus/cat1_copy.txt 0.16692187758024318 data/corpus/dog2.txt 0.15826026356370274
+T data/corpus/hash.txt 8 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318 data/corpus/cat1_copy.txt 0.16692187758024318 data/corpus/dog2.txt 0.15826026356370274 data/corpus/cat2.txt 0.10247608866473457
+T data/corpus/hash.txt 9 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318 data/corpus/cat1_copy.txt 0.16692187758024318 data/corpus/dog2.txt 0.15826026356370274 data/corpus/cat2.txt 0.10247608866473457 data/corpus/cooking.txt 0.080326160825288165
+T data/corpus/hash.txt 10 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318 data/corpus/cat1_copy.txt 0.16692187758024318 data/corpus/dog2.txt 0.15826026356370274 data/corpus/cat2.txt 0.10247608866473457 data/corpus/cooking.txt 0.080326160825288165 data/corpus/unique.txt 0
+T data/corpus/hash.txt 11 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318 data/corpus/cat1_copy.txt 0.16692187758024318 data/corpus/dog2.txt 0.15826026356370274 data/corpus/cat2.txt 0.10247608866473457 data/corpus/cooking.txt 0.080326160825288165 data/corpus/unique.txt 0
+T data/corpus/hash.txt 12 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318 data/corpus/cat1_copy.txt 0.16692187758024318 data/corpus/dog2.txt 0.15826026356370274 data/corpus/cat2.txt 0.10247608866473457 data/corpus/cooking.txt 0.080326160825288165 data/corpus/unique.txt 0
+T data/corpus/hash.txt 13 1 data/corpus/common.txt 0.36047240500956834 data/corpus/bst.txt 0.27277914285532989 data/corpus/dog.txt 0.18696629996854713 data/corpus/avl.txt 0.17775767520364677 data/corpus/cat1.txt 0.16692187758024318 data/corpus/cat1_copy.txt 0.16692187758024318 data/corpus/dog2.txt 0.15826026356370274 data/corpus/cat2.txt 0.10247608866473457 data/corpus/cooking.txt 0.080326160825288165 data/corpus/unique.txt 0
+V data/corpus/unique.txt glacier 0.47863369615026519 0.47863369615026519
+V data/corpus/unique.txt quantum 0.47863369615026519 0.47863369615026519
+V data/corpus/unique.txt saxophone 0.47863369615026519 0.47863369615026519
+V data/corpus/unique.txt tundra 0.47863369615026519 0.47863369615026519
+V data/corpus/unique.txt violin 0.47863369615026519 0.47863369615026519
+V data/corpus/unique.txt zebra 0.47863369615026519 0.47863369615026519
+P data/corpus/unique.txt data/corpus/avl.txt 0 0 0
+P data/corpus/unique.txt data/corpus/bst.txt 0 0 0
+P data/corpus/unique.txt data/corpus/cat1.txt 0 0 0
+P data/corpus/unique.txt data/corpus/cat1_copy.txt 0 0 0
+P data/corpus/unique.txt data/corpus/cat2.txt 0 0 0
+P data/corpus/unique.txt data/corpus/common.txt 0 0 0
+P data/corpus/unique.txt data/corpus/cooking.txt 0 0 0
+P data/corpus/unique.txt data/corpus/dog.txt 0 0 0
+P data/corpus/unique.txt data/corpus/dog2.txt 0 0 0
+P data/corpus/unique.txt data/corpus/empty.txt 有文件为空
+0 0 0
+P data/corpus/unique.txt data/corpus/hash.txt 0 0 0
+P data/corpus/unique.txt data/corpus/unique.txt 1.0000000000000002 0.99999999999999989 0.99999999999999989
+T data/corpus/unique.txt 0 0
+T data/corpus/unique.txt 1 1 data/corpus/avl.txt 0
+T data/corpus/unique.txt 2 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0
+T data/corpus/unique.txt 3 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0
+T data/corpus/unique.txt 4 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0
+T data/corpus/unique.txt 5 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0
+T data/corpus/unique.txt 6 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0 data/corpus/common.txt 0
+T data/corpus/unique.txt 7 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0 data/corpus/common.txt 0 data/corpus/cooking.txt 0
+T data/corpus/unique.txt 8 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0 data/corpus/common.txt 0 data/corpus/cooking.txt 0 data/corpus/dog.txt 0
+T data/corpus/unique.txt 9 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0 data/corpus/common.txt 0 data/corpus/cooking.txt 0 data/corpus/dog.txt 0 data/corpus/dog2.txt 0
+T data/corpus/unique.txt 10 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0 data/corpus/common.txt 0 data/corpus/cooking.txt 0 data/corpus/dog.txt 0 data/corpus/dog2.txt 0 data/corpus/hash.txt 0
+T data/corpus/unique.txt 11 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0 data/corpus/common.txt 0 data/corpus/cooking.txt 0 data/corpus/dog.txt 0 data/corpus/dog2.txt 0 data/corpus/hash.txt 0
+T data/corpus/unique.txt 12 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0 data/corpus/common.txt 0 data/corpus/cooking.txt 0 data/corpus/dog.txt 0 data/corpus/dog2.txt 0 data/corpus/hash.txt 0
+T data/corpus/unique.txt 13 1 data/corpus/avl.txt 0 data/corpus/bst.txt 0 data/corpus/cat1.txt 0 data/corpus/cat1_copy.txt 0 data/corpus/cat2.txt 0 data/corpus/common.txt 0 data/corpus/cooking.txt 0 data/corpus/dog.txt 0 data/corpus/dog2.txt 0 data/corpus/hash.txt 0
+H 0 107
+H 1 131
+H 2 103
+H 3 210
+H 4 86
+H 5 19
+H 6 90
+H 7 166
+H 8 186
+H 9 100
+H 10 31
+H 11 176
+H 12 49
+H 13 64
+H 14 84
+H 15 250
+H 16 192
+H 17 108
+H 18 88
+H 19 81
+H 20 90
+H 21 228
+H 22 241
+H 23 36
+H 24 147
+H 25 165
+H 26 72
+H 27 78
+H 28 190
+H 29 241
+H 30 227
+H 31 66
+H 32 82
+H 33 80
+H 34 141
+H 35 134
+H 36 144
+H 37 56
+H 38 41
+H 39 12
+H 40 81
+H 41 31
+H 42 188
+H 43 134
+H 44 215
+H 45 173
+H 46 207
+H 47 102
+H 48 249
+H 49 88
+H 50 47
+H 51 184
+H 52 72
+H 53 123
+H 54 134
+H 55 194
+H 56 114
+H 57 237
+H 58 104
+H 59 248
+H 60 92
+H 61 148
+H 62 102
+H 63 26
+H 64 70
+H 65 36
+H 66 155
+H 67 83
+H 68 169
+H 69 196
+H 70 180
+H 71 145
+H 72 208
+H 73 5
+H 74 52
+H 75 35
+H 76 233
+H 77 81
+H 78 70
+H 79 72
+H 80 108
+H 81 150
+H 82 199
+H 83 95
+H 84 5
+H 85 54
+H 86 22
+H 87 16
+H 88 151
+H 89 73
+H 90 244
+H 91 119
+H 92 32
+H 93 250
+H 94 161
+H 95 97
+H 96 130
+H 97 31
+H 98 174
+H 99 144
+H 100 160
+H 101 19
+H 102 198
+H 103 246
+H 104 205
+H 105 90
+H 106 88
+H 107 170
+H 108 185
+H 109 172
+H 110 60
+H 111 147
+H 112 192
+H 113 211
+H 114 134
+H 115 156
+H 116 29
+H 117 87
+H 118 36
+H 119 215
+H 120 187
+H 121 197
+H 122 142
+H 123 234
+H 124 42
+H 125 210
+H 126 192
+H 127 138
+H 128 109
+H 129 150
+H 130 208
+H 131 32
+H 132 227
+H 133 55
+H 134 153
+H 135 248
+H 136 128
+H 137 218
+H 138 188
+H 139 59
+H 140 180
+H 141 109
+H 142 26
+H 143 41
+H 144 78
+H 145 38
+H 146 215
+H 147 158
+H 148 85
+H 149 120
+H 150 152
+H 151 210
+H 152 91
+H 153 159
+H 154 65
+H 155 169
+H 156 156
+H 157 211
+H 158 166
+H 159 29
+H 160 96
+H 161 153
+H 162 1
+H 163 124
+H 164 74
+H 165 72
+H 166 246
+H 167 64
+H 168 244
+H 169 210
+H 170 153
+H 171 41
+H 172 14
+H 173 225
+H 174 208
+H 175 52
+H 176 46
+H 177 3
+H 178 71
+H 179 250
+H 180 39
+H 181 51
+H 182 134
+H 183 34
+H 184 171
+H 185 38
+H 186 122
+H 187 78
+H 188 195
+H 189 188
+H 190 33
+H 191 133
+H 192 129
+H 193 2
+H 194 56
+H 195 154
+H 196 162
+H 197 126
+H 198 207
+H 199 239
+H 200 1
+H 201 209
+H 202 92
+H 203 93
+H 204 156
+H 205 189
+H 206 132
+H 207 98
+H 208 156
+H 209 133
+H 210 174
+H 211 5
+H 212 145
+H 213 223
+H 214 180
+H 215 22
+H 216 105
+H 217 29
+H 218 86
+H 219 144
+H 220 97
+H 221 60
+H 222 71
+H 223 14
+H 224 67
+H 225 150
+H 226 53
+H 227 108
+H 228 34
+H 229 204
+H 230 155
+H 231 68
+H 232 226
+H 233 19
+H 234 246
+H 235 71
+H 236 71
+H 237 248
+H 238 218
+H 239 139
+H 240 232
+H 241 171
+H 242 58
+H 243 214
+H 244 191
+H 245 119
+H 246 219
+H 247 44
+H 248 179
+H 249 126
+H 250 194
+H 251 52
+H 252 40
+H 253 18
+H 254 105
+H 255 73
+H 256 158
+H 257 234
+H 258 86
+H 259 150
+H 260 144
+H 261 163
+H 262 184
+H 263 182
+H 264 126
+H 265 135
+H 266 146
+H 267 24
+H 268 151
+H 269 26
+H 270 61
+H 271 63
+H 272 188
+H 273 200
+H 274 46
+H 275 126
+H 276 139
+H 277 162
+H 278 42
+H 279 160
+H 280 132
+H 281 162
+H 282 184
+H 283 241
+H 284 16
+H 285 125
+H 286 93
+H 287 228
+H 288 212
+H 289 107
+H 290 103
+H 291 113
+H 292 126
+H 293 67
+H 294 239
+H 295 146
+H 296 87
+H 297 21
+H 298 6
+H 299 250
+H 300 25
+H 301 238
+H 302 232
+H 303 14
+H 304 63
+H 305 157
+H 306 21
+H 307 36
+H 308 49
+H 309 79
+H 310 161
+H 311 92
+H 312 172
+H 313 23
+H 314 66
+H 315 228
+H 316 231
+H 317 250
+H 318 92
+H 319 18
+H 320 242
+H 321 238
+H 322 26
+H 323 117
+H 324 228
+H 325 136
+H 326 213
+H 327 18
+H 328 191
+H 329 42
+H 330 123
+H 331 54
+H 332 183
+H 333 1
+H 334 216
+H 335 243
+H 336 71
+H 337 223
+H 338 59
+H 339 38
+H 340 172
+H 341 197
+H 342 244
+H 343 208
+H 344 240
+H 345 73
+H 346 74
+H 347 91
+H 348 136
+H 349 160
+H 350 6
+H 351 96
+H 352 155
+H 353 94
+H 354 169
+H 355 133
+H 356 37
+H 357 77
+H 358 7
+H 359 236
+H 360 149
+H 361 43
+H 362 23
+H 363 41
+H 364 13
+H 365 118
+H 366 57
+H 367 35
+H 368 197
+H 369 239
+H 370 13
+H 371 225
+H 372 239
+H 373 61
+H 374 56
+H 375 46
+H 376 7
+H 377 93
+H 378 183
+H 379 224
+H 380 40
+H 381 80
+H 382 233
+H 383 73
+H 384 123
+H 385 100
+H 386 231
+H 387 1
+H 388 23
+H 389 85
+H 390 147
+H 391 157
+H 392 176
+H 393 246
+H 394 68
+H 395 236
+H 396 229
+H 397 245
+H 398 217
+H 399 20
+H 400 25
+H 401 149
+H 402 3
+H 403 216
+H 404 152
+H 405 52
+H 406 240
+H 407 37
+H 408 123
+H 409 155
+H 410 241
+H 411 29
+H 412 69
+H 413 9
+H 414 244
+H 415 146
+H 416 133
+H 417 227
+H 418 160
+H 419 27
+H 420 217
+H 421 164
+H 422 81
+H 423 130
+H 424 204
+H 425 217
+H 426 2
+H 427 245
+H 428 100
+H 429 66
+H 430 117
+H 431 122
+H 432 202
+H 433 122
+H 434 119
+H 435 178
+H 436 23
+H 437 63
+H 438 10
+H 439 54
+H 440 69
+H 441 177
+H 442 20
+H 443 44
+H 444 196
+H 445 232
+H 446 125
+H 447 40
+H 448 74
+H 449 192
+H 450 92
+H 451 233
+H 452 193
+H 453 134
+H 454 48
+H 455 19
+H 456 59
+H 457 80
+H 458 88
+H 459 185
+H 460 112
+H 461 213
+H 462 172
+H 463 20
+H 464 107
+H 465 34
+H 466 114
+H 467 62
+H 468 217
+H 469 187
+H 470 245
+H 471 187
+H 472 228
+H 473 71
+H 474 8
+H 475 222
+H 476 106
+H 477 110
+H 478 152
+H 479 109
+H 480 140
+H 481 8
+H 482 58
+H 483 57
+H 484 210
+H 485 221
+H 486 88
+H 487 23
+H 488 24
+H 489 192
+H 490 41
+H 491 121
+H 492 191
+H 493 242
+H 494 18
+H 495 70
+H 496 245
+H 497 179
+H 498 73
+H 499 72
+H 500 235
+H 501 227
+H 502 113
+H 503 212
+H 504 219
+H 505 52
+H 506 12
+H 507 147
+H 508 179
+H 509 119
+H 510 116
+H 511 126
+H 512 239
+H 513 47
+H 514 14
+H 515 199
+H 516 70
+H 517 185
+H 518 217
+H 519 188
+H 520 15
+H 521 137
+H 522 132
+H 523 145
+H 524 119
+H 525 203
+H 526 90
+H 527 159
+H 528 122
+H 529 96
+H 530 99
+H 531 46
+H 532 229
+H 533 10
+H 534 153
+H 535 211
+H 536 194
+H 537 104
+H 538 94
+H 539 188
+H 540 242
+H 541 36
+H 542 69
+H 543 56
+H 544 45
+H 545 6
+H 546 180
+H 547 88
+H 548 141
+H 549 231
+H 550 34
+H 551 182
+H 552 77
+H 553 210
+H 554 238
+H 555 156
+H 556 194
+H 557 30
+H 558 211
+H 559 180
+H 560 227
+H 561 42
+H 562 95
+H 563 147
+H 564 167
+H 565 85
+H 566 71
+H 567 235
+H 568 165
+H 569 227
+H 570 196
+H 571 31
+H 572 180
+H 573 232
+H 574 216
+H 575 8
+H 576 40
+H 577 126
+H 578 13
+H 579 10
+H 580 32
+H 581 235
+H 582 200
+H 583 157
+H 584 106
+H 585 83
+H 586 238
+H 587 10
+H 588 74
+H 589 114
+H 590 82
+H 591 246
+H 592 151
+H 593 53
+H 594 95
+H 595 190
+H 596 3
+H 597 38
+H 598 172
+H 599 176
+H 600 185
+H 601 76
+H 602 244
+H 603 56
+H 604 139
+H 605 155
+H 606 8
+H 607 240
+H 608 234
+H 609 243
+H 610 63
+H 611 160
+H 612 51
+H 613 225
+H 614 10
+H 615 126
+H 616 229
+H 617 17
+H 618 8
+H 619 9
+H 620 177
+H 621 179
+H 622 200
+H 623 32
+H 624 145
+H 625 71
+H 626 232
+H 627 6
+H 628 213
+H 629 64
+H 630 61
+H 631 165
+H 632 207
+H 633 174
+H 634 138
+H 635 246
+H 636 196
+H 637 225
+H 638 150
+H 639 182
+H 640 88
+H 641 185
+H 642 85
+H 643 146
+H 644 170
+H 645 221
+H 646 128
+H 647 217
+H 648 159
+H 649 127
+H 650 78
+H 651 97
+H 652 40
+H 653 166
+H 654 247
+H 655 207
+H 656 102
+H 657 177
+H 658 28
+H 659 242
+H 660 137
+H 661 101
+H 662 168
+H 663 227
+H 664 87
+H 665 95
+H 666 82
+H 667 52
+H 668 92
+H 669 35
+H 670 37
+H 671 48
+H 672 4
+H 673 191
+H 674 144
+H 675 203
+H 676 145
+H 677 182
+H 678 187
+H 679 188
+H 680 218
+H 681 65
+H 682 207
+H 683 192
+H 684 244
+H 685 211
+H 686 169
+H 687 221
+H 688 191
+H 689 99
+H 690 224
+H 691 190
+H 692 38
+H 693 178
+H 694 3
+H 695 55
+H 696 249
+H 697 222
+H 698 118
+H 699 156
+H 700 51
+H 701 147
+H 702 123
+H 703 140
+H 704 118
+H 705 171
+H 706 105
+H 707 129
+H 708 215
+H 709 195
+H 710 229
+H 711 206
+H 712 206
+H 713 108
+H 714 191
+H 715 124
+H 716 36
+H 717 142
+H 718 247
+H 719 84
+H 720 169
+H 721 2
+H 722 103
+H 723 141
+H 724 133
+H 725 241
+H 726 221
+H 727 33
+H 728 20
+H 729 72
+H 730 152
+H 731 70
+H 732 12
+H 733 67
+H 734 223
+H 735 222
+H 736 112
+H 737 127
+H 738 34
+H 739 190
+H 740 115
+H 741 45
+H 742 164
+H 743 150
+H 744 22
+H 745 207
+H 746 158
+H 747 104
+H 748 181
+H 749 87
+H 750 83
+H 751 14
+H 752 131
+H 753 97
+H 754 194
+H 755 71
+H 756 134
+H 757 2
+H 758 241
+H 759 250
+H 760 190
+H 761 117
+H 762 120
+H 763 172
+H 764 118
+H 765 185
+H 766 21
+H 767 4
+H 768 242
+H 769 136
+H 770 92
+H 771 51
+H 772 43
+H 773 229
+H 774 15
+H 775 23
+H 776 76
+H 777 117
+H 778 71
+H 779 189
+H 780 117
+H 781 126
+H 782 207
+H 783 111
+H 784 63
+H 785 242
+H 786 99
+H 787 201
+H 788 2
+H 789 172
+H 790 10
+H 791 2
+H 792 46
+H 793 140
+H 794 171
+H 795 194
+H 796 115
+H 797 65
+H 798 103
+H 799 75
+H 800 189
+H 801 121
+H 802 77
+H 803 72
+H 804 72
+H 805 166
+H 806 228
+H 807 33
+H 808 182
+H 809 49
+H 810 125
+H 811 27
+H 812 16
+H 813 79
+H 814 125
+H 815 115
+H 816 113
+H 817 248
+H 818 177
+H 819 90
+H 820 65
+H 821 238
+H 822 86
+H 823 73
+H 824 246
+H 825 241
+H 826 95
+H 827 137
+H 828 79
+H 829 229
+H 830 86
+H 831 224
+H 832 59
+H 833 181
+H 834 135
+H 835 119
+H 836 95
+H 837 187
+H 838 13
+H 839 22
+H 840 40
+H 841 180
+H 842 16
+H 843 185
+H 844 59
+H 845 215
+H 846 165
+H 847 206
+H 848 35
+H 849 112
+H 850 242
+H 851 121
+H 852 157
+H 853 93
+H 854 244
+H 855 96
+H 856 144
+H 857 47
+H 858 171
+H 859 96
+H 860 177
+H 861 90
+H 862 62
+H 863 16
+H 864 126
+H 865 222
+H 866 161
+H 867 57
+H 868 17
+H 869 112
+H 870 191
+H 871 163
+H 872 178
+H 873 245
+H 874 109
+H 875 201
+H 876 143
+H 877 170
+H 878 56
+H 879 53
+H 880 119
+H 881 6
+H 882 40
+H 883 162
+H 884 249
+H 885 222
+H 886 177
+H 887 152
+H 888 153
+H 889 239
+H 890 206
+H 891 124
+H 892 248
+H 893 82
+H 894 14
+H 895 216
+H 896 97
+H 897 223
+H 898 75
+H 899 215
+H 900 134
+H 901 66
+H 902 204
+H 903 50
+H 904 198
+H 905 234
+H 906 115
+H 907 107
+H 908 137
+H 909 58
+H 910 100
+H 911 147
+H 912 226
+H 913 21
+H 914 222
+H 915 43
+H 916 151
+H 917 43
+H 918 118
+H 919 238
+H 920 75
+H 921 243
+H 922 142
+H 923 222
+H 924 165
+H 925 11
+H 926 200
+H 927 65
+H 928 156
+H 929 139
+H 930 119
+H 931 135
+H 932 225
+H 933 134
+H 934 53
+H 935 84
+H 936 3
+H 937 69
+H 938 192
+H 939 222
+H 940 226
+H 941 138
+H 942 247
+H 943 130
+H 944 22
+H 945 250
+H 946 98
+H 947 37
+H 948 113
+H 949 150
+H 950 228
+H 951 150
+H 952 136
+H 953 165
+H 954 150
+H 955 135
+H 956 199
+H 957 167
+H 958 202
+H 959 215
+H 960 91
+H 961 229
+H 962 82
+H 963 206
+H 964 178
+H 965 158
+H 966 183
+H 967 244
+H 968 245
+H 969 123
+H 970 93
+H 971 220
+H 972 135
+H 973 187
+H 974 36
+H 975 167
+H 976 153
+H 977 166
+H 978 167
+H 979 48
+H 980 217
+H 981 92
+H 982 126
+H 983 233
+H 984 122
+H 985 113
+H 986 160
+H 987 151
+H 988 110
+H 989 71
+H 990 127
+H 991 143
+H 992 243
+H 993 184
+H 994 148
+H 995 206
+H 996 46
+H 997 176
+H 998 99
+H 999 210

@@ -1,0 +1,12 @@
+avl.txt
+bst.txt
+cat1.txt
+cat1_copy.txt
+cat2.txt
+common.txt
+cooking.txt
+dog.txt
+dog2.txt
+empty.txt
+hash.txt
+unique.txt

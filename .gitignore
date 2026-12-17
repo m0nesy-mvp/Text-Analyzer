@@ -1,1 +1,3 @@
 ﻿*.exe
+data/bench_*.txt
+stub/

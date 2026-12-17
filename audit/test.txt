@@ -1,0 +1,38 @@
+===== 集成测试 =====
+[PASS] 分词：test1 共 10 个单词
+[PASS] 树高：sorted.txt BST=8，AVL=4
+[PASS] 树高：test1 BST=7，AVL=3
+[PASS] AVL/BST 查找：the=3 cat=2 dog=0
+[PASS] 归并排序 Top N：the, cat, happy（同频按字母序）
+[PASS] 原始余弦：test1 vs test2 = 0.6667
+[PASS] 原始余弦："a a b" vs "a b b" = 0.8
+[PASS] 原始余弦："the cat" vs "the dog" = 0.5
+[PASS] 原始余弦：语序不同 = 1
+[PASS] 原始余弦：大小写不同 = 1
+[PASS] 原始余弦：无公共词 = 0
+[PASS] 原始余弦："a" vs "a b" = 0.7071（模长包含剩余词）
+[PASS] 原始余弦：空文本 = 0，不出现 nan
+[PASS] 哈希表 test1：the=3 cat=2 dog=0，不同单词 7
+[PASS] 哈希表 capacity=7（制造冲突）结果仍正确，装填因子 1.0
+[PASS] 冲突数 = 不同单词数 - 非空桶数
+[PASS] 哈希表 capacity=1：全部挂在一条链上也正确
+[PASS] 三结构一致：test1/test2/sorted/文档库全部文件/3000 词随机数据 × 桶数 1/7/10007
+[PASS] DF：a=1 b=2 c=1
+[PASS] TF-IDF 手算：a=0.936977，b=0.333333
+[PASS] 所有文档都含的词 IDF=1（平滑后不为 0）
+[PASS] 文档库没有的词 DF=0 不会除 0
+[PASS] 读取文档库 data/corpus
+[PASS] 相同文本：原始与 TF-IDF 都 = 1
+[PASS] 完全不同文本：原始与 TF-IDF 都 = 0
+[PASS] 常见词影响：只含常见词的 common 与 dog，TF-IDF 相似度低于原始词频
+[PASS] 空文档 TF-IDF 相似度 = 0，不出现 nan
+[PASS] 最小堆：200 个随机数 Push 后依次 Pop 为非降序
+[PASS] Top K：K=1..全部，结果与暴力排序完全一致且降序
+[PASS] Top K：K 超过文档数时返回全部候选
+[PASS] Top K：结果不包含查询文档自身
+[PASS] Top K：空文档被跳过
+[PASS] Top K：K=0 返回空结果
+[PASS] Top K：查询文档为空返回空结果
+[PASS] Top K：相似度相同按文件名排序，结果确定
+
+通过 35 项，失败 0 项
