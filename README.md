@@ -13,7 +13,7 @@
 - [推荐算法完整流程](#推荐算法完整流程)
 - [编译与运行](#编译与运行)
 - [实验与复现](#实验与复现)
-- [前端演示](#前端演示)
+- [前端演示（算法可视化平台）](#前端演示算法可视化平台)
 - [复杂度分析](#复杂度分析)
 - [已知局限](#已知局限)
 - [参考文献](#参考文献)
@@ -44,7 +44,8 @@ flowchart LR
   REC --> EXP[实验 experiments]
   EXP --> CSV[results/*.csv *.json + 图]
   EXP --> JS[web/data/recommend_data.js]
-  JS --> WEB[离线网页 web/文本分析演示.html]
+  JS --> WEB[旧版离线网页 web/legacy/文本分析演示.html]
+  TP -. em++ 编译成 WebAssembly .-> VIS[算法可视化平台 web/index.html]
   REC --> CLI[命令行 main.cpp]
 ```
 
@@ -74,13 +75,15 @@ flowchart LR
 | Recommendation | `recommendation.*` | 原 `topK`；`RecoIndex`、`retrieveTop`（Top-L）、`mmrRerank`、指标、共同关键词 |
 | Persistence | `persistence.*` | `ArticleStore`：建库、保存、读入、增删改 |
 | Experiments | `benchmark.*`、`experiments.*` | BST/AVL/哈希性能实验（原样保留）；推荐实验 1~3 和前端数据导出 |
-| Interface | `main.cpp`、`tests.*`、`web/` | 命令行各模式、集成测试、离线网页 |
+| Trace | `trace.h/.cpp` | 可选执行轨迹记录 `TRACE(...)`；命令行中关闭（`g_trace == nullptr`），只给网页动画用 |
+| Web Engine | `src/web/web_engine.cpp` | 只在 `scripts/build_web.sh` 中编译成 WebAssembly：把核心函数包装成网页可调用的接口，返回 JSON |
+| Interface | `main.cpp`、`tests.*`、`web/` | 命令行各模式、集成测试、可视化网页 |
 
 ## 技术栈
 
 - C++17（`std::filesystem` 用于判断同一文件、建目录、改名），只用标准库；Windows 下用 WinLibs/MinGW-w64 g++ 编译
 - Git 分支开发（`feature/*`）
-- 前端：单个 HTML 文件 + 原生 JavaScript，不联网、不依赖任何库
+- 前端：原生 HTML / CSS / JavaScript（无框架、不联网），核心算法由 C++ 经 Emscripten 编译成 WebAssembly 后直接调用
 - 图表与数据准备：Python 3 + matplotlib（只用于画图和一次性抽取语料，不参与推荐计算）
 
 ## 数据结构与算法
@@ -193,15 +196,40 @@ python scripts\plot_reco_results.py # 需要 matplotlib，画 results\fig\reco*.
 | `results/fig/reco3_lambda_tradeoff.png`、`reco4_lambda_latency.png`、`reco5_rel_vs_ild.png` | 实验 3 |
 | `docs/拓展模块说明.md` 第 5 节 | 原有 BST/AVL/哈希表性能实验（未改动） |
 
-## 前端演示
+## 前端演示（算法可视化平台）
 
-双击打开 `web/文本分析演示.html`（不联网），左侧菜单“文章推荐 MMR”：
+**打开方式**：双击 `web/index.html`（Chrome / Edge，不联网、不用装任何东西）。左侧菜单分三组：系统总览、文本分析与数据结构、文章推荐算法；总览页右上角“开始演示”按系统的实际执行顺序带着走一遍。
 
-- 选当前阅读文章（按主题分组），拖动 λ 滑块（0：优先降低冗余，1：仅考虑相关性，步长 0.1）；
-- 左边 Baseline（TF-IDF 余弦 Top-10），右边 Top-50 + MMR；每篇显示排名、标题、主题、相关性、MMR 得分、最大冗余度、冗余惩罚、共同关键词；
-- 上方显示两种方法的平均相关性、ILD、运行时间和重合篇数。
+**原理：网页直接运行项目的 C++ 代码。** `scripts/build_web.sh` 用 Emscripten（em++）把 `src/` 下的核心模块（分词、BST、AVL、哈希表、归并排序、最小堆、TF-IDF、余弦、MMR、文章库）和 `src/web/web_engine.cpp` 一起编译成 `web/engine/analyzer_engine.js`（WebAssembly，单文件，内嵌 `data/reuters` 400 篇和 `results/reco_summary.json`）。网页里的所有数字都由这些 C++ 函数算出，JavaScript 只负责显示，没有重写任何算法。
 
-推荐页的所有数字来自 `web/data/recommend_data.js`，由 `analyzer.exe experiment` 用 C++ 计算后导出，网页只负责显示，不做推荐计算。修改文章库后重新运行 `experiment` 即可刷新页面数据。其他页面（分词、AVL 旋转、哈希、Top K 堆等）是按 C++ 逻辑用 JavaScript 重写的教学动画，说明见网页“说明”页。
+**动画与代码一一对应：执行轨迹 TRACE。** 核心代码里加了 `TRACE(...)` 记录点（`include/trace.h`），例如 AVL 的每次比较、`adjustAVL` 的高度/BF、失衡类型和每次旋转，哈希的桶号、每个链表结点比较、头插，归并的每次取左/取右，余弦双指针的每一步，堆的每次 push/pop/交换，MMR 每一轮每个候选的得分与冗余度缓存更新。命令行程序里 `g_trace` 永远是 `nullptr`，`TRACE` 只是一次指针判断，输出与改动前逐字节相同（见验收记录）。网页调用某个函数时临时打开记录，C++ 执行完把步骤列表以 JSON 返回，播放器（播放 / 暂停 / 单步 / 上一步 / 速度 / 重置）逐步回放；最后一帧总是 C++ 返回的真实最终结构。
+
+| 页面 | 调用的 C++ | 能做什么 |
+|---|---|---|
+| 系统总览 | `ta_init`（`ArticleStore::buildFromDir`） | 文章库统计、可点击的流程图（BST/AVL/哈希画成可替换的分支）、算法列表、最近一次实验结果 |
+| 文本预处理与分词 | `readWords` + `countWords` | 输入文字 / 导入 .txt / 载入文章库原文；逐字节扫描动画（当前字节、缓冲区 w、out）；字母序单词表 |
+| 单词表与归并排序 | `mergeSort` | 拆分区间、左右两段、i/j 双指针、tmp 数组、写回；说明为什么稳定 |
+| BST / AVL | `InsertBST/SearchBST`、`InsertAVL/SearchAVL` | 插入 / 查找路径；AVL 显示每个结点的高度和 BF，LL/RR/LR/RL 失衡与旋转逐步演示 |
+| 哈希表 | `HashTable`（djb2） | 选桶数（5~31）看冲突；插入、查找、删除（`DecreaseHash`）；哈希值和桶号来自 C++ |
+| 三种结构对比 | `writeBenchFile` + 三种结构 | 升序 / 降序 / 随机输入下的耗时、树高、比较次数、ASL、旋转、冲突 |
+| CBF 概览 / TF-IDF | `toTfIdf`、`idf`、DF 哈希表 | 每个词的 TF、DF、IDF、权重；TF 与 TF-IDF 排名对比 |
+| 余弦相似度 | `cosineWeight` | 两篇文章的字母序向量，i/j 指针逐步移动、乘积、点积、模长、最终公式 |
+| Top-L 最小堆 | `retrieveTop` + `MinHeap` | 每篇候选与堆顶比较（放入 / 替换 / 淘汰）、上浮下沉、完全二叉树与数组两种视图 |
+| MMR | `mmrRerank` | 每一轮每个候选的相关度、最大冗余度、扣分、MMR 得分；拖动 λ 立即重新计算 |
+| 推荐结果对比 | `recommendTopK` / `recommendMMR` / `sharedKeywords` | 普通 Top-K 与 Top-L+MMR 并排；平均相关度、ILD、主题覆盖；推荐理由 |
+
+说明：
+- 浏览器里的耗时是 WebAssembly 实测，和原生 `analyzer.exe` 不同；浏览器计时精度约 0.1 ms，更短的显示为“< 0.1 ms”。比较次数、树高等计数与机器无关。
+- 实验分析（实验 1~3）和文章库的增删改不在网页里做，仍用命令行 `analyzer.exe experiment` / `analyzer.exe lib ...`；总览页只读取 `results/reco_summary.json` 显示结果。
+- 旧版单文件网页移到了 `web/legacy/文本分析演示.html`（其中分词、旋转等动画是 JavaScript 重写的教学动画，推荐页读取 `web/data/recommend_data.js`）。
+
+**重新构建网页引擎**（只有改了 C++ 代码才需要，仓库里已经带着构建好的 `web/engine/analyzer_engine.js`）：
+
+```bash
+# 需要 Emscripten（https://emscripten.org），在仓库根目录：
+source <emsdk 目录>/emsdk_env.sh
+sh scripts/build_web.sh
+```
 
 ## 复杂度分析
 

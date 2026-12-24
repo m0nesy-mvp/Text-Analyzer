@@ -1,6 +1,6 @@
 # 答辩辅助文档（DEFENSE）
 
-这份文档帮你**不依赖 AI** 讲清楚整个项目。每一节都标了对应的文件和函数，答辩前把文中提到的代码打开对照着读一遍。行号是写这份文档时（feature/mmr 分支）的位置，代码改动后可能有几行偏差，按函数名搜索即可。
+这份文档帮你**不依赖 AI** 讲清楚整个项目。每一节都标了对应的文件和函数，答辩前把文中提到的代码打开对照着读一遍。文中提到的函数按函数名搜索即可。
 
 建议的讲解顺序（约 8 分钟）：任务与架构（1 分钟）→ AVL 与哈希表统计词频（2 分钟）→ TF-IDF 与双指针余弦（1.5 分钟）→ 最小堆 Top-K（1 分钟）→ MMR 和实验结论（2 分钟）→ 工程化与局限（0.5 分钟）。
 
@@ -12,20 +12,20 @@
 
 | 层 | 文件 | 你要能说出的一句话 |
 |---|---|---|
-| 文本预处理 | `src/text_processing.cpp` | `readWords` 用二进制方式逐字节读，连续英文字母组成一个词，转小写 |
-| 数据结构 | `src/bst.cpp` `src/avl.cpp` `src/hash_table.cpp` `src/min_heap.cpp` | 三种“单词表”实现 + 一个最小堆 |
-| 检索 | `src/retrieval.cpp` `src/merge_sort.cpp` | 把一篇文章变成“字母序词频表” `Document`；归并排序取高频词 |
-| 相似度 | `src/similarity.cpp` | TF-IDF 权重 + 双指针余弦 |
-| 推荐 | `src/recommendation.cpp` | Top-L 候选（最小堆）+ MMR 重排 |
-| 持久化 | `src/persistence.cpp` | 文章库存成文本文件，能保存、读回、增删改 |
-| 实验 | `src/benchmark.cpp` `src/experiments.cpp` | 数据结构性能实验；推荐实验 1~3 |
-| 界面 | `src/main.cpp` `web/文本分析演示.html` | 命令行各模式；离线网页 |
+| 文本预处理 | `core/text_processing.cpp` | `readWords` 用二进制方式逐字节读，连续英文字母组成一个词，转小写 |
+| 数据结构 | `core/bst.cpp` `core/avl.cpp` `core/hash_table.cpp` `core/min_heap.cpp` | 三种“单词表”实现 + 一个最小堆 |
+| 检索 | `core/retrieval.cpp` `core/merge_sort.cpp` | 把一篇文章变成“字母序词频表” `Document`；归并排序取高频词 |
+| 相似度 | `core/similarity.cpp` | TF-IDF 权重 + 双指针余弦 |
+| 推荐 | `core/recommendation.cpp` | Top-L 候选（最小堆）+ MMR 重排 |
+| 持久化 | `core/persistence.cpp` | 文章库存成文本文件，能保存、读回、增删改 |
+| 实验 | `tests/benchmark.cpp` `tests/experiments.cpp` | 数据结构性能实验；推荐实验 1~3 |
+| 界面 | `core/main.cpp` | 命令行各模式 |
 
-头文件都在 `include/`，`.cpp` 里只放实现。拆分前所有代码都在一个 1772 行的 `main.cpp` 里，拆分后原有交互模式输出与拆分前逐字节相同（用同样的输入对比过），原有 40 项测试全部通过。
+每个模块的 `.h`（声明）和 `.cpp`（实现）放在同一个文件夹：核心代码在 `core/`，测试和实验在 `tests/`。拆分前所有代码都在一个 1772 行的 `main.cpp` 里，拆分后原有交互模式输出与拆分前逐字节相同（用同样的输入对比过），原有 40 项测试全部通过。
 
 ## 2. 基础功能及实现原理
 
-### 2.1 分词：`readWords`（`src/text_processing.cpp`）
+### 2.1 分词：`readWords`（`core/text_processing.cpp`）
 
 - `ifstream in(path, ios::binary)`：二进制打开。Windows 文本模式会把字节 0x1A 当文件结束，二进制模式不会（这是第三方测试发现的问题，测试“分词：遇到 0x1A 不会提前结束”）。
 - 每读一个字符：是字母就 `tolower` 后拼进 `w`；不是字母且 `w` 非空，就把 `w` 作为一个单词放进结果、清空 `w`。文件结束后如果 `w` 还非空要再放一次（最后一个词后面没有分隔符）。
@@ -33,9 +33,9 @@
 
 ### 2.2 词频统计：结构体 `StringCount{str, num}`
 
-插入一个单词：先查找，找到就 `num++`，找不到就新建结点 `num=1`——这就是题目“实现提示”的要求。三种结构都提供 `Insert`/`Search`，`checkConsistency`（`src/benchmark.cpp`）把同一批词插入三种结构，检查结果完全一样。
+插入一个单词：先查找，找到就 `num++`，找不到就新建结点 `num=1`——这就是题目“实现提示”的要求。三种结构都提供 `Insert`/`Search`，`checkConsistency`（`core/retrieval.cpp`）把同一批词插入三种结构，检查结果完全一样。
 
-### 2.3 高频词 Top N：`mergeSort`（`src/merge_sort.cpp`）
+### 2.3 高频词 Top N：`mergeSort`（`core/merge_sort.cpp`）
 
 AVL 中序遍历得到字母序的表，再按频次降序**稳定**排序。稳定 = 频次相同的元素保持原来的相对次序，所以同频词仍按字母序，不需要再写第二个比较条件。
 
@@ -48,21 +48,21 @@ AVL 中序遍历得到字母序的表，再按频次降序**稳定**排序。稳
 | 有序遍历 | 中序即字母序 | 中序即字母序 | 不支持（桶号无顺序） |
 | 适用 | 数据随机、实现简单 | 需要稳定性能 + 有序输出 | 只需按键查找，追求速度 |
 
-**AVL 关键代码**（`src/avl.cpp`）：
+**AVL 关键代码**（`core/avl.cpp`）：
 
-- `InsertAVL(bt, x)`（第 5 行起）：递归插入，**返回这棵子树插入后的新根**，调用方写 `bt->lchild = InsertAVL(bt->lchild, x)`。这样旋转后父结点自动接上新根，不需要 parent 指针。
-- `adjustAVL(bt)`（第 39 行）：先更新高度，再看平衡因子 BF = 左高 − 右高。
+- `InsertAVL(bt, x)`：递归插入，**返回这棵子树插入后的新根**，调用方写 `bt->lchild = InsertAVL(bt->lchild, x)`。这样旋转后父结点自动接上新根，不需要 parent 指针。
+- `adjustAVL(bt)`：先更新高度，再看平衡因子 BF = 左高 − 右高。
   - BF > 1 且左孩子 BF ≥ 0 → **LL 型**，右旋；左孩子 BF < 0 → **LR 型**，先对左孩子左旋，再对自己右旋。
   - BF < −1 且右孩子 BF ≤ 0 → **RR 型**，左旋；右孩子 BF > 0 → **RL 型**，先右旋右孩子，再左旋自己。
-- `rotateRight(bt)`（第 71 行）：`temp = bt->lchild; bt->lchild = temp->rchild; temp->rchild = bt;` 然后**先更新 bt 的高度、再更新 temp 的高度**（bt 现在是 temp 的孩子，顺序反了 temp 的高度就算错）。
+- `rotateRight(bt)`：`temp = bt->lchild; bt->lchild = temp->rchild; temp->rchild = bt;` 然后**先更新 bt 的高度、再更新 temp 的高度**（bt 现在是 temp 的孩子，顺序反了 temp 的高度就算错）。
 
-真实结果：`data/sorted.txt`（字母序输入）BST 高 8、AVL 高 4；性能实验中 5000 个有序单词 BST 构建 112.8 ms、树高 5000，AVL 0.49 ms、树高 13（`docs/拓展模块说明.md` 第 5 节）。
+真实结果：`data/samples/sorted.txt`（字母序输入）BST 高 8、AVL 高 4；性能实验中 5000 个有序单词 BST 构建 112.8 ms、树高 5000，AVL 0.49 ms、树高 13（`docs/拓展模块说明.md` 第 5 节）。
 
-**哈希表关键代码**（`src/hash_table.cpp`）：
+**哈希表关键代码**（`core/hash_table.cpp`）：
 
-- `hashCode`（第 31 行）：djb2，`h = h*33 + c`，初值 5381，最后 `% table.size()` 得到桶号。`unsigned long` 溢出会回绕，这是无符号整数的规定行为，不是 bug。
+- `hashCode`：djb2，`h = h*33 + c`，初值 5381，最后 `% table.size()` 得到桶号。`unsigned long` 溢出会回绕，这是无符号整数的规定行为，不是 bug。
 - `InsertHash`：在桶的链表里找，找到 `num++`；没找到新建结点**头插**（O(1)）。
-- `DecreaseHash`（本次新增，第 111 行）：用 `prev` 记住前一个结点；`num` 减到 0 时把结点摘下并 `delete`。删除文章时用它把 DF 减 1。
+- `DecreaseHash`：用 `prev` 记住前一个结点；`num` 减到 0 时把结点摘下并 `delete`。删除文章时用它把 DF 减 1。
 - 装填因子 α = 不同单词数 / 桶数；桶数取质数 10007。没有自动扩容（局限）。
 
 ## 4. CBF 推荐策略的基本思想
@@ -73,7 +73,7 @@ CBF（Content-Based Filtering，基于内容的推荐）：**不看别的用户�
 
 ## 5. TF-IDF 的公式与作用
 
-代码：`idf()`、`toTfIdf()`（`src/similarity.cpp` 第 84、91 行），DF 表由 `buildDF()`（第 71 行）或文章库 `ArticleStore` 增量维护。
+代码：`idf()`、`toTfIdf()`（`core/similarity.cpp`），DF 表由 `buildDF()`或文章库 `ArticleStore` 增量维护。
 
 - TF(w, d) = w 在 d 中的次数 / d 的总词数
 - DF(w) = 文章库中含 w 的文章数（用哈希表存：每篇文章的每个**不同**单词插入一次，哈希表里的 `num` 就是 DF）
@@ -86,7 +86,7 @@ CBF（Content-Based Filtering，基于内容的推荐）：**不看别的用户�
 
 ## 6. 双指针余弦相似度的执行过程
 
-代码：`cosineWeight(A, B)`（`src/similarity.cpp` 第 10 行）。
+代码：`cosineWeight(A, B)`（`core/similarity.cpp`）。
 
 前提：A、B 都按单词字母序排好（来自 AVL 中序遍历，或文章库里存的就是字母序）。
 
@@ -108,12 +108,12 @@ i=0,j=0：a==a，dot += 2×1 = 2；i=1,j=1：b==b，dot += 1×2 = 4。|A| = |B| 
 
 ## 7. 为什么选最大的 K 个用最小堆
 
-代码：`MinHeap`（`include/min_heap.h`、`src/min_heap.cpp`），`topK`、`retrieveTop`（`src/recommendation.cpp` 第 10、80 行）。
+代码：`MinHeap`（`core/min_heap.h`、`core/min_heap.cpp`），`topK`、`retrieveTop`（`core/recommendation.cpp`）。
 
 - 堆里只放 K 个“目前入选的”文章，**堆顶是其中最差的**（最小堆）。新来一篇：堆没满直接放；堆满了，只有比堆顶好才 `Pop` 掉堆顶再 `Push`。最后依次弹出得到从差到好，反转即可。
 - 为什么不是最大堆：最大堆的堆顶是最好的，但我们需要随时知道“入选者里最差的是谁”来决定新文章能不能挤进来。
 - 复杂度：N 篇文章 O(N log K)，只占 O(K) 空间；全部排序要 O(N log N)。注意：最小堆**不减少相似度计算次数**（仍要算 N 次），它只负责挑选。
-- 同分规则 `worse(a, b)`（`src/min_heap.cpp` 第 6 行）：分数低的算差；分数相同时文件名字典序大的算差。整个项目（Top-K、Top-L、MMR）都用这一条规则，所以结果可复现，λ=1 时 MMR 与 Top-K 完全一致。
+- 同分规则 `worse(a, b)`（`core/min_heap.cpp`）：分数低的算差；分数相同时文件名字典序大的算差。整个项目（Top-K、Top-L、MMR）都用这一条规则，所以结果可复现，λ=1 时 MMR 与 Top-K 完全一致。
 - `siftUp`：只要比父亲（下标 (i−1)/2）更差就交换；`siftDown`：在自己和两个孩子（2i+1、2i+2）里找最差的，是孩子就交换继续往下。
 
 ## 8. 为什么先 Top-L 再 MMR
@@ -122,7 +122,7 @@ i=0,j=0：a==a，dot += 2×1 = 2；i=1,j=1：b==b，dot += 1×2 = 4。|A| = |B| 
 2. **不会推荐太偏的文章**：MMR 鼓励“和已选的不一样”，λ 小时可能选出与当前文章几乎无关的文章。限制在相关性前 L 名之内，保证每篇至少有一定相关性。
 3. **L 控制多样性的上限**：L=K 时 MMR 只能调整顺序，选出的集合和 Top-K 相同；L 越大可选的“不同”文章越多。
 
-代码里 `recommendMMR`（第 200 行）：`if(L<K) L=K;` 然后 `retrieveTop(idx,q,L)` → `mmrRerank(idx,cands,K,lambda)`。
+代码里 `recommendMMR`：`if(L<K) L=K;` 然后 `retrieveTop(idx,q,L)` → `mmrRerank(idx,cands,K,lambda)`。
 
 ## 9. MMR 的公式、贪心过程与复杂度
 
@@ -132,7 +132,7 @@ i=0,j=0：a==a，dot += 2×1 = 2；i=1,j=1：b==b，dot += 1×2 = 4。|A| = |B| 
 - S：已经选入推荐列表的文章；max Sim 叫最大冗余度
 - λ=1：只看相关性；λ=0：只看“和已选的有多不一样”
 
-代码 `mmrRerank`（`src/recommendation.cpp` 第 122 行）逐段解释：
+代码 `mmrRerank`（`core/recommendation.cpp`）逐段解释：
 
 1. **去重**：用 `seen[id]` 去掉重复候选和非法下标、空文章。
 2. `if(K>n) K=n;`：候选不足就有几篇选几篇。
@@ -142,16 +142,16 @@ i=0,j=0：a==a，dot += 2×1 = 2；i=1,j=1：b==b，dot += 1×2 = 4。|A| = |B| 
 6. **更新缓存**：只算剩余候选与“刚选中的那一篇”的相似度，`maxRed[i] = max(maxRed[i], sim)`。因为 max 可以增量更新：新集合的最大值 = max(旧最大值, 与新成员的相似度)。
 7. 返回顺序就是选择顺序，不再排序。
 
-**真实例子**（文章 “Dean Foods Sees Strong 4Th Qtr Earnings”，λ=0.7，网页推荐页默认第一篇）：
+**真实例子**（文章 “Dean Foods Sees Strong 4Th Qtr Earnings”，λ=0.7，运行 `analyzer.exe recommend 1` 可以看到）：
 
 - 第 1 轮选相关性最高的 Oshman's（0.3076）。
-- 第 2 轮：Rhodes 相关性 0.2922 更高，但和 Oshman's 很像（冗余 0.3029），MMR = 0.7×0.2922 − 0.3×0.3029 = 0.1137；Westinghouse 相关性 0.2637，冗余 0.2128，MMR = 0.7×0.2637 − 0.3×0.2128 = 0.1207。所以第 2 名换成了 Westinghouse。这两个数可以在网页上直接看到。
+- 第 2 轮：Rhodes 相关性 0.2922 更高，但和 Oshman's 很像（冗余 0.3029），MMR = 0.7×0.2922 − 0.3×0.3029 = 0.1137；Westinghouse 相关性 0.2637，冗余 0.2128，MMR = 0.7×0.2637 − 0.3×0.2128 = 0.1207。所以第 2 名换成了 Westinghouse。这两个数在 MMR 列表的第 2 行能看到。
 
 **复杂度**：每轮扫描剩余候选 O(L)，共 K 轮；相似度计算次数 = (L−1)+(L−2)+…+(L−K+1) ≤ K·L，每次 O(V̄)。K=10、L=50 时正好 405 次（实验里每个查询都是 405）。如果不缓存，每轮对每个候选重算与全部已选文章的相似度，要 O(K²·L) 次。测试“带缓存的实现与不带缓存的暴力实现结果完全一致”验证了缓存没有改变结果。
 
 ## 10. 实验设计、指标与真实结论
 
-数据：Reuters-21578 新闻 400 篇（10 个主题各 40 篇，固定种子 2026 抽取，`scripts/prepare_reuters.py`）。每篇轮流当查询，K=10，L=50。代码 `src/experiments.cpp`：`evaluate()` 算指标，`timeMethod()` 计时。
+数据：Reuters-21578 新闻 400 篇（10 个主题各 40 篇，固定种子 2026 抽取，`tests/prepare_reuters.py`）。每篇轮流当查询，K=10，L=50。代码 `tests/experiments.cpp`：`evaluate()` 算指标，`timeMethod()` 计时。
 
 指标：
 
@@ -160,7 +160,7 @@ i=0,j=0：a==a，dot += 2×1 = 2；i=1,j=1：b==b，dot += 1×2 = 4。|A| = |B| 
 - **Latency**：每个查询每种方法跑 21 次取中位数，再对 400 个查询求均值和标准差。只计推荐过程，不含读库和建索引。
 - **P@10 / Recall@10 / NDCG@10**：用数据集原有的主题标签，“同主题 = 相关”。这是**代理**标签，只说明主题一致，不代表读者真的需要。
 
-结论（数字见 README 和 `results/reco_summary.csv`，图在 `results/fig/`）：
+结论（数字见 README 和 `tests/results/reco_summary.csv`，图在 `tests/results/fig/`）：
 
 1. 实验 1：IDF 把 P@10 从 0.520 提到 0.686，ILD 基本不变（0.716 / 0.713）。
 2. 实验 2：MMR(λ=0.7) 让 ILD 从 0.713 升到 0.791，列表里的主题数从 2.66 升到 3.72；平均相关性从 0.284 降到 0.268，P@10 从 0.686 降到 0.631；耗时从 0.84 ms 到 2.12 ms。这是**权衡**，不是 MMR 全面更好。
@@ -172,7 +172,7 @@ i=0,j=0：a==a，dot += 2×1 = 2；i=1,j=1：b==b，dot += 1×2 = 4。|A| = |B| 
 ## 11. Git、持久化、模块化的工程价值
 
 - **Git**：每一步一个分支（feature/bst、feature/avl……feature/extensions、feature/mmr），提交说明写清做了什么。好处：能回到任意一步、能对比改动、出错能回退。本次先把已有拓展提交成基线，再在新分支开发，所以能清楚分出哪些是这次新增的。
-- **持久化**（`src/persistence.cpp`）：
+- **持久化**（`core/persistence.cpp`）：
   - 文件只存**数据**（id、标签、标题、来源、字母序词频表），不存指针——指针是内存地址，程序下次运行时地址完全不同，存下来毫无意义。
   - DF、TF-IDF 不存：它们能从词频表算出来，存了反而可能不一致。读回后重新累加 DF。
   - 增删改时 DF **增量更新**：新增文章 = 它的每个不同词 `InsertHash`；删除 = 每个不同词 `DecreaseHash`；修改 = 先按旧内容减、再按新内容加。测试每次都和“从头 buildDF”比较，完全一致。
@@ -230,24 +230,18 @@ O(N log K)，空间 O(K)；排序是 O(N log N)。K 远小于 N 时更快，而�
 **Q16：文件被改坏了程序会怎样？**
 读入失败，给出原因（缺失、校验值不符、截断、格式错误），不会读入半个库，也不会覆盖坏文件；用 `lib build` 重建，旧文件保留为 `.bak`。测试覆盖了这几种情况。
 
-**Q17：为什么网页上的耗时和 README 的不一样？**
-网页数据导出时每个设置只测 5 次，README 的实验每个查询测 21 次取中位数，而且导出发生在实验之后的另一个阶段；两者都是真实测量，波动来自测量次数和机器状态。
-
-**Q18：网页上的推荐是 JavaScript 算的吗？**
-不是。推荐页读取 `web/data/recommend_data.js`，那是 C++ `exportWebData`（`src/experiments.cpp`）写出的计算结果，网页只显示。其他教学动画页是按 C++ 逻辑用 JS 重写的，说明页写清楚了。
-
-**Q19：有序输入时 BST 会怎样？**
+**Q17：有序输入时 BST 会怎样？**
 退化成链表，树高 = 不同单词数，查找 O(n)；递归插入的深度也是 n，大了会栈溢出，所以性能实验有序输入只测到 5000。
 
-**Q20：如果文章库扩大到 10 万篇，哪里先成为瓶颈？**
+**Q18：如果文章库扩大到 10 万篇，哪里先成为瓶颈？**
 每次推荐都全库扫描算余弦（O(N·V̄)）。改进方法是倒排索引：只对和当前文章有公共词的文章算相似度。本次按要求没有做。
 
 ## 建议重点掌握的代码（按优先级）
 
-1. `mmrRerank`（`src/recommendation.cpp`）：能讲清 `maxRed` 缓存和每轮的打分。
-2. `cosineWeight`（`src/similarity.cpp`）：能手算 0.8 的例子。
-3. `MinHeap::Push/Pop/siftUp/siftDown` 和 `worse`（`src/min_heap.cpp`），以及 `retrieveTop` 里“堆满且比堆顶好才替换”。
-4. `adjustAVL`、`rotateRight`（`src/avl.cpp`）：四种失衡怎么判断、为什么先更新 bt 的高度。
-5. `toTfIdf`、`idf`、`buildDF`（`src/similarity.cpp`）。
-6. `ArticleStore::load/save/updateArticle`（`src/persistence.cpp`）：只存数据不存指针、DF 增量更新。
-7. `evaluate`（`src/experiments.cpp`）：ILD 和 NDCG 怎么算。
+1. `mmrRerank`（`core/recommendation.cpp`）：能讲清 `maxRed` 缓存和每轮的打分。
+2. `cosineWeight`（`core/similarity.cpp`）：能手算 0.8 的例子。
+3. `MinHeap::Push/Pop/siftUp/siftDown` 和 `worse`（`core/min_heap.cpp`），以及 `retrieveTop` 里“堆满且比堆顶好才替换”。
+4. `adjustAVL`、`rotateRight`（`core/avl.cpp`）：四种失衡怎么判断、为什么先更新 bt 的高度。
+5. `toTfIdf`、`idf`、`buildDF`（`core/similarity.cpp`）。
+6. `ArticleStore::load/save/updateArticle`（`core/persistence.cpp`）：只存数据不存指针、DF 增量更新。
+7. `evaluate`（`tests/experiments.cpp`）：ILD 和 NDCG 怎么算。
